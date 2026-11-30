@@ -1,0 +1,218 @@
+[
+  {
+    "title": "Can an AI shopping assistant make Santa's job easier?",
+    "href": "story-2026-11-30-can-an-ai-shopping-assistant-make-santa-s-job-easier.mp3",
+    "size_bytes": 344766,
+    "sentences": [
+      {
+        "t": "Can an AI shopping assistant make Santa's job easier?",
+        "s": 0.0,
+        "e": 3.33
+      },
+      {
+        "t": "Reuters tested Meta's Muse agent by asking it to buy holiday gifts for five fictional family members on a $200 budget, with delivery due by November 23.",
+        "s": 3.33,
+        "e": 13.33
+      },
+      {
+        "t": "The results were mixed: Muse bought several items, including a pillow from Lowe's, Nike sneakers and headphones, but two of the five arrived a day late and one had still not arrived, and retailer bot blockers stopped some purchases.",
+        "s": 13.33,
+        "e": 27.77
+      },
+      {
+        "t": "Agentic AI tools are expected to influence $75.8 billion of sales in the seven days through Cyber Monday, up 13% from last year, though only 8% of US shoppers use agents for purchases, Salesforce said.",
+        "s": 27.77,
+        "e": 40.73
+      }
+    ]
+  },
+  {
+    "title": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
+    "href": "story-2026-11-30-did-ai-just-solve-a-century-old-math-problem-mathematicians-are-trying-to-find-o.mp3",
+    "size_bytes": 315198,
+    "sentences": [
+      {
+        "t": "Did AI just solve a century-old math problem? Mathematicians are trying to find out",
+        "s": 0.0,
+        "e": 4.55
+      },
+      {
+        "t": "Mathematicians say Anthropic announced that a mathematician there used Claude to prove the Riemann hypothesis, a problem about the pattern of prime numbers that had stood for more than 160 years.",
+        "s": 4.55,
+        "e": 14.62
+      },
+      {
+        "t": "Claude produced the proof as computer code of about 17 million lines; a second computer checked it and said it was right, and MIT's Andrew Sutherland said he is more confident in this proof than in any he has ever seen.",
+        "s": 14.62,
+        "e": 27.94
+      },
+      {
+        "t": "No human yet understands why the proof works, and mathematicians are now working through the code to find a human version and the new ideas it may hold.",
+        "s": 27.94,
+        "e": 37.03
+      }
+    ]
+  },
+  {
+    "title": "Blanchett, Winslet and McKellen call for action against 'malicious' AI deepfakes",
+    "href": "story-2026-11-30-blanchett-winslet-and-mckellen-call-for-action-against-malicious-ai-deepfakes.mp3",
+    "size_bytes": 293502,
+    "sentences": [
+      {
+        "t": "Blanchett, Winslet and McKellen call for action against 'malicious' AI deepfakes",
+        "s": 0.0,
+        "e": 3.93
+      },
+      {
+        "t": "Cate Blanchett, Kate Winslet and Ian McKellen are among actors urging the government to bring in personality rights to stop unauthorised AI deepfakes.",
+        "s": 3.93,
+        "e": 12.15
+      },
+      {
+        "t": "Equity, the performers' trade union, is seeking a form of copyright for an individual's voice, mannerisms, movements and physical appearance, so people can license their likeness or object to a replica made without consent.",
+        "s": 12.15,
+        "e": 24.31
+      },
+      {
+        "t": "The government says it will launch a consultation on digital replicas before the end of the year, looking at how to safeguard image rights while protecting legitimate innovation.",
+        "s": 24.31,
+        "e": 34.32
+      }
+    ]
+  },
+  {
+    "title": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+    "href": "story-2026-11-30-my-blood-was-boiling-ai-photos-of-broken-items-used-in-refund-claims-against-sma.mp3",
+    "size_bytes": 324606,
+    "sentences": [
+      {
+        "t": "'My blood was boiling' - AI photos of broken items used in refund claims against small businesses",
+        "s": 0.0,
+        "e": 5.65
+      },
+      {
+        "t": "Mollie Warrington, who founded the handmade ceramics business Naetive Studio, says she received suspected AI images of her mugs broken as part of a refund request, and the fragments in the image did not add up to make a mug.",
+        "s": 5.65,
+        "e": 18.94
+      },
+      {
+        "t": "The insurer Admiral said altered images and fabricated documents are submitted regularly, and AI is increasingly being used to exaggerate insurance claims.",
+        "s": 18.94,
+        "e": 26.25
+      },
+      {
+        "t": "Experts said it is easy to attempt a bogus refund with a doctored image and hard for small businesses to call it out; checking photo metadata and asking for the item to be returned can help.",
+        "s": 26.25,
+        "e": 38.21
+      }
+    ]
+  },
+  {
+    "title": "Wall St futures rise as AI trade steadies after volatile run",
+    "href": "story-2026-11-30-wall-st-futures-rise-as-ai-trade-steadies-after-volatile-run.mp3",
+    "size_bytes": 332862,
+    "sentences": [
+      {
+        "t": "Wall St futures rise as AI trade steadies after volatile run",
+        "s": 0.0,
+        "e": 4.07
+      },
+      {
+        "t": "US stock index futures rose on Monday as battered AI-linked shares steadied after a volatile November, while investors awaited the monthly employment report and its effect on the Federal Reserve's path.",
+        "s": 4.07,
+        "e": 15.55
+      },
+      {
+        "t": "Micron rose 4% before the bell and AMD and Broadcom rose more than 1.8%, while Nvidia inched lower as investors watched its developer conference in Washington and CEO Jensen Huang's meetings with lawmakers.",
+        "s": 15.55,
+        "e": 27.76
+      },
+      {
+        "t": "Economists polled by Reuters expect the US economy to have added 90,000 jobs in November, and money markets are fully pricing in a quarter-point rate increase at next week's Fed meeting.",
+        "s": 27.76,
+        "e": 39.24
+      }
+    ]
+  },
+  {
+    "title": "AI companies race for space in New York, a city that doesn't have much of it",
+    "href": "story-2026-11-30-ai-companies-race-for-space-in-new-york-a-city-that-doesn-t-have-much-of-it.mp3",
+    "size_bytes": 232062,
+    "sentences": [
+      {
+        "t": "AI companies race for space in New York, a city that doesn't have much of it",
+        "s": 0.0,
+        "e": 4.84
+      },
+      {
+        "t": "As the real estate market tightens, artificial intelligence firms have started to get creative in their search for office space in New York.",
+        "s": 4.84,
+        "e": 11.81
+      },
+      {
+        "t": "Manhattan is on track to have its strongest year in office leasing since 2000, with AI companies among the firms competing for the limited space available.",
+        "s": 11.81,
+        "e": 19.68
+      },
+      {
+        "t": "The race for space shows AI's growth reaching beyond data centers into the offices of a city that has little room to spare.",
+        "s": 19.68,
+        "e": 26.64
+      }
+    ]
+  },
+  {
+    "title": "TSMC considers Texas for new $22B plant as Arizona waits in wings",
+    "href": "story-2026-11-30-tsmc-considers-texas-for-new-22b-plant-as-arizona-waits-in-wings.mp3",
+    "size_bytes": 328446,
+    "sentences": [
+      {
+        "t": "TSMC considers Texas for new $22B plant as Arizona waits in wings",
+        "s": 0.0,
+        "e": 4.79
+      },
+      {
+        "t": "Taiwan Semiconductor Manufacturing Co. is considering a $22 billion factory in an east Texas county, according to a filing with the Texas Comptroller, and the plan hinges on property tax incentives.",
+        "s": 4.79,
+        "e": 17.15
+      },
+      {
+        "t": "If the Texas application is not approved, TSMC may instead buy more land in Arizona and expand further there, near its existing operations in North Phoenix.",
+        "s": 17.15,
+        "e": 27.52
+      },
+      {
+        "t": "TSMC's plans call for billions in investment and more than 2,000 permanent jobs; the company confirmed to The Arizona Republic that it is currently considering a Texas investment.",
+        "s": 27.52,
+        "e": 38.69
+      }
+    ]
+  },
+  {
+    "title": "Deputy K-9 sniffs out 35 pounds of suspected meth during traffic stop in Payson",
+    "href": "story-2026-11-30-deputy-k-9-sniffs-out-35-pounds-of-suspected-meth-during-traffic-stop-in-payson.mp3",
+    "size_bytes": 224766,
+    "sentences": [
+      {
+        "t": "Deputy K-9 sniffs out 35 pounds of suspected meth during traffic stop in Payson",
+        "s": 0.0,
+        "e": 4.87
+      },
+      {
+        "t": "Deputies in Payson say K-9 Whiskey alerted during an early Sunday traffic stop near the Beeline Highway, leading deputies to about 35 pounds of suspected methamphetamine in the vehicle.",
+        "s": 4.87,
+        "e": 14.95
+      },
+      {
+        "t": "Two women in the vehicle were taken into custody after the find, Arizona's Family reported.",
+        "s": 14.95,
+        "e": 20.17
+      },
+      {
+        "t": "The sheriff's office shared a photo of Whiskey on the patrol vehicle beside the seized packages.",
+        "s": 20.17,
+        "e": 25.73
+      }
+    ]
+  }
+]
