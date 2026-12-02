@@ -1,0 +1,336 @@
+[
+  {
+    "title": "Amateur astronomers and AI spot a potential dwarf planet",
+    "href": "story-2026-12-02-amateur-astronomers-and-ai-spot-a-potential-dwarf-planet.mp3",
+    "size_bytes": 360318,
+    "sentences": [
+      {
+        "t": "Amateur astronomers and AI spot a potential dwarf planet",
+        "s": 0.0,
+        "e": 3.73
+      },
+      {
+        "t": "Software engineers Joshua Wolk and Luke Farritor, with AI researcher Will DePue, used Anthropic's Claude and other commercial AI models to write code searching early Vera C.",
+        "s": 3.73,
+        "e": 14.91
+      },
+      {
+        "t": "Rubin Observatory data for slow-moving objects near the galactic plane.",
+        "s": 14.91,
+        "e": 19.06
+      },
+      {
+        "t": "The AI-assisted code first detected the candidate, confirmed by matching roughly 50 billion potential orbits to archived telescope data; Rubin astronomer Mario Juric verified it is probably real.",
+        "s": 19.06,
+        "e": 30.66
+      },
+      {
+        "t": "The object is about 365 miles (590 km) across, on an eccentric orbit of 32 to 79 AU; it is not yet formally recognized by the International Astronomical Union.",
+        "s": 30.66,
+        "e": 42.67
+      }
+    ]
+  },
+  {
+    "title": "AI heart attack predictor developed in Oxford approved for NHS use",
+    "href": "story-2026-12-02-ai-heart-attack-predictor-developed-in-oxford-approved-for-nhs-use.mp3",
+    "size_bytes": 377982,
+    "sentences": [
+      {
+        "t": "AI heart attack predictor developed in Oxford approved for NHS use",
+        "s": 0.0,
+        "e": 3.95
+      },
+      {
+        "t": "An artificial intelligence tool which can predict heart attacks a decade in advance has been approved for use on the NHS; CaRi-Heart, developed by Oxford University spin-off Caristo Diagnostics, can now be given to all patients in England who suffer chest pain and go on to have a cardiac CT scan.",
+        "s": 3.95,
+        "e": 22.26
+      },
+      {
+        "t": "The tool works by looking for hidden inflammation in the fat surrounding the coronary arteries, which is a key warning sign of a future heart attack.",
+        "s": 22.26,
+        "e": 31.6
+      },
+      {
+        "t": "University of Oxford data suggests there could be 129 fewer cardiac deaths, 96 fewer heart attacks, 22 fewer strokes, and 68 fewer cases of heart failure for every 5,000 people whose CT scans are analysed using CaRi-Heart.",
+        "s": 31.6,
+        "e": 44.88
+      }
+    ]
+  },
+  {
+    "title": "How smart glasses and AI can help Hereford blind students with independence",
+    "href": "story-2026-12-02-how-smart-glasses-and-ai-can-help-hereford-blind-students-with-independence.mp3",
+    "size_bytes": 339582,
+    "sentences": [
+      {
+        "t": "How smart glasses and AI can help Hereford blind students with independence",
+        "s": 0.0,
+        "e": 4.86
+      },
+      {
+        "t": "Students at Hereford's Royal National College for the Blind are using artificial intelligence-powered technology to help boost their independence; Dayzie, 18, uses Meta AI smart glasses, allowing her to access information through voice commands without needing to hold a phone.",
+        "s": 4.86,
+        "e": 21.05
+      },
+      {
+        "t": "Fellow student Musa, 21, regularly uses the Be My Eyes app, which can describe surroundings and identify nearby businesses.",
+        "s": 21.05,
+        "e": 28.74
+      },
+      {
+        "t": "The college is aiming to raise 5,000 pounds through its What If campaign to fund trials of tools including smart glasses, accessibility apps and the WeWalk smart cane.",
+        "s": 28.74,
+        "e": 40.08
+      }
+    ]
+  },
+  {
+    "title": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+    "href": "story-2026-12-02-amazon-unveils-new-open-weight-ai-model-faster-chip-at-annual-conference.mp3",
+    "size_bytes": 349566,
+    "sentences": [
+      {
+        "t": "Amazon unveils new open-weight AI model, faster chip at annual conference",
+        "s": 0.0,
+        "e": 4.41
+      },
+      {
+        "t": "Amazon unveiled Ergo, an open-weight model built for agentic coding and professional work, at its Las Vegas annual conference on Tuesday; it generates over 400 output tokens per second on Amazon Bedrock running on Trainium3.",
+        "s": 4.41,
+        "e": 18.46
+      },
+      {
+        "t": "Amazon also launched Trainium3SR, an inference chip with more on-chip memory so a group of chips can hold the whole model on-chip and speed responses.",
+        "s": 18.46,
+        "e": 28.49
+      },
+      {
+        "t": "Amazon said Trainium4, due in the second half of 2027, shows a tenfold computing-power increase versus Trainium3; AI agents used in chip design helped produce a circuit nearly 30% more energy efficient.",
+        "s": 28.49,
+        "e": 41.33
+      }
+    ]
+  },
+  {
+    "title": "Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports",
+    "href": "story-2026-12-02-nvidia-to-supply-over-200-000-chips-to-israel-as-u-s-expands-mideast-semiconduct.mp3",
+    "size_bytes": 281598,
+    "sentences": [
+      {
+        "t": "Nvidia to Supply Over 200,000 Chips to Israel as U.S. Expands Mideast Semiconductor Exports",
+        "s": 0.0,
+        "e": 5.61
+      },
+      {
+        "t": "Nvidia said it would deploy more than 200,000 Blackwell and Rubin GPUs across AI factories in Israel through 2030 to expand AI compute capacity.",
+        "s": 5.61,
+        "e": 15.21
+      },
+      {
+        "t": "The announcement was Nvidia's first major deal since Jensen Huang's resignation and reinstatement as CEO.",
+        "s": 15.21,
+        "e": 21.22
+      },
+      {
+        "t": "It follows a U.S.",
+        "s": 21.22,
+        "e": 22.82
+      },
+      {
+        "t": "Commerce Department deal authorizing export of up to 300,000 advanced chips to Qatar through 2028, including up to 100,000 for QAI, Qatar's national AI company.",
+        "s": 22.82,
+        "e": 32.83
+      }
+    ]
+  },
+  {
+    "title": "Nasdaq futures slip as AI rebound loses momentum",
+    "href": "story-2026-12-02-nasdaq-futures-slip-as-ai-rebound-loses-momentum.mp3",
+    "size_bytes": 341886,
+    "sentences": [
+      {
+        "t": "Nasdaq futures slip as AI rebound loses momentum",
+        "s": 0.0,
+        "e": 3.76
+      },
+      {
+        "t": "Nasdaq 100 futures fell 1% on Wednesday as investors paused after a recovery in AI shares and reassessed odds of a 50-basis-point Fed hike next week.",
+        "s": 3.76,
+        "e": 15.96
+      },
+      {
+        "t": "Nvidia was down 2.4% premarket; Micron fell 3.7%, AMD 4%, Broadcom 2.2%, and CoreWeave, Nebius and Iren dropped 5.1 to 5.7%.",
+        "s": 15.96,
+        "e": 25.82
+      },
+      {
+        "t": "Tuesday data pointed to U.S. resilience: job openings rose unexpectedly in October and manufacturing activity held near multi-year highs in November; the Nasdaq Composite remains about 10% off its record close.",
+        "s": 25.82,
+        "e": 40.37
+      }
+    ]
+  },
+  {
+    "title": "Iran says attacks on data centers would threaten a Great Depression. Experts disagree",
+    "href": "story-2026-12-02-iran-says-attacks-on-data-centers-would-threaten-a-great-depression-experts-disa.mp3",
+    "size_bytes": 443838,
+    "sentences": [
+      {
+        "t": "Iran says attacks on data centers would threaten a Great Depression. Experts disagree",
+        "s": 0.0,
+        "e": 5.23
+      },
+      {
+        "t": "Iran's Supreme National Security Council head Mohsen Rezaei told CNN Tehran would target Gulf data centers, many with U.S. investment, if conflict with the U.S. erupted again, claiming it would send the U.S. into a new Great Depression.",
+        "s": 5.23,
+        "e": 20.52
+      },
+      {
+        "t": "Half a dozen analysts consulted by CNN said widespread, sustained attacks would seriously hit regional economies but would not paralyze global networks or the American economy; only about 3% of the world's commercial data centers are in the Middle East.",
+        "s": 20.52,
+        "e": 36.62
+      },
+      {
+        "t": "Gulf Cooperation Council states host about 115 existing data centers, with Saudi Arabia planning about 3.8 GW of IT capacity; state funds are investing hundreds of billions in AI infrastructure, with Amazon, Google, Microsoft, Nvidia and OpenAI present in the region.",
+        "s": 36.62,
+        "e": 53.11
+      }
+    ]
+  },
+  {
+    "title": "Andy Burnham warns AI reaching a 'tipping point' as he calls for new rules",
+    "href": "story-2026-12-02-andy-burnham-warns-ai-reaching-a-tipping-point-as-he-calls-for-new-rules.mp3",
+    "size_bytes": 415422,
+    "sentences": [
+      {
+        "t": "Andy Burnham warns AI reaching a 'tipping point' as he calls for new rules",
+        "s": 0.0,
+        "e": 4.79
+      },
+      {
+        "t": "Prime Minister Andy Burnham has warned artificial intelligence is reaching a tipping point where it could cause significant harm, adding he will push for world leaders to agree new safeguards next year, with human control of AI, transparency from tech companies, and expert access to monitor the risks.",
+        "s": 4.79,
+        "e": 21.19
+      },
+      {
+        "t": "Burnham also said there were more AI-assisted cyber attacks reported to the National Cyber Security Centre in November alone than in the previous six months combined, and his remarks came as he said AI tools were likely used to carry out a cyber attack on the Department for Work and Pensions.",
+        "s": 21.19,
+        "e": 38.62
+      },
+      {
+        "t": "Conservative Party leader Kemi Badenoch questioned whether Burnham had fully thought out his call for humans to be in control of AI, adding the AI hack into DWP was done by humans.",
+        "s": 38.62,
+        "e": 49.56
+      }
+    ]
+  },
+  {
+    "title": "Parents sue Google to bar Gemini AI tools from classrooms",
+    "href": "story-2026-12-02-parents-sue-google-to-bar-gemini-ai-tools-from-classrooms.mp3",
+    "size_bytes": 447678,
+    "sentences": [
+      {
+        "t": "Parents sue Google to bar Gemini AI tools from classrooms",
+        "s": 0.0,
+        "e": 3.65
+      },
+      {
+        "t": "Parents sued Alphabet's Google on Tuesday, saying its classroom-product policies are designed to force students to use its Gemini AI chatbot and give Google an edge in the AI arms race; the suit, filed in federal court in Texas, seeks no money damages.",
+        "s": 3.65,
+        "e": 19.32
+      },
+      {
+        "t": "It asks the court to remove Gemini from Google's suite of products for schools, or give parents control over enabling Gemini at school; plaintiffs include California families, and the suit says Chromebooks are used in 80% of American classrooms and over 150 million students worldwide use Google classroom products.",
+        "s": 19.32,
+        "e": 37.19
+      },
+      {
+        "t": "The suit says Google turned Gemini on across all schools in August without notice to parents or school leadership; Google spokesman Jose Castaneda said the company will review the claims and that its tools are designed to support classroom learning, with schools controlling classroom technology.",
+        "s": 37.19,
+        "e": 53.59
+      }
+    ]
+  },
+  {
+    "title": "Eating for the gut microbiome could help you stay healthy and prevent chronic diseases",
+    "href": "story-2026-12-02-eating-for-the-gut-microbiome-could-help-you-stay-healthy-and-prevent-chronic-di.mp3",
+    "size_bytes": 419646,
+    "sentences": [
+      {
+        "t": "Eating for the gut microbiome could help you stay healthy and prevent chronic diseases",
+        "s": 0.0,
+        "e": 5.61
+      },
+      {
+        "t": "A 2026 study in Nature Medicine examined diets, health and gut microbiomes in 6,803 Japanese adults; plant-rich diets were associated with less inflammation and an absence of chronic diseases.",
+        "s": 5.61,
+        "e": 17.23
+      },
+      {
+        "t": "A controlled trial cited in the article compared a ketogenic diet with a Mediterranean diet and a very low-fat, plant-rich diet in 42 adults with obesity, fatty liver disease and elevated blood sugar; all groups lost around 10% of body weight, and the ketogenic group lost more liver fat and its livers responded better to insulin.",
+        "s": 17.23,
+        "e": 39.67
+      },
+      {
+        "t": "The article notes there were no significant differences between groups in LDL cholesterol, and that short-term metabolic improvements do not by themselves show long-term disease risk.",
+        "s": 39.67,
+        "e": 50.09
+      }
+    ]
+  },
+  {
+    "title": "Arizona storm timeline. When wind, rain and maybe snow arrive near you",
+    "href": "story-2026-12-02-arizona-storm-timeline-when-wind-rain-and-maybe-snow-arrive-near-you.mp3",
+    "size_bytes": 487422,
+    "sentences": [
+      {
+        "t": "Arizona storm timeline. When wind, rain and maybe snow arrive near you",
+        "s": 0.0,
+        "e": 4.72
+      },
+      {
+        "t": "A widespread storm ends calm, warm November weather in Arizona, with impacts from midday Tuesday, December 1 through Wednesday, December 2; the strongest line moves through central Arizona near midnight, then eastern Arizona early Wednesday.",
+        "s": 4.72,
+        "e": 18.47
+      },
+      {
+        "t": "Arizona is marked for a slight risk of excessive rainfall along the Mogollon Rim and southward, with scattered flash floods possible; a flood watch goes into effect Tuesday at 11 p.m. in Gila County (Payson's county), northeastern Maricopa, Yavapai and southern Mohave counties, for 1- to 2-inch rainfall totals through Wednesday afternoon.",
+        "s": 18.47,
+        "e": 38.91
+      },
+      {
+        "t": "Areas to the northeast and along the Rim could see closer to 2 inches of rain; statewide sustained winds could reach 35 mph with gusts of 40 to 50 mph, and snow levels around 7,500 feet could drop to about 6,500 feet by Wednesday morning, with a rain/snow mix possible.",
+        "s": 38.91,
+        "e": 58.56
+      }
+    ]
+  },
+  {
+    "title": "Battery Pack Prices Rise 5% to $117 per Kilowatt-Hour, as Storage Demand and Policy Changes Push Up Costs: BloombergNEF",
+    "href": "story-2026-12-02-battery-pack-prices-rise-5-to-117-per-kilowatt-hour-as-storage-demand-and-policy.mp3",
+    "size_bytes": 445758,
+    "sentences": [
+      {
+        "t": "Battery Pack Prices Rise 5% to $117 per Kilowatt-Hour, as Storage Demand and Policy Changes Push Up Costs: BloombergNEF",
+        "s": 0.0,
+        "e": 9.22
+      },
+      {
+        "t": "Global battery pack prices rose 5% in real terms in 2026 to a volume-weighted average of $117 per kilowatt-hour, only the second annual increase since BloombergNEF began tracking prices in 2010.",
+        "s": 9.22,
+        "e": 24.25
+      },
+      {
+        "t": "Stationary storage saw the sharpest increase: the volume-weighted average battery rack price rose 23% to $89 per kilowatt-hour, and stationary storage remains the lowest-priced battery segment.",
+        "s": 24.25,
+        "e": 36.86
+      },
+      {
+        "t": "North American pack prices rose 16% to $145 per kilowatt-hour, the largest regional increase, while China retained the lowest average at $88 per kilowatt-hour; BloombergNEF expects average pack prices to decline again in 2027.",
+        "s": 36.86,
+        "e": 53.35
+      }
+    ]
+  }
+]
