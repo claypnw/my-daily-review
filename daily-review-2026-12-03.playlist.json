@@ -1,0 +1,464 @@
+[
+  {
+    "title": "Serve Robotics launches AI model for faster robots, fewer human interventions",
+    "href": "story-2026-12-03-serve-robotics-launches-ai-model-for-faster-robots-fewer-human-interventions.mp3",
+    "size_bytes": 259326,
+    "sentences": [
+      {
+        "t": "Serve Robotics launches AI model for faster robots, fewer human interventions",
+        "s": 0.0,
+        "e": 4.13
+      },
+      {
+        "t": "Serve Robotics rolled out the Serve Shared-Space Foundation Model to help its sidewalk delivery robots navigate more efficiently and cut reliance on human supervisors.",
+        "s": 4.13,
+        "e": 13.15
+      },
+      {
+        "t": "The model uses data from a fleet of more than 2,000 robots and uses lidar and cameras to read social cues and adjust its path.",
+        "s": 13.15,
+        "e": 22.54
+      },
+      {
+        "t": "Serve said the model has cut human interventions by one-third while increasing speed in crowded places by more than 50%.",
+        "s": 22.54,
+        "e": 30.05
+      }
+    ]
+  },
+  {
+    "title": "US tech companies tell organizations to migrate to advanced encryption 'as soon as possible'",
+    "href": "story-2026-12-03-us-tech-companies-tell-organizations-to-migrate-to-advanced-encryption-as-soon-a.mp3",
+    "size_bytes": 282558,
+    "sentences": [
+      {
+        "t": "US tech companies tell organizations to migrate to advanced encryption 'as soon as possible'",
+        "s": 0.0,
+        "e": 6.07
+      },
+      {
+        "t": "A coalition of US tech companies issued a late-night call for organizations to accelerate the move to advanced encryption as soon as possible.",
+        "s": 6.07,
+        "e": 16.04
+      },
+      {
+        "t": "OpenAI, Anthropic, Cloudflare, Microsoft, Google, Oracle and Apple were among the signatories urging adoption of post-quantum cryptography.",
+        "s": 16.04,
+        "e": 23.41
+      },
+      {
+        "t": "The call followed an NSA statement that unspecified discoveries by leading AI companies pose a significant threat to cryptographic systems in use.",
+        "s": 23.41,
+        "e": 32.95
+      }
+    ]
+  },
+  {
+    "title": "Huang pledges to collaborate on national security amid congressional scrutiny",
+    "href": "story-2026-12-03-huang-pledges-to-collaborate-on-national-security-amid-congressional-scrutiny.mp3",
+    "size_bytes": 247038,
+    "sentences": [
+      {
+        "t": "Huang pledges to collaborate on national security amid congressional scrutiny",
+        "s": 0.0,
+        "e": 3.75
+      },
+      {
+        "t": "Nvidia CEO Jensen Huang pledged to always keep national security in mind in remarks on Dec.",
+        "s": 3.75,
+        "e": 9.75
+      },
+      {
+        "t": "2 at his company's tech conference in Washington.",
+        "s": 9.75,
+        "e": 12.76
+      },
+      {
+        "t": "The remarks came between days of testimony to lawmakers about export restrictions for advanced AI chips and his relationship with a suspected Chinese spy.",
+        "s": 12.76,
+        "e": 21.76
+      },
+      {
+        "t": "Huang said Nvidia needs to spend more time in Washington and that collaboration with government is really important.",
+        "s": 21.76,
+        "e": 28.51
+      }
+    ]
+  },
+  {
+    "title": "What the interrogation of Jensen Huang is really all about",
+    "href": "story-2026-12-03-what-the-interrogation-of-jensen-huang-is-really-all-about.mp3",
+    "size_bytes": 250302,
+    "sentences": [
+      {
+        "t": "What the interrogation of Jensen Huang is really all about",
+        "s": 0.0,
+        "e": 3.25
+      },
+      {
+        "t": "CNN says the conviction that the United States must stay ahead of China in the AI race is at the core of the Nvidia scandal that put Huang in the hot seat on Capitol Hill.",
+        "s": 3.25,
+        "e": 14.62
+      },
+      {
+        "t": "China's government has unveiled a roadmap to become the world's AI leader by the end of this decade, with massive funding and resources.",
+        "s": 14.62,
+        "e": 22.1
+      },
+      {
+        "t": "US options include export controls, selling lower-power chips to China, and cooperation on limiting the more harmful threats AI could enable.",
+        "s": 22.1,
+        "e": 28.92
+      }
+    ]
+  },
+  {
+    "title": "Jensen Huang denies providing sensitive Nvidia information to Alice Huang",
+    "href": "story-2026-12-03-jensen-huang-denies-providing-sensitive-nvidia-information-to-alice-huang.mp3",
+    "size_bytes": 225918,
+    "sentences": [
+      {
+        "t": "Jensen Huang denies providing sensitive Nvidia information to Alice Huang",
+        "s": 0.0,
+        "e": 3.4
+      },
+      {
+        "t": "Jensen Huang said he does not believe he ever provided sensitive or confidential information about Nvidia to Alice Huang.",
+        "s": 3.4,
+        "e": 9.87
+      },
+      {
+        "t": "The two House committee chairmen who interviewed him said he was not as forthcoming as they had hoped after an affair with an alleged Chinese spy.",
+        "s": 9.87,
+        "e": 18.72
+      },
+      {
+        "t": "Huang said Nvidia has complied with all export control and national security laws and denied that Megaspeed diverted chips to China.",
+        "s": 18.72,
+        "e": 25.87
+      }
+    ]
+  },
+  {
+    "title": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off",
+    "href": "story-2026-12-03-nvidia-and-other-ai-stocks-rise-and-help-wall-street-recover-more-of-its-sell-of.mp3",
+    "size_bytes": 293118,
+    "sentences": [
+      {
+        "t": "Nvidia and other AI stocks rise and help Wall Street recover more of its sell-off",
+        "s": 0.0,
+        "e": 5.91
+      },
+      {
+        "t": "Tech and AI stocks rose again on Tuesday, clawing back more of their brutal sell-off, with the S&P 500 up 0.7% and the Nasdaq composite up 1%.",
+        "s": 5.91,
+        "e": 16.55
+      },
+      {
+        "t": "Nvidia rose 3.4% and was the strongest single force lifting the S&P 500, while Broadcom rose 5.1% and Advanced Micro Devices climbed 7.6%.",
+        "s": 16.55,
+        "e": 25.61
+      },
+      {
+        "t": "Worries about higher interest rates kept other stocks in check, and the 10-year Treasury yield rose to 5.05% after stronger economic reports.",
+        "s": 25.61,
+        "e": 34.27
+      }
+    ]
+  },
+  {
+    "title": "Huang's Washington trip made the Nvidia scandal worse \u2014 and there's more to come",
+    "href": "story-2026-12-03-huang-s-washington-trip-made-the-nvidia-scandal-worse-and-there-s-more-to-come.mp3",
+    "size_bytes": 248382,
+    "sentences": [
+      {
+        "t": "Huang's Washington trip made the Nvidia scandal worse \u2014 and there's more to come",
+        "s": 0.0,
+        "e": 5.58
+      },
+      {
+        "t": "CNN reports Jensen Huang's trip to Washington made the unfolding Nvidia scandal worse for him, his company, his industry and the administration.",
+        "s": 5.58,
+        "e": 14.34
+      },
+      {
+        "t": "Lawmakers said Huang failed to recall basic facts, and Nvidia counsel Tim Teter's private testimony on Wednesday contradicted some of Huang's claims.",
+        "s": 14.34,
+        "e": 23.1
+      },
+      {
+        "t": "Huang faces a public hearing in the Senate Banking Committee on Thursday, Dec.",
+        "s": 23.1,
+        "e": 28.28
+      },
+      {
+        "t": "3.",
+        "s": 28.28,
+        "e": 28.68
+      }
+    ]
+  },
+  {
+    "title": "Ro Khanna says JD Vance urged Nvidia board to reinstate Jensen Huang",
+    "href": "story-2026-12-03-ro-khanna-says-jd-vance-urged-nvidia-board-to-reinstate-jensen-huang.mp3",
+    "size_bytes": 248382,
+    "sentences": [
+      {
+        "t": "Ro Khanna says JD Vance urged Nvidia board to reinstate Jensen Huang",
+        "s": 0.0,
+        "e": 4.53
+      },
+      {
+        "t": "Vice President JD Vance called Nvidia's board to convince them to reinstate Jensen Huang as CEO 11 days after he was fired, Rep.",
+        "s": 4.53,
+        "e": 13.21
+      },
+      {
+        "t": "Ro Khanna said.",
+        "s": 13.21,
+        "e": 14.34
+      },
+      {
+        "t": "Huang resigned on Nov.",
+        "s": 14.34,
+        "e": 15.85
+      },
+      {
+        "t": "12 and the board reversed course and reinstated him on Nov.",
+        "s": 15.85,
+        "e": 20.0
+      },
+      {
+        "t": "23 after input from senior levels of the US government.",
+        "s": 20.0,
+        "e": 23.77
+      },
+      {
+        "t": "Khanna said Huang denied any knowledge of advanced AI Blackwell chips reaching China.",
+        "s": 23.77,
+        "e": 28.68
+      }
+    ]
+  },
+  {
+    "title": "Nvidia CEO Huang splits from Trump admin on company under investigation",
+    "href": "story-2026-12-03-nvidia-ceo-huang-splits-from-trump-admin-on-company-under-investigation.mp3",
+    "size_bytes": 250878,
+    "sentences": [
+      {
+        "t": "Nvidia CEO Huang splits from Trump admin on company under investigation",
+        "s": 0.0,
+        "e": 4.31
+      },
+      {
+        "t": "Huang told lawmakers he did not believe Megaspeed, the Singaporean company under federal investigation, was diverting key technology to China.",
+        "s": 4.31,
+        "e": 12.15
+      },
+      {
+        "t": "The Commerce Department had been monitoring Megaspeed for potential semiconductor diversion since 2024 and officials began an investigation that year.",
+        "s": 12.15,
+        "e": 19.98
+      },
+      {
+        "t": "Huang's and the Commerce Department's timelines sit at the center of investigations into whether restricted US AI chips were knowingly diverted to China.",
+        "s": 19.98,
+        "e": 28.99
+      }
+    ]
+  },
+  {
+    "title": "Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center",
+    "href": "story-2026-12-03-vistra-diamondback-form-jv-to-build-2-3-billion-texas-power-project-for-ai-data.mp3",
+    "size_bytes": 340158,
+    "sentences": [
+      {
+        "t": "Vistra, Diamondback form JV to build $2.3 billion Texas power project for AI data center",
+        "s": 0.0,
+        "e": 6.15
+      },
+      {
+        "t": "Vistra, Diamondback Energy and KKR-backed Helix Digital Infrastructure formed a joint venture to build a power project in West Texas for an AI data center campus.",
+        "s": 6.15,
+        "e": 16.8
+      },
+      {
+        "t": "The companies plan to invest about $2.3 billion in the first phase to deploy 486 megawatts of modular natural gas generation and battery storage at Bryant Ranch near Midland, Texas.",
+        "s": 16.8,
+        "e": 29.09
+      },
+      {
+        "t": "Phase-one operations are targeted to begin in the fourth quarter of 2027, with an eventual grid connection of up to 800 megawatts anticipated as early as 2029.",
+        "s": 29.09,
+        "e": 40.15
+      }
+    ]
+  },
+  {
+    "title": "When Friends Ask How You Lost Weight After 60",
+    "href": "story-2026-12-03-when-friends-ask-how-you-lost-weight-after-60.mp3",
+    "size_bytes": 224766,
+    "sentences": [
+      {
+        "t": "When Friends Ask How You Lost Weight After 60",
+        "s": 0.0,
+        "e": 3.22
+      },
+      {
+        "t": "Carnivore Weekly's latest item, dated December 2, 2026, takes up what happens when friends notice weight loss after 60 and start asking what you did.",
+        "s": 3.22,
+        "e": 12.15
+      },
+      {
+        "t": "The piece says some friends will not like the answer, and lays out how readers handle those conversations.",
+        "s": 12.15,
+        "e": 18.58
+      },
+      {
+        "t": "It is the newest item in Carnivore Weekly's latest list, ahead of its December 1 item on gastroparesis and carnivore.",
+        "s": 18.58,
+        "e": 25.73
+      }
+    ]
+  },
+  {
+    "title": "Keto diet: Protein content may affect weight loss, mouse study says",
+    "href": "story-2026-12-03-keto-diet-protein-content-may-affect-weight-loss-mouse-study-says.mp3",
+    "size_bytes": 282366,
+    "sentences": [
+      {
+        "t": "Keto diet: Protein content may affect weight loss, mouse study says",
+        "s": 0.0,
+        "e": 4.07
+      },
+      {
+        "t": "A Rockefeller University mouse study, published in Cell Metabolism, tested whether the protein level in a keto diet affects weight loss.",
+        "s": 4.07,
+        "e": 11.84
+      },
+      {
+        "t": "Mice on a 5% protein keto diet ate about 40% less and lost weight, while mice on a 10% protein diet ate more and gained weight, though both groups were in ketosis.",
+        "s": 11.84,
+        "e": 23.68
+      },
+      {
+        "t": "Genes also mattered: mice with different genetic makeup responded differently, and experts cautioned people not to restrict protein to the levels given to the mice.",
+        "s": 23.68,
+        "e": 32.93
+      }
+    ]
+  },
+  {
+    "title": "Tonto-TV News - Wednesday December 2nd, 2026",
+    "href": "story-2026-12-03-tonto-tv-news-wednesday-december-2nd-2026.mp3",
+    "size_bytes": 219966,
+    "sentences": [
+      {
+        "t": "Tonto-TV News - Wednesday December 2nd, 2026",
+        "s": 0.0,
+        "e": 2.75
+      },
+      {
+        "t": "Powerful overnight storms left thousands of Arizonans without electricity, with portions of Tonto Basin spending nearly eight hours in the dark.",
+        "s": 2.75,
+        "e": 10.99
+      },
+      {
+        "t": "Payson firefighters are urging residents to prepare for additional rainfall and potentially dangerous flooding.",
+        "s": 10.99,
+        "e": 16.49
+      },
+      {
+        "t": "The Gila County Sheriff's Office is asking for help locating a man missing from the Christopher Creek area for nearly a month.",
+        "s": 16.49,
+        "e": 25.13
+      }
+    ]
+  },
+  {
+    "title": "Winter storm moves across Arizona, swelling rivers and prompting rescues",
+    "href": "story-2026-12-03-winter-storm-moves-across-arizona-swelling-rivers-and-prompting-rescues.mp3",
+    "size_bytes": 259518,
+    "sentences": [
+      {
+        "t": "Winter storm moves across Arizona, swelling rivers and prompting rescues",
+        "s": 0.0,
+        "e": 3.5
+      },
+      {
+        "t": "A severe winter storm that moved through Arizona on Dec.",
+        "s": 3.5,
+        "e": 6.99
+      },
+      {
+        "t": "2 resulted in flooding, and in some cases people had to be rescued.",
+        "s": 6.99,
+        "e": 11.54
+      },
+      {
+        "t": "Flash flood warnings were in effect for several rivers, including the Agua Fria near Black Canyon City, Oak Creek near Sedona, Cave Creek and the Hassayampa River.",
+        "s": 11.54,
+        "e": 20.98
+      },
+      {
+        "t": "First responders handled three water rescues in about an hour, and heavy rain and mountain snow were expected to continue for eastern Arizona through the night.",
+        "s": 20.98,
+        "e": 30.07
+      }
+    ]
+  },
+  {
+    "title": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts",
+    "href": "story-2026-12-03-energy-developers-lawmakers-find-common-ground-on-permitting-changes-after-years.mp3",
+    "size_bytes": 291966,
+    "sentences": [
+      {
+        "t": "Energy developers, lawmakers find common ground on permitting changes after years of failed efforts",
+        "s": 0.0,
+        "e": 5.08
+      },
+      {
+        "t": "Congress has passed a sweeping overhaul of the federal permitting system to make it easier to build big energy projects, from power plants to transmission lines.",
+        "s": 5.08,
+        "e": 14.52
+      },
+      {
+        "t": "Supporters say the bill will ensure data centers do not increase electricity bills for consumers, in part by requiring tech companies to pay for upgrades to the transmission network.",
+        "s": 14.52,
+        "e": 25.05
+      },
+      {
+        "t": "The bill will likely cut permitting time by more than half and lead to more multi-state transmission lines, unlocking access to renewable power, including solar.",
+        "s": 25.05,
+        "e": 34.13
+      }
+    ]
+  },
+  {
+    "title": "InCommodities, MaxSolar sign PPA for hybrid solar, battery park in Germany",
+    "href": "story-2026-12-03-incommodities-maxsolar-sign-ppa-for-hybrid-solar-battery-park-in-germany.mp3",
+    "size_bytes": 269502,
+    "sentences": [
+      {
+        "t": "InCommodities, MaxSolar sign PPA for hybrid solar, battery park in Germany",
+        "s": 0.0,
+        "e": 4.31
+      },
+      {
+        "t": "Denmark's InCommodities Asset Management signed a power purchase agreement with MaxSolar for a joint solar plant and battery in Germany.",
+        "s": 4.31,
+        "e": 12.14
+      },
+      {
+        "t": "The hybrid agreement will run for seven years from 2028, with InCommodities taking all the produced power and managing the battery storage system on site.",
+        "s": 12.14,
+        "e": 21.92
+      },
+      {
+        "t": "The Grossenwiehe project comprises a solar park of 69 megawatts and a battery system of 30 megawatts of output and 60 megawatt-hours of storage.",
+        "s": 21.92,
+        "e": 31.32
+      }
+    ]
+  }
+]
