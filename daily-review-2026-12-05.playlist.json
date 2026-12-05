@@ -1,0 +1,316 @@
+[
+  {
+    "title": "AI reveals why deadly brain cancer may be so difficult to stop",
+    "href": "story-2026-12-05-ai-reveals-why-deadly-brain-cancer-may-be-so-difficult-to-stop.mp3",
+    "size_bytes": 639102,
+    "sentences": [
+      {
+        "t": "AI reveals why deadly brain cancer may be so difficult to stop",
+        "s": 0.0,
+        "e": 5.34
+      },
+      {
+        "t": "Uppsala University researchers built GlioTrace, combining AI with live imaging to track thousands of individual glioblastoma cells through living brain tissue, in a study published in Nature Communications.",
+        "s": 5.34,
+        "e": 17.78
+      },
+      {
+        "t": "The team found individual cancer cells can switch shape and movement patterns within a few days, traveling along blood vessels or dispersing through tissue.",
+        "s": 17.78,
+        "e": 28.45
+      },
+      {
+        "t": "Two compounds slowed tumor cell movement in tests, while combining radiation with chemotherapy increased the share of fast-moving cells in some tumor models.",
+        "s": 28.45,
+        "e": 38.68
+      }
+    ]
+  },
+  {
+    "title": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say",
+    "href": "story-2026-12-05-blacklisted-chinese-ai-firm-trained-models-using-company-reliant-on-nvidia-chips.mp3",
+    "size_bytes": 812670,
+    "sentences": [
+      {
+        "t": "Blacklisted Chinese AI firm trained models using company reliant on Nvidia chips, researchers say",
+        "s": 0.0,
+        "e": 5.78
+      },
+      {
+        "t": "A Chinese AI firm blacklisted by the Commerce Department trains its AI models using computing power that appears to draw heavily on Nvidia chips, according to new research shared exclusively with CNN.",
+        "s": 5.78,
+        "e": 18.98
+      },
+      {
+        "t": "The research, from intelligence firm Tesari, drew on Chinese business records to identify an extensive relationship between Zhipu and a Chinese cloud computing firm called Capital Online, which lists Nvidia as the supplier of the majority of its computing chips.",
+        "s": 18.98,
+        "e": 35.49
+      },
+      {
+        "t": "Zhipu's AI model is one of several models that are part of a hacking tool that US officials suspect has been used in a spate of recent cyberattacks on federal agencies, including the CIA.",
+        "s": 35.49,
+        "e": 49.52
+      }
+    ]
+  },
+  {
+    "title": "Pentagon must act urgently to fix AI 'mismatch,' researchers say",
+    "href": "story-2026-12-05-pentagon-must-act-urgently-to-fix-ai-mismatch-researchers-say.mp3",
+    "size_bytes": 723582,
+    "sentences": [
+      {
+        "t": "Pentagon must act urgently to fix AI 'mismatch,' researchers say",
+        "s": 0.0,
+        "e": 4.15
+      },
+      {
+        "t": "The Pentagon must act urgently to overhaul how it monitors the use of artificial intelligence in national security to keep up with the technology's rapidly accelerating changes, according to a report co-authored by a former Pentagon official.",
+        "s": 4.15,
+        "e": 19.49
+      },
+      {
+        "t": "Researchers at Vanderbilt University's Wicked Problems Lab said the United States faces a mismatch between its strategic vision for AI in national security and the operational reality of deploying AI systems.",
+        "s": 19.49,
+        "e": 32.35
+      },
+      {
+        "t": "The researchers proposed a field guide, based on measurable results and tailored to specific AI capabilities, with an initial release planned in January and updates every three months.",
+        "s": 32.35,
+        "e": 43.96
+      }
+    ]
+  },
+  {
+    "title": "OpenAI, SpaceX reach deal to bring OpenAI models to Grok Build",
+    "href": "story-2026-12-05-openai-spacex-reach-deal-to-bring-openai-models-to-grok-build.mp3",
+    "size_bytes": 367614,
+    "sentences": [
+      {
+        "t": "OpenAI, SpaceX reach deal to bring OpenAI models to Grok Build",
+        "s": 0.0,
+        "e": 4.59
+      },
+      {
+        "t": "OpenAI and SpaceX reached an agreement that will make OpenAI's models available in Grok Build, formerly known as Cursor.",
+        "s": 4.59,
+        "e": 12.53
+      },
+      {
+        "t": "In August, OpenAI had said it planned to stop providing AI models to the coding-tool company now owned by Elon Musk's SpaceX.",
+        "s": 12.53,
+        "e": 21.72
+      }
+    ]
+  },
+  {
+    "title": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+    "href": "story-2026-12-05-bitcoin-tumbles-below-50-000-as-ai-advances-spread-anxiety-about-the-security-of.mp3",
+    "size_bytes": 843390,
+    "sentences": [
+      {
+        "t": "Bitcoin tumbles below $50,000 as AI advances spread anxiety about the security of cryptocurrencies",
+        "s": 0.0,
+        "e": 6.73
+      },
+      {
+        "t": "Bitcoin dropped below $50,000 for the first time in three years on Friday as advances in artificial intelligence spread anxiety about digital security and cryptocurrency assets.",
+        "s": 6.73,
+        "e": 19.23
+      },
+      {
+        "t": "The National Security Agency said AI companies told it of a significant threat to cryptographic systems when AI is combined with advances in quantum computing, while also saying the advances do not present an immediate and widespread threat.",
+        "s": 19.23,
+        "e": 37.5
+      },
+      {
+        "t": "Bitcoin fell another 7% to $49,087 in afternoon trading Friday, down from above $59,000 on Wednesday afternoon, and the value of the worldwide crypto market plunged below $2 trillion.",
+        "s": 37.5,
+        "e": 51.44
+      }
+    ]
+  },
+  {
+    "title": "AI debt selloff exposes growing divide in financing its growth",
+    "href": "story-2026-12-05-ai-debt-selloff-exposes-growing-divide-in-financing-its-growth.mp3",
+    "size_bytes": 750462,
+    "sentences": [
+      {
+        "t": "AI debt selloff exposes growing divide in financing its growth",
+        "s": 0.0,
+        "e": 4.8
+      },
+      {
+        "t": "A selloff in AI-related debt is splitting the sector between companies funded by established earnings and borrowers relying on future revenue, Reuters analysis of LSEG data on 110 bonds showed.",
+        "s": 4.8,
+        "e": 19.22
+      },
+      {
+        "t": "Spreads on data-center project bonds widened by a median 118 basis points over three months, versus 18 basis points for major cloud companies and 30 for chipmakers.",
+        "s": 19.22,
+        "e": 32.19
+      },
+      {
+        "t": "AI-related debt issuance has exceeded $500 billion so far this year, with hyperscalers alone raising $279 billion, more than 2.5 times their bond issuance in all of 2025.",
+        "s": 32.19,
+        "e": 45.64
+      }
+    ]
+  },
+  {
+    "title": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+    "href": "story-2026-12-05-oracle-s-five-year-cds-widens-to-new-peak-bond-yield-hits-record-high.mp3",
+    "size_bytes": 704382,
+    "sentences": [
+      {
+        "t": "Oracle's five-year CDS widens to new peak, bond yield hits record high",
+        "s": 0.0,
+        "e": 5.52
+      },
+      {
+        "t": "Oracle's cost of insuring against default surged to a record, with its five-year credit default swap widening 21.27 basis points to 384.87 basis points, as concerns mounted over its exposure to OpenAI.",
+        "s": 5.52,
+        "e": 20.23
+      },
+      {
+        "t": "Oracle shares dropped 7.8% to their lowest in more than three years, and its 2031 bond yield rose to a record 8.47%.",
+        "s": 20.23,
+        "e": 30.35
+      },
+      {
+        "t": "OpenAI has added hundreds of billions of dollars to Oracle's cloud backlog, but fulfilling those contracts requires costly data-center investment funded partly through debt and stock sales.",
+        "s": 30.35,
+        "e": 42.76
+      }
+    ]
+  },
+  {
+    "title": "Trump attends chip plant event without his 'Babe Ruth' Jensen Huang",
+    "href": "story-2026-12-05-trump-attends-chip-plant-event-without-his-babe-ruth-jensen-huang.mp3",
+    "size_bytes": 708222,
+    "sentences": [
+      {
+        "t": "Trump attends chip plant event without his 'Babe Ruth' Jensen Huang",
+        "s": 0.0,
+        "e": 4.78
+      },
+      {
+        "t": "President Donald Trump attended the groundbreaking of a chip plant in Phoenix, Arizona, on December 4, part of Taiwan Semiconductor Manufacturing Company's expansion, and Nvidia CEO Jensen Huang was conspicuously absent.",
+        "s": 4.78,
+        "e": 18.24
+      },
+      {
+        "t": "Huang, whose company would be the largest customer of TSMC, had the previous day sat through a three-hour Senate Banking Committee hearing over suspected AI chip diversion into China.",
+        "s": 18.24,
+        "e": 30.84
+      },
+      {
+        "t": "At the TSMC event, Trump introduced company heads including Apple chairman Tim Cook and SpaceX CEO Elon Musk, but did not make even a passing reference to Huang.",
+        "s": 30.84,
+        "e": 43.0
+      }
+    ]
+  },
+  {
+    "title": "Gaining Weight After Starting HRT in Menopause",
+    "href": "story-2026-12-05-gaining-weight-after-starting-hrt-in-menopause.mp3",
+    "size_bytes": 703230,
+    "sentences": [
+      {
+        "t": "Gaining Weight After Starting HRT in Menopause",
+        "s": 0.0,
+        "e": 2.72
+      },
+      {
+        "t": "Early weight gain in the first months after starting hormone therapy is usually mostly water, plus shifts in appetite and sleep, not new body fat, and large reviews have not found hormone therapy causes weight gain on average.",
+        "s": 2.72,
+        "e": 17.46
+      },
+      {
+        "t": "On carnivore, the piece advises keeping protein steady at each meal, trimming added fat first if a gain lingers, and keeping salt consistent so water weight does not bounce on top of the hormone shifts.",
+        "s": 17.46,
+        "e": 31.04
+      },
+      {
+        "t": "It advises tracking with a tape measure, a weekly weight average, and clothes fit instead of the daily scale, and leaving any change to hormone therapy itself to the prescriber.",
+        "s": 31.04,
+        "e": 42.68
+      }
+    ]
+  },
+  {
+    "title": "Is Carnivore Backed by Research? What Exists So Far",
+    "href": "story-2026-12-05-is-carnivore-backed-by-research-what-exists-so-far.mp3",
+    "size_bytes": 730110,
+    "sentences": [
+      {
+        "t": "Is Carnivore Backed by Research? What Exists So Far",
+        "s": 0.0,
+        "e": 3.66
+      },
+      {
+        "t": "There are no randomized controlled trials of the carnivore diet yet; most of what is published is one large 2021 online survey of about 2,000 self-selected carnivore eaters, plus a few small case reports and case series.",
+        "s": 3.66,
+        "e": 18.72
+      },
+      {
+        "t": "In that best-known survey people reported feeling better and being very satisfied, but LDL cholesterol was higher on average, and keto or low-carb trials do not count as carnivore evidence because keto includes plants.",
+        "s": 18.72,
+        "e": 32.56
+      },
+      {
+        "t": "The piece suggests tracking weight and waist, blood pressure, fasting glucose and A1c, a full lipid panel, and kidney function with a doctor over a 60- to 90-day trial.",
+        "s": 32.56,
+        "e": 44.36
+      }
+    ]
+  },
+  {
+    "title": "Beloved Payson elk known as 'Buddy' illegally killed within town limits: Game and Fish",
+    "href": "story-2026-12-05-beloved-payson-elk-known-as-buddy-illegally-killed-within-town-limits-game-and-f.mp3",
+    "size_bytes": 687870,
+    "sentences": [
+      {
+        "t": "Beloved Payson elk known as 'Buddy' illegally killed within town limits: Game and Fish",
+        "s": 0.0,
+        "e": 5.62
+      },
+      {
+        "t": "A bull elk known to residents throughout Payson and Star Valley as \"Buddy\" was illegally killed within Payson town limits, according to the Arizona Game and Fish Department.",
+        "s": 5.62,
+        "e": 16.85
+      },
+      {
+        "t": "Game and Fish officials confirm the elk was identified by ear tags 6-230 and 10, and said the animal was illegally taken within Payson town limits, where hunting is prohibited, during an active archery elk hunt in the unit.",
+        "s": 16.85,
+        "e": 32.49
+      },
+      {
+        "t": "The department said it is pursuing criminal charges in connection with the incident, and credited Payson residents for their cooperation in assisting investigators.",
+        "s": 32.49,
+        "e": 41.72
+      }
+    ]
+  },
+  {
+    "title": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+    "href": "story-2026-12-05-oxford-scientists-discover-a-material-that-breaks-a-fundamental-rule-of-solar-en.mp3",
+    "size_bytes": 511614,
+    "sentences": [
+      {
+        "t": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+        "s": 0.0,
+        "e": 6.14
+      },
+      {
+        "t": "An Oxford-led team found bismuth sulfide absorbs light strongly while charges survive longer, cutting electrical charge loss by about 75% compared with conventional materials with similar absorption, in work published in Nature.",
+        "s": 6.14,
+        "e": 21.27
+      },
+      {
+        "t": "Researchers stress this is a physical mechanism, not a completed solar cell; more work is needed for practical solar technologies.",
+        "s": 21.27,
+        "e": 30.72
+      }
+    ]
+  }
+]
