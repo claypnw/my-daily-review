@@ -1,0 +1,250 @@
+[
+  {
+    "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+    "href": "story-2026-12-06-openai-anthropic-speed-up-efforts-to-prevent-cryptography-attacks.mp3",
+    "size_bytes": 756222,
+    "sentences": [
+      {
+        "t": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+        "s": 0.0,
+        "e": 3.63
+      },
+      {
+        "t": "Anthropic and OpenAI said on Saturday they are speeding up safeguards on their models to prevent them being used to attack the cryptography that protects the internet, after testing discovered weaknesses in that cryptography.",
+        "s": 3.63,
+        "e": 17.35
+      },
+      {
+        "t": "The companies said they strongly support moving to post-quantum cryptography standards, which rely on different math principles and do not share the weaknesses, and said the weaknesses pose no immediate threat to the public.",
+        "s": 17.35,
+        "e": 31.07
+      },
+      {
+        "t": "They are bringing forward migration of their own systems to the first half of 2027, with critical systems finishing earlier, and are restricting access to their cryptographic research and withholding the methods used to uncover the weaknesses.",
+        "s": 31.07,
+        "e": 46.0
+      }
+    ]
+  },
+  {
+    "title": "Spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+    "href": "story-2026-12-06-spy-chief-warns-of-ai-s-catastrophic-risks-and-cyber-disruption-ahead.mp3",
+    "size_bytes": 841854,
+    "sentences": [
+      {
+        "t": "Spy chief warns of AI's 'catastrophic risks' and cyber disruption ahead",
+        "s": 0.0,
+        "e": 4.71
+      },
+      {
+        "t": "Britain's spy chief Blaise Metreweli warned at the Doha Forum on Saturday of potentially catastrophic risks from AI and said the world should prepare for a period of broad, complex cyber disruption ahead.",
+        "s": 4.71,
+        "e": 18.83
+      },
+      {
+        "t": "She said MI6 is tracking risks that AI could be used by rogue actors to develop chemical, biological or autonomous weapons, attack critical national infrastructure, and undermine the cryptography that underpins the global economy.",
+        "s": 18.83,
+        "e": 33.38
+      },
+      {
+        "t": "Metreweli urged developers to open their labs to testing and keep humans involved in key decisions, saying no nation can make this technology safe alone and that the UK will use its G20 presidency to forge a global 'AI for Good' agreement.",
+        "s": 33.38,
+        "e": 51.36
+      }
+    ]
+  },
+  {
+    "title": "Retail investors dump stocks as AI buying surges",
+    "href": "story-2026-12-06-retail-investors-dump-stocks-as-ai-buying-surges.mp3",
+    "size_bytes": 774654,
+    "sentences": [
+      {
+        "t": "Retail investors dump stocks as AI buying surges",
+        "s": 0.0,
+        "e": 3.89
+      },
+      {
+        "t": "Individual investors are dumping stocks at the fastest pace in nearly a decade even as they pour billions into AI favorites Nvidia and Anthropic, according to Vanda Research.",
+        "s": 3.89,
+        "e": 17.5
+      },
+      {
+        "t": "Excluding those two companies, retail investors sold a net $1.53 billion in individual stocks in November, their biggest monthly selloff since 2017, while pouring $4.38 billion into Nvidia and $712 million into Anthropic.",
+        "s": 17.5,
+        "e": 33.55
+      },
+      {
+        "t": "Large investment firms, by contrast, have been buying call options through the week, particularly in AI-related companies, in what Vanda called early signs of AI animal spirits returning.",
+        "s": 33.55,
+        "e": 47.16
+      }
+    ]
+  },
+  {
+    "title": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
+    "href": "story-2026-12-06-number-of-billionaires-grows-at-highest-rate-for-five-years-amid-ai-boom-banking.mp3",
+    "size_bytes": 938622,
+    "sentences": [
+      {
+        "t": "Number of billionaires grows at highest rate for five years amid AI boom, banking giant says",
+        "s": 0.0,
+        "e": 7.92
+      },
+      {
+        "t": "Amid the AI boom, the number of billionaires worldwide jumped by more than 13% in a year to 3,302 across 47 markets, exceeding 3,000 for the first time, according to UBS's Billionaire Ambitions Report 2026.",
+        "s": 7.92,
+        "e": 25.24
+      },
+      {
+        "t": "Billionaire wealth rose by nearly 25% in a year to a record $19.7 trillion, with two-thirds belonging to self-made billionaires who made huge gains in technology, AI and financial markets.",
+        "s": 25.24,
+        "e": 40.08
+      },
+      {
+        "t": "UBS classified 440 people as 'moonshot billionaires' holding $5.6 trillion; AI is the main driver of that group, making up 40% of moonshot wealth, and nearly three-quarters of surveyed billionaires planned to increase moonshot investment.",
+        "s": 40.08,
+        "e": 57.4
+      }
+    ]
+  },
+  {
+    "title": "World economy's 'buffers wearing thin' as OECD warns AI sell-off could hamper global growth",
+    "href": "story-2026-12-06-world-economy-s-buffers-wearing-thin-as-oecd-warns-ai-sell-off-could-hamper-glob.mp3",
+    "size_bytes": 1030014,
+    "sentences": [
+      {
+        "t": "World economy's 'buffers wearing thin' as OECD warns AI sell-off could hamper global growth",
+        "s": 0.0,
+        "e": 6.5
+      },
+      {
+        "t": "The OECD upgraded its forecasts to 3.2% global growth this year and 3.3% in both 2027 and 2028, saying AI investments helped boost growth by lifting production and international trade, but warned the buffers cushioning the economy are wearing thin.",
+        "s": 6.5,
+        "e": 25.06
+      },
+      {
+        "t": "The OECD said a risk is an intensification of repricing in financial markets if the strong future returns expected from AI investments do not materialize, and that mounting AI-related debts and complex financing could amplify a correction and spill over to the broader financial system.",
+        "s": 25.06,
+        "e": 45.95
+      },
+      {
+        "t": "Simulations in the report show persistently high energy prices combined with a correction in global equity prices and higher risk premiums could lower global growth by about 0.7 percentage points in 2027 and 0.6 points in 2028.",
+        "s": 45.95,
+        "e": 63.12
+      }
+    ]
+  },
+  {
+    "title": "'They're all trying to outsmart each other': how AI is distorting the jobs market for seekers and recruiters alike",
+    "href": "story-2026-12-06-they-re-all-trying-to-outsmart-each-other-how-ai-is-distorting-the-jobs-market-f.mp3",
+    "size_bytes": 1016190,
+    "sentences": [
+      {
+        "t": "'They're all trying to outsmart each other': how AI is distorting the jobs market for seekers and recruiters alike",
+        "s": 0.0,
+        "e": 8.7
+      },
+      {
+        "t": "AI is distorting job-seeking and recruiting: employers use AI to write job descriptions and screen applications, while candidates use AI to produce applications tailored to those descriptions, in what Hays APAC's Shane Little called a triangular situation where they are all trying to outsmart each other.",
+        "s": 8.7,
+        "e": 29.75
+      },
+      {
+        "t": "Recruiters face record-high applications per job in severely AI-disrupted industries including customer service, call centres and insurance, and AI screening productivity gains of 10-15% are offset by the high application volumes.",
+        "s": 29.75,
+        "e": 43.93
+      },
+      {
+        "t": "University of Sydney associate professor Sunghoon Kim said it is increasingly difficult to identify real signals of competence, as cover letters, resume design and specialist knowledge can be imitated by AI, leading employers to use work samples and live tasks.",
+        "s": 43.93,
+        "e": 62.24
+      }
+    ]
+  },
+  {
+    "title": "TSMC says it has not increased investment in Arizona factory",
+    "href": "story-2026-12-06-tsmc-says-it-has-not-increased-investment-in-arizona-factory.mp3",
+    "size_bytes": 1004670,
+    "sentences": [
+      {
+        "t": "TSMC says it has not increased investment in Arizona factory",
+        "s": 0.0,
+        "e": 4.56
+      },
+      {
+        "t": "Taiwan's TSMC said it had not increased an investment in a chip production campus in Arizona, clarifying that the $100 billion figure announced by its chairman, CC Wei, was part of a previously disclosed total investment of $265 billion.",
+        "s": 4.56,
+        "e": 22.33
+      },
+      {
+        "t": "Wei was joined by US President Donald Trump at a groundbreaking ceremony for the fifth phase of the campus earlier on Friday, after which Trump said the total investment was $365 billion; a White House official reaffirmed the $365 billion total to Reuters.",
+        "s": 22.33,
+        "e": 41.92
+      },
+      {
+        "t": "Including existing and planned projects, TSMC's Arizona operations will comprise 12 chip fabrication and packaging facilities, as well as a research and development center, and building the Phoenix campus is expected to generate 40,000 construction jobs and 18,000 new TSMC jobs, Wei said.",
+        "s": 41.92,
+        "e": 61.52
+      }
+    ]
+  },
+  {
+    "title": "There's a way data centers can lower your electric bills | Opinion",
+    "href": "story-2026-12-06-there-s-a-way-data-centers-can-lower-your-electric-bills-opinion.mp3",
+    "size_bytes": 897534,
+    "sentences": [
+      {
+        "t": "There's a way data centers can lower your electric bills | Opinion",
+        "s": 0.0,
+        "e": 4.48
+      },
+      {
+        "t": "On Dec.",
+        "s": 4.48,
+        "e": 5.22
+      },
+      {
+        "t": "3, President Donald Trump signed the Bipartisan American Affordability and Jobs Act into law, and the opinion piece argues data centers should pay their own way so they do not push household energy bills higher.",
+        "s": 5.22,
+        "e": 18.28
+      },
+      {
+        "t": "Where data centers were on the ballot in November, voters sided against them nearly every time \u2014 41 measures across 10 states \u2014 and nine governors or governors-elect have promised or imposed a pause on new data centers, covering 41% of the power capacity the industry plans to construct, by Cleanview's count.",
+        "s": 18.28,
+        "e": 37.68
+      },
+      {
+        "t": "The piece calls for a battery at every household that wants one, paid for by data centers, and notes Google has inked a deal to fund a gigawatt of flexible capacity from homes and businesses across 13 states, including free or low-cost home batteries in California.",
+        "s": 37.68,
+        "e": 54.84
+      }
+    ]
+  },
+  {
+    "title": "Hot Dogs, Sausage and Deli Meat on Carnivore",
+    "href": "story-2026-12-06-hot-dogs-sausage-and-deli-meat-on-carnivore.mp3",
+    "size_bytes": 986622,
+    "sentences": [
+      {
+        "t": "Hot Dogs, Sausage and Deli Meat on Carnivore",
+        "s": 0.0,
+        "e": 3.33
+      },
+      {
+        "t": "Hot dogs, sausage and deli meat can fit on carnivore as a backup, the piece says, but the label matters: many packaged meats carry sugar, starch fillers and a lot of salt, and a clean product shows 0-1 g of carbs per serving.",
+        "s": 3.33,
+        "e": 21.24
+      },
+      {
+        "t": "Processed meat is sodium-heavy \u2014 one beef hot dog runs roughly 450-600 mg of sodium for only 5-7 g of protein \u2014 so the piece advises going lighter on added salt that day and pairing processed meat with a lean protein such as eggs or roast beef to reach a 30-40 g protein meal target.",
+        "s": 21.24,
+        "e": 44.15
+      },
+      {
+        "t": "It advises capping processed meat at one meal a day and 3-4 meals a week at most, keeping a fresh backup such as cooked ground beef ready, and notes ground beef usually beats hot dogs on protein per dollar.",
+        "s": 44.15,
+        "e": 60.4
+      }
+    ]
+  }
+]
