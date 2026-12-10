@@ -1,0 +1,606 @@
+[
+  {
+    "title": "Canva Unveils Cora: A Breakthrough in Creative AI",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-canva-unveils-cora-a-breakthrough-in-creative-ai.mp3",
+    "size_bytes": 740862,
+    "sentences": [
+      {
+        "t": "Canva Unveils Cora: A Breakthrough in Creative AI",
+        "s": 0.0,
+        "e": 3.5
+      },
+      {
+        "t": "Cora replaces more than a dozen specialised Canva AI agents with a single intelligent agent that natively understands the Canva Design Format, working across presentations, docs, sheets, whiteboards, websites, social posts and video.",
+        "s": 3.5,
+        "e": 17.93
+      },
+      {
+        "t": "Canva says the eight-month rebuild makes Cora more than 90% cheaper to deliver, and in internal evaluations it generated designs at up to 16 times lower cost than leading frontier alternatives.",
+        "s": 17.93,
+        "e": 31.48
+      },
+      {
+        "t": "Cora began rolling out globally on December 8; more than 80 million people already use Canva AI and monthly AI credit use has tripled this year to about one billion credits.",
+        "s": 31.48,
+        "e": 45.04
+      }
+    ]
+  },
+  {
+    "title": "No, the Riemann hypothesis proof is not \u2018alien math\u2019",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-no-the-riemann-hypothesis-proof-is-not-alien-math.mp3",
+    "size_bytes": 793854,
+    "sentences": [
+      {
+        "t": "No, the Riemann hypothesis proof is not \u2018alien math\u2019",
+        "s": 0.0,
+        "e": 4.11
+      },
+      {
+        "t": "Mathematicians worldwide, helped by their own AI agents, are studying the Riemann hypothesis proof that Anthropic employee Levent Alp\u00f6ge produced with an internal version of Claude and posted on November 20.",
+        "s": 4.11,
+        "e": 18.25
+      },
+      {
+        "t": "Anthropic employee Luke Sernau reduced the proof from 17 million lines of Lean code to about 76,000 lines, a size experts can parse; MIT's Andrew Sutherland says the proof is not \"alien\" or incomprehensible to humans.",
+        "s": 18.25,
+        "e": 34.67
+      },
+      {
+        "t": "The argument mirrors Chebyshev's 1852 work, using a \"magic number\" divisible by every prime in a possible clump; who deserves credit \u2014 Alp\u00f6ge or Claude \u2014 remains an open question.",
+        "s": 34.67,
+        "e": 48.36
+      }
+    ]
+  },
+  {
+    "title": "Mathematician reports eight \u2018career-defining\u2019 AI-assisted solutions",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-mathematician-reports-eight-career-defining-ai-assisted-solutions.mp3",
+    "size_bytes": 728574,
+    "sentences": [
+      {
+        "t": "Mathematician reports eight \u2018career-defining\u2019 AI-assisted solutions",
+        "s": 0.0,
+        "e": 2.63
+      },
+      {
+        "t": "Alp\u00f6ge claims, in a post on X, to have solved eight major number-theory problems with Claude's help, including the ABC conjecture, effective versions of Roth's and Mordell's theorems, the Zilber\u2013Pink conjecture, and an improved Riemann hypothesis proof.",
+        "s": 2.63,
+        "e": 18.85
+      },
+      {
+        "t": "The work has not yet been verified and, unlike his earlier results, has not been formalised in Lean, the code that methodically checks proofs for flaws.",
+        "s": 18.85,
+        "e": 30.25
+      },
+      {
+        "t": "University of Reading's Chris Daw says if correct the results would be \"one of the most extraordinary developments in the history of number theory,\" with individual results worthy of a Fields medal.",
+        "s": 30.25,
+        "e": 44.28
+      }
+    ]
+  },
+  {
+    "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-chinese-open-weight-ai-found-to-be-as-good-at-cyber-attacks-as-restricted-us-mod.mp3",
+    "size_bytes": 887550,
+    "sentences": [
+      {
+        "t": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+        "s": 0.0,
+        "e": 6.27
+      },
+      {
+        "t": "The UK AI Security Institute found Moonshot's Kimi K3.1 Pro performed just as well as Anthropic's restricted Mythos model at hacking a simulated business network and a vulnerable website, and it did not refuse any of the researchers' hacking requests.",
+        "s": 6.27,
+        "e": 24.19
+      },
+      {
+        "t": "AISI said Kimi is the first open-weight model to reach this level: \"the capabilities at the frontier in June 2026 are now openly available,\" including autonomously attacking small simulated networks with baseline controls and working around real-time antivirus.",
+        "s": 24.19,
+        "e": 41.21
+      },
+      {
+        "t": "Unlike Mythos, which is available only to vetted organisations, Kimi can be run on users' own systems; once released, its safeguards can be removed and it cannot be recalled.",
+        "s": 41.21,
+        "e": 54.2
+      }
+    ]
+  },
+  {
+    "title": "Unemployment portals offline in at least 8 states; feds launch criminal probe",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe.mp3",
+    "size_bytes": 917502,
+    "sentences": [
+      {
+        "t": "Unemployment portals offline in at least 8 states; feds launch criminal probe",
+        "s": 0.0,
+        "e": 5.66
+      },
+      {
+        "t": "USA Today found unemployment benefit portals unavailable late on December 9 in Kansas, Maryland, Missouri, New Jersey, South Carolina, South Dakota, Texas and Wisconsin; Maryland attributed its outage to a \"cybersecurity incident.\" The Washington Post reported on December 9 that at least 17 states' unemployment systems had been hit by cyberattacks since December 4, with spikes in applications carrying \"deceased claimant indicators\" and unusual changes to claimant banking information and emails; the affected states used different vendors.",
+        "s": 5.66,
+        "e": 41.94
+      },
+      {
+        "t": "The U.S.",
+        "s": 41.94,
+        "e": 42.88
+      },
+      {
+        "t": "Department of Labor told USA Today there is an open criminal investigation; the story notes the reports come amid a rise in AI-powered cyberattacks and ransomware incidents worldwide.",
+        "s": 42.88,
+        "e": 56.08
+      }
+    ]
+  },
+  {
+    "title": "India's Coforge targets 17% operating margin in fiscal 2028 on AI efficiencies",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-india-s-coforge-targets-17-operating-margin-in-fiscal-2028-on-ai-efficiencies.mp3",
+    "size_bytes": 977022,
+    "sentences": [
+      {
+        "t": "India's Coforge targets 17% operating margin in fiscal 2028 on AI efficiencies",
+        "s": 0.0,
+        "e": 6.13
+      },
+      {
+        "t": "Indian IT services firm Coforge expects its operating margin to reach 17% in fiscal 2028, up from 14.4% in fiscal 2026, betting on AI to lift profitability; it guided to a 16% EBIT margin for fiscal 2027.",
+        "s": 6.13,
+        "e": 25.04
+      },
+      {
+        "t": "AI-driven efficiencies in fixed-price contracts account for about 100 basis points of the target, alongside general and administrative cost efficiencies; G&A costs have fallen to 6.3% of revenue from 10.8% over eight quarters.",
+        "s": 25.04,
+        "e": 41.91
+      },
+      {
+        "t": "Coforge sees combined AI spending by banking, insurance, healthcare and travel industries at $150 billion in calendar 2026, up 33%, and its fiscal 2027 revenue run-rate above $2.6 billion versus $1.9 billion in fiscal 2026.",
+        "s": 41.91,
+        "e": 59.8
+      }
+    ]
+  },
+  {
+    "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reuters-ipsos-poll-finds.mp3",
+    "size_bytes": 913662,
+    "sentences": [
+      {
+        "t": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+        "s": 0.0,
+        "e": 5.78
+      },
+      {
+        "t": "Just 15% of Americans think AI is having a positive impact on the US economy, and only 13% think it has a positive impact on society, the Reuters/Ipsos poll found.",
+        "s": 5.78,
+        "e": 20.22
+      },
+      {
+        "t": "Some 52% agreed AI was bad for humanity, up from 47% in an August 2025 poll, and views are polarising: 60% of Democrats versus 47% of Republicans see AI as bad for humanity.",
+        "s": 20.22,
+        "e": 36.1
+      },
+      {
+        "t": "The online poll gathered responses from 4,136 US adults between December 2 and December 7, with a margin of error of about 2 percentage points; 58% think AI probably played a role in recent tech outages that paralysed email and flights.",
+        "s": 36.1,
+        "e": 55.84
+      }
+    ]
+  },
+  {
+    "title": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-hey-kevin-warsh-welcome-to-the-tightrope-economy.mp3",
+    "size_bytes": 1000062,
+    "sentences": [
+      {
+        "t": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
+        "s": 0.0,
+        "e": 3.74
+      },
+      {
+        "t": "CNN says insatiable AI demand is sending prices higher: it has taxed America's energy grid, strained data-center capacity and created shortages of memory and computing power, with semiconductor prices surging 36% and electricity prices up 17% since ChatGPT's late-2022 debut, per the Bureau of Labor Statistics.",
+        "s": 3.74,
+        "e": 25.24
+      },
+      {
+        "t": "US economic growth remains robust, fuelled by AI and wealthy consumers; the five biggest AI companies on the S&P 500 \u2014 Nvidia, Microsoft, Google, Amazon and Meta \u2014 combine for 25% of the overall market's value, and eroding AI confidence brought the whole stock market into a correction.",
+        "s": 25.24,
+        "e": 47.68
+      },
+      {
+        "t": "Higher rates probably won't dramatically slow AI investment, on which the tech industry has spent trillions building infrastructure and \"on which the future of the US economy is riding.\"",
+        "s": 47.68,
+        "e": 61.24
+      }
+    ]
+  },
+  {
+    "title": "Next stop for AI data centers: Nuclear wastelands and other properties owned by the federal government",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-next-stop-for-ai-data-centers-nuclear-wastelands-and-other-properties-owned-by-t.mp3",
+    "size_bytes": 1190910,
+    "sentences": [
+      {
+        "t": "Next stop for AI data centers: Nuclear wastelands and other properties owned by the federal government",
+        "s": 0.0,
+        "e": 7.09
+      },
+      {
+        "t": "CNN's tally puts federal land under consideration for AI data-center infrastructure at more than 47,200 acres \u2014 bigger than Washington, DC \u2014 spanning military bases, Interior Department public lands, and former nuclear weapons and waste sites owned by the Department of Energy.",
+        "s": 7.09,
+        "e": 25.72
+      },
+      {
+        "t": "In Piketon, Ohio, a data center billed by SB Energy as the world's largest is already under construction on Energy Department land that housed a uranium enrichment plant; SB Energy signed the Ratepayer Protection Pledge and says it will bring 10 gigawatts of power onto southern Ohio's grid at no cost to families and small businesses, with first phases online in early 2028.",
+        "s": 25.72,
+        "e": 53.65
+      },
+      {
+        "t": "The Bureau of Land Management is reviewing more than two dozen applications for data-center leases, and Defense Department land offered spans 19 military bases and more than 15,300 acres; voters backed data-center restrictions in 44 of 45 local midterm referendums where counting was complete.",
+        "s": 53.65,
+        "e": 73.16
+      }
+    ]
+  },
+  {
+    "title": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai.mp3",
+    "size_bytes": 854142,
+    "sentences": [
+      {
+        "t": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
+        "s": 0.0,
+        "e": 5.0
+      },
+      {
+        "t": "Spotify said it is laying off 400 employees, about 5% of its workforce, citing a major shift in the music streaming industry; co-CEOs said the industry is going through \"its biggest shift since piracy and the move to mobile.\" Spotify will close its Netherlands office and cut its engineering footprint in Germany to concentrate research and development in fewer locations; those moves could affect 250 more roles next year.",
+        "s": 5.0,
+        "e": 33.77
+      },
+      {
+        "t": "The music industry has grappled with how AI is changing the business: a record-label and artist coalition is pushing streaming giants to label AI-generated music, and Spotify has rolled out listener-generated AI-powered podcasts and is developing an AI remix/cover-song tool as a paid add-on.",
+        "s": 33.77,
+        "e": 52.12
+      }
+    ]
+  },
+  {
+    "title": "Cochise commissioners grant SpaceX special use permit with conditions",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-cochise-commissioners-grant-spacex-special-use-permit-with-conditions.mp3",
+    "size_bytes": 929790,
+    "sentences": [
+      {
+        "t": "Cochise commissioners grant SpaceX special use permit with conditions",
+        "s": 0.0,
+        "e": 4.13
+      },
+      {
+        "t": "Cochise County planning and zoning commissioners voted 7-2 late on Dec.",
+        "s": 4.13,
+        "e": 9.17
+      },
+      {
+        "t": "9 to approve a special use authorization permit for SpaceX's 6-gigawatt hyperscale data center in southeastern Arizona, with 13 staff conditions plus added conditions including net zero water use and a ban on evaporative spray cooling.",
+        "s": 9.17,
+        "e": 25.67
+      },
+      {
+        "t": "The site, near Cochise about 15 miles south of Willcox, would grow from 747 acres to roughly 1,350 acres, host up to nine computing buildings, and could become one of the largest \"AI gigafactories\" in the United States.",
+        "s": 25.67,
+        "e": 43.09
+      },
+      {
+        "t": "Approval only lets SpaceX pursue a development agreement, construction permits, and state agency reviews; appeals are due within 15 calendar days, and a majority of hearing attendees opposed the project.",
+        "s": 43.09,
+        "e": 56.84
+      }
+    ]
+  },
+  {
+    "title": "California state senator proposes AI oversight bill focused on safety and transparency",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-california-state-senator-proposes-ai-oversight-bill-focused-on-safety-and-transp.mp3",
+    "size_bytes": 647550,
+    "sentences": [
+      {
+        "t": "California state senator proposes AI oversight bill focused on safety and transparency",
+        "s": 0.0,
+        "e": 4.75
+      },
+      {
+        "t": "State Sen.",
+        "s": 4.75,
+        "e": 5.54
+      },
+      {
+        "t": "Josh Becker announced the proposed Keeping Human Control of AI Act at a Sacramento news conference, saying AI is being built faster than people are learning to control it.",
+        "s": 5.54,
+        "e": 17.03
+      },
+      {
+        "t": "The measure would require AI companies to publish monthly reports on their most intelligent models and disclose how much time and effort they devote to safeguards, and would establish speed limits on AI development.",
+        "s": 17.03,
+        "e": 30.49
+      },
+      {
+        "t": "Attorney General Rob Bonta urged support; the bill had not yet been officially introduced and its official text was not yet available.",
+        "s": 30.49,
+        "e": 39.2
+      }
+    ]
+  },
+  {
+    "title": "King County has most jobs that overlap with AI in WA, state report finds",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-king-county-has-most-jobs-that-overlap-with-ai-in-wa-state-report-finds.mp3",
+    "size_bytes": 742014,
+    "sentences": [
+      {
+        "t": "King County has most jobs that overlap with AI in WA, state report finds",
+        "s": 0.0,
+        "e": 6.51
+      },
+      {
+        "t": "A Washington State Employment Security Department report shows more than 850,000 jobs, about 25% of the state's workforce, are \"AI-exposed,\" meaning workers can use AI to help complete tasks.",
+        "s": 6.51,
+        "e": 20.0
+      },
+      {
+        "t": "Software developers are the most exposed, followed by office clerks and customer service jobs; about 30% of AI-exposed jobs are concentrated in the Seattle\u2013King County area.",
+        "s": 20.0,
+        "e": 32.1
+      },
+      {
+        "t": "State economist Emily Robertson said exposure does not mean the jobs will disappear; the report is a baseline benchmark, and construction and manufacturing careers use AI the least.",
+        "s": 32.1,
+        "e": 45.12
+      }
+    ]
+  },
+  {
+    "title": "Hidden Carbs in Your Vitamins: What to Check After 50",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-hidden-carbs-in-your-vitamins-what-to-check-after-50.mp3",
+    "size_bytes": 277374,
+    "sentences": [
+      {
+        "t": "Hidden Carbs in Your Vitamins: What to Check After 50",
+        "s": 0.0,
+        "e": 3.35
+      },
+      {
+        "t": "Your meals can be clean, but the vitamins on your counter might carry several grams of carbs a dose.",
+        "s": 3.35,
+        "e": 9.71
+      },
+      {
+        "t": "The article is written for readers after 50 and explains how to check your vitamins for those hidden carbs.",
+        "s": 9.71,
+        "e": 16.08
+      }
+    ]
+  },
+  {
+    "title": "Duck breast with orange red cabbage and Gorgonzola",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-duck-breast-with-orange-red-cabbage-and-gorgonzola.mp3",
+    "size_bytes": 899454,
+    "sentences": [
+      {
+        "t": "Duck breast with orange red cabbage and Gorgonzola",
+        "s": 0.0,
+        "e": 3.23
+      },
+      {
+        "t": "Tender duck breast with beautifully crisp skin, served with orange-infused red cabbage, creamy Gorgonzola, and toasted walnuts, with fresh thyme \u2014 described as an impressive low carb dinner that is surprisingly easy to prepare.",
+        "s": 3.23,
+        "e": 16.97
+      },
+      {
+        "t": "The recipe makes 4 servings; the duck skin is scored in a crosshatch pattern, seasoned with salt and pepper, and cooked skin-side down in a cold, dry skillet over medium heat for about 8\u201312 minutes until the fat renders and the skin is crisp, then turned for another 3\u20134 minutes.",
+        "s": 16.97,
+        "e": 37.18
+      },
+      {
+        "t": "The cabbage is saut\u00e9ed in the rendered duck fat with garlic powder and salt for 5\u20136 minutes, then finished with orange zest, orange juice, and thyme for 2\u20133 minutes, and the sliced duck is served over it topped with crumbled Gorgonzola and toasted walnuts.",
+        "s": 37.18,
+        "e": 54.96
+      }
+    ]
+  },
+  {
+    "title": "'King of Payson' elk killed in alleged poaching case",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-king-of-payson-elk-killed-in-alleged-poaching-case.mp3",
+    "size_bytes": 1035774,
+    "sentences": [
+      {
+        "t": "'King of Payson' elk killed in alleged poaching case",
+        "s": 0.0,
+        "e": 3.62
+      },
+      {
+        "t": "A beloved bull elk, Buddy, is dead after a person allegedly harvested his body illegally within Payson town limits, according to the Arizona Game and Fish Department; he was killed in a residential area near McKamey and Ponderosa streets during the weekend of Nov.",
+        "s": 3.62,
+        "e": 21.29
+      },
+      {
+        "t": "22.",
+        "s": 21.29,
+        "e": 21.7
+      },
+      {
+        "t": "Game and Fish filed a criminal complaint in Payson Justice Court on Dec.",
+        "s": 21.7,
+        "e": 26.92
+      },
+      {
+        "t": "2: Cody Lopez faced five charges \u2014 including taking wildlife before daylight, discharging a weapon within a quarter-mile of a home, possessing big game without a tag, waste of edible game meat, and taking wildlife while trespassing \u2014 and Damon Malone faced one charge, unlawful possession or transportation of wildlife; both men are 31.",
+        "s": 26.92,
+        "e": 48.61
+      },
+      {
+        "t": "Buddy, a Rocky Mountain elk dubbed the \"king of Payson\" by resident Deb Hewitt-Frost, was known for roaming neighborhood streets and falling asleep in people's front yards for nearly a decade, and inspired local artists and photographers.",
+        "s": 48.61,
+        "e": 63.48
+      }
+    ]
+  },
+  {
+    "title": "Is Pakistan at risk of fumbling its solar energy revolution?",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-is-pakistan-at-risk-of-fumbling-its-solar-energy-revolution.mp3",
+    "size_bytes": 558462,
+    "sentences": [
+      {
+        "t": "Is Pakistan at risk of fumbling its solar energy revolution?",
+        "s": 0.0,
+        "e": 3.36
+      },
+      {
+        "t": "Pakistan has become a poster child for solarisation, a path forged not by the government but by its own people, helping the country be more self-sufficient in a country that imports huge amounts of fuel.",
+        "s": 3.36,
+        "e": 15.14
+      },
+      {
+        "t": "As people move to solar, fewer people remain to pay the fixed cost of keeping the national grid running; prices go up, encouraging more people to move to solar \u2014 known as the grid death spiral.",
+        "s": 15.14,
+        "e": 27.25
+      },
+      {
+        "t": "BBC's Carrie Davies looks at how the country's solar revolution came to be and where it could be going.",
+        "s": 27.25,
+        "e": 33.64
+      }
+    ]
+  },
+  {
+    "title": "Plans for solar farm near primary school rejected",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-plans-for-solar-farm-near-primary-school-rejected.mp3",
+    "size_bytes": 771582,
+    "sentences": [
+      {
+        "t": "Plans for solar farm near primary school rejected",
+        "s": 0.0,
+        "e": 3.58
+      },
+      {
+        "t": "Plans for a 236-acre, 49.9-megawatt solar farm and battery energy storage system close to Scotton Lingerfield Primary School and a children's nursery near Knaresborough were rejected by North Yorkshire Council's strategic planning committee, despite planning officers recommending approval.",
+        "s": 3.58,
+        "e": 20.57
+      },
+      {
+        "t": "The Boom Power scheme at Lawrence House Farm, between Scotton, Lingerfield and Brearton, would have powered about 13,450 homes a year and attracted 246 objections over fire safety, loss of high-quality agricultural land, countryside impact, and construction traffic.",
+        "s": 20.57,
+        "e": 37.57
+      },
+      {
+        "t": "The developer had moved the battery storage compound more than 350m away from the school and nursery in response to concerns.",
+        "s": 37.57,
+        "e": 46.96
+      }
+    ]
+  },
+  {
+    "title": "Solar farm approved at Pride and Prejudice site Stourhead",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-solar-farm-approved-at-pride-and-prejudice-site-stourhead.mp3",
+    "size_bytes": 769662,
+    "sentences": [
+      {
+        "t": "Solar farm approved at Pride and Prejudice site Stourhead",
+        "s": 0.0,
+        "e": 3.94
+      },
+      {
+        "t": "The National Trust plans to install about 300 solar panels on farmland close to its Stourhead estate, near Mere in Wiltshire, where scenes from the 2005 film adaptation of Pride and Prejudice were filmed.",
+        "s": 3.94,
+        "e": 18.82
+      },
+      {
+        "t": "Wiltshire Council approved the 1.47-hectare (3.6 acre) solar farm on 7 December, saying the benefits of renewable energy outweighed the potential impact on the countryside; Historic England did not object.",
+        "s": 18.82,
+        "e": 31.96
+      },
+      {
+        "t": "The Trust said the farm will reduce fossil-fuel use and save an estimated 112 tonnes of carbon dioxide each year; after 40 years the equipment must be removed and the area returned to farmland.",
+        "s": 31.96,
+        "e": 46.84
+      }
+    ]
+  },
+  {
+    "title": "Battery maker LG Energy Solution resumes operations at all plants after cyberattack",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-battery-maker-lg-energy-solution-resumes-operations-at-all-plants-after-cyberatt.mp3",
+    "size_bytes": 711294,
+    "sentences": [
+      {
+        "t": "Battery maker LG Energy Solution resumes operations at all plants after cyberattack",
+        "s": 0.0,
+        "e": 5.13
+      },
+      {
+        "t": "LG Energy Solution said on Wednesday it had resumed operations at all 15 of its plants globally following a cyberattack.",
+        "s": 5.13,
+        "e": 13.69
+      },
+      {
+        "t": "The company, which supplies Tesla, General Motors and Hyundai Motor, said it had requested Korean police investigate and will improve its security system after overall safety checks.",
+        "s": 13.69,
+        "e": 25.24
+      },
+      {
+        "t": "On Monday it had preemptively shut down its network systems and suspended production at all plants at home and abroad after detecting an external cyberattack early on Sunday; it operates sites in South Korea, the United States, Canada, China, Poland and Indonesia.",
+        "s": 25.24,
+        "e": 43.2
+      }
+    ]
+  },
+  {
+    "title": "EU export ban on battery waste to non-OECD countries takes effect",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-eu-export-ban-on-battery-waste-to-non-oecd-countries-takes-effect.mp3",
+    "size_bytes": 669822,
+    "sentences": [
+      {
+        "t": "EU export ban on battery waste to non-OECD countries takes effect",
+        "s": 0.0,
+        "e": 4.91
+      },
+      {
+        "t": "The European Union's ban on exporting battery recycling waste \u2014 so-called black mass \u2014 to non-OECD countries went into effect on Wednesday, the European Commission said.",
+        "s": 4.91,
+        "e": 16.51
+      },
+      {
+        "t": "The Commission said effective recycling of black mass in the EU is essential because it contains valuable critical raw materials, as demand for batteries grows.",
+        "s": 16.51,
+        "e": 27.66
+      },
+      {
+        "t": "A study by clean transport advocates T&E found at least 60% of Europe's black mass was leaving the EU, amounting to about \u20ac150 million worth of material a year.",
+        "s": 27.66,
+        "e": 40.6
+      }
+    ]
+  },
+  {
+    "title": "Hawaiian Electric unit receives conditional loan from US DOE",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-hawaiian-electric-unit-receives-conditional-loan-from-us-doe.mp3",
+    "size_bytes": 856062,
+    "sentences": [
+      {
+        "t": "Hawaiian Electric unit receives conditional loan from US DOE",
+        "s": 0.0,
+        "e": 4.35
+      },
+      {
+        "t": "Hawaiian Electric received a conditional commitment from the US Department of Energy for $3 billion in low-interest financing for energy infrastructure projects in Hawaii; customers are expected to save an estimated $2.25 billion over 30 years compared with conventional financing.",
+        "s": 4.35,
+        "e": 23.7
+      },
+      {
+        "t": "The financing will also fund a $120 million battery-storage project on Maui and could be used for future grid upgrades across the islands.",
+        "s": 23.7,
+        "e": 34.83
+      },
+      {
+        "t": "The Waena Battery Energy Storage System, which will include 54 Tesla Megapacks, is expected to begin service in 2027; the commitment is subject to technical, legal, environmental and financial conditions, including Hawaii Public Utilities Commission approval.",
+        "s": 34.83,
+        "e": 52.24
+      }
+    ]
+  }
+]
