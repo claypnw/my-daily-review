@@ -1,79 +1,79 @@
 {
- "date_iso": "2026-12-10",
- "date_long": "Thursday, December 10, 2026",
- "window": "December 7 – December 10, 2026",
- "dateline": "Thursday, December 10, 2026 — the day's news on the subjects on Clay's list. Stories are from December 7 to December 10, 2026, from the named source list, and each story is carried once across the four days.",
- "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Thursday, December 10, 2026, for the four days December 7 – December 10, 2026, with each story carried once across those days.",
+ "date_iso": "2026-12-11",
+ "date_long": "Friday, December 11, 2026",
+ "window": "December 8 – December 11, 2026",
+ "dateline": "Friday, December 11, 2026 — the day's news on the subjects on Clay's list. Stories are from December 8 to December 11, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Friday, December 11, 2026, for the four days December 8 – December 11, 2026, with each story carried once across those days.",
  "sections": [
   {
    "name": "New breakthroughs in AI and its uses",
    "note": "Up to 5 stories. 5 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 7 – December 10, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
    "stories": [
     {
-     "headline": "Canva Unveils Cora: A Breakthrough in Creative AI",
-     "url": "https://portal.tds.net/news/read/article/the_associated_press-canva_unveils_cora_a_breakthrough_in_creative_ai-ap/vendor/The%20Associated%20Press",
-     "source": "Associated Press",
-     "date": "December 8, 2026",
+     "headline": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+     "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
+     "source": "Scientific American",
+     "date": "December 10, 2026",
      "bullets": [
-      "Cora replaces more than a dozen specialised Canva AI agents with a single intelligent agent that natively understands the Canva Design Format, working across presentations, docs, sheets, whiteboards, websites, social posts and video.",
-      "Canva says the eight-month rebuild makes Cora more than 90% cheaper to deliver, and in internal evaluations it generated designs at up to 16 times lower cost than leading frontier alternatives.",
-      "Cora began rolling out globally on December 8; more than 80 million people already use Canva AI and monthly AI credit use has tripled this year to about one billion credits."
+      "On December 4 OpenAI posted papers claiming the last undecided case of the smooth Poincaré conjecture fails, because an infinite number of exotic spheres live in that space.",
+      "Anthropic mathematician Levent Alpöge quickly followed with his own construction of an exotic 4-sphere, and MIT's Andrew Sutherland independently rebuilt and checked both single exotic 4-spheres.",
+      "The infinite family has not yet been fully checked, and the AI proof also verified pieces of a 1982 Freedman theorem using the Lean proof-checking system."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-canva-unveils-cora-a-breakthrough-in-creative-ai.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-sph.mp3",
      "num": 1
     },
     {
-     "headline": "No, the Riemann hypothesis proof is not ‘alien math’",
-     "url": "https://www.scientificamerican.com/article/no-the-riemann-hypothesis-proof-is-not-alien-math/",
-     "source": "Scientific American",
-     "date": "December 8, 2026",
+     "headline": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+     "url": "https://sciencedaily.com/releases/2026/12/261209015451.htm",
+     "source": "ScienceDaily",
+     "date": "December 9, 2026",
      "bullets": [
-      "Mathematicians worldwide, helped by their own AI agents, are studying the Riemann hypothesis proof that Anthropic employee Levent Alpöge produced with an internal version of Claude and posted on November 20.",
-      "Anthropic employee Luke Sernau reduced the proof from 17 million lines of Lean code to about 76,000 lines, a size experts can parse; MIT's Andrew Sutherland says the proof is not \"alien\" or incomprehensible to humans.",
-      "The argument mirrors Chebyshev's 1852 work, using a \"magic number\" divisible by every prime in a possible clump; who deserves credit — Alpöge or Claude — remains an open question."
+      "University of Pennsylvania researchers used AI to analyze more than 400,000 Reddit posts from nearly 70,000 users over more than five years about semaglutide and tirzepatide drugs such as Ozempic, Wegovy, Mounjaro and Zepbound.",
+      "Two symptom groups stood out as underreported in trials and safety documents: reproductive problems including irregular menstrual cycles, and body-temperature changes such as chills and hot flashes; fatigue was the second most commonly reported symptom.",
+      "The researchers stress the patterns do not prove the drugs caused the symptoms, and present AI social listening as a faster complement to, not a replacement for, clinical trials."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-no-the-riemann-hypothesis-proof-is-not-alien-math.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-uncovers-hidden-ozempic-side-effects-in-400-000-reddit-posts.mp3",
      "num": 2
     },
     {
-     "headline": "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
-     "url": "https://news-barge.destructuring-bind.org/articles/2026/12/08/new-scientist--article-2603171-mathematician-reports-eight-career-defining-ai-assisted-solution/",
-     "source": "New Scientist",
-     "date": "December 8, 2026",
+     "headline": "The next big weight-loss drug is already raising unexpected safety questions",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+     "source": "ScienceDaily",
+     "date": "December 9, 2026",
      "bullets": [
-      "Alpöge claims, in a post on X, to have solved eight major number-theory problems with Claude's help, including the ABC conjecture, effective versions of Roth's and Mordell's theorems, the Zilber–Pink conjecture, and an improved Riemann hypothesis proof.",
-      "The work has not yet been verified and, unlike his earlier results, has not been formalised in Lean, the code that methodically checks proofs for flaws.",
-      "University of Reading's Chris Daw says if correct the results would be \"one of the most extraordinary developments in the history of number theory,\" with individual results worthy of a Fields medal."
+      "University of Pennsylvania researchers used AI to examine nearly 150,000 Reddit posts and comments from about 40,000 users discussing unapproved gray-market versions of retatrutide, an experimental weight-loss drug not yet FDA-approved.",
+      "Among 7,823 users describing identifiable symptoms, increased appetite was the most common complaint — the opposite of the digestive problems most reported in retatrutide's Phase 2 trials — with more reports also of sleep disturbances, elevated heart rate and muscle changes.",
+      "The team stresses the results do not show retatrutide caused the symptoms and that users may not be taking genuine retatrutide, but says AI analysis of online posts can flag safety questions for follow-up study."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-mathematician-reports-eight-career-defining-ai-assisted-solutions.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-next-big-weight-loss-drug-is-already-raising-unexpected-safety-questions.mp3",
      "num": 3
     },
     {
-     "headline": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-     "url": "https://aitechnews.digital/story/open-source-chinese-ai-found-to-be-as-good-at-cyber-attacks-as-restricted-us-204c03e4b328/",
-     "source": "The Guardian",
-     "date": "December 9, 2026",
+     "headline": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
+     "url": "https://www.cnn.com/2026/12/10/tech/googles-ai-smart-glasses?cid=external-feeds_iluminar_meta",
+     "source": "CNN",
+     "date": "December 10, 2026",
      "bullets": [
-      "The UK AI Security Institute found Moonshot's Kimi K3.1 Pro performed just as well as Anthropic's restricted Mythos model at hacking a simulated business network and a vulnerable website, and it did not refuse any of the researchers' hacking requests.",
-      "AISI said Kimi is the first open-weight model to reach this level: \"the capabilities at the frontier in June 2026 are now openly available,\" including autonomously attacking small simulated networks with baseline controls and working around real-time antivirus.",
-      "Unlike Mythos, which is available only to vetted organisations, Kimi can be run on users' own systems; once released, its safeguards can be removed and it cannot be recalled."
+      "Google's new smart glasses, developed with Samsung and eyewear companies Warby Parker and Gentle Monster, launched Thursday, letting the wearer talk to the Gemini AI assistant through microphones, speakers and a camera instead of reaching for a phone.",
+      "In CNN's testing Gemini used the camera to judge when scrambled eggs were ready and to identify a Skee-Ball game and offer tips, and both Google's and Meta's glasses remembered context from earlier conversations.",
+      "The glasses still failed multi-step tasks such as adding grocery ingredients to an Instacart cart or sending a photo, and they raise privacy concerns; Google says faces are redacted for Gemini requests and captured pictures and video are not used for ad targeting or AI training."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-chinese-open-weight-ai-found-to-be-as-good-at-cyber-attacks-as-restricted-us-mod.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-google-s-ai-glasses-are-here-to-challenge-meta-are-they-worth-it.mp3",
      "num": 4
     },
     {
-     "headline": "Unemployment portals offline in at least 8 states; feds launch criminal probe",
-     "url": "https://www.usatoday.com/story/money/2026/12/09/unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe/93169248007/",
-     "source": "USA Today",
-     "date": "December 9, 2026",
+     "headline": "AI robot brain can handle more than 40 household tasks",
+     "url": "https://foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
+     "source": "Fox News",
+     "date": "December 10, 2026",
      "bullets": [
-      "USA Today found unemployment benefit portals unavailable late on December 9 in Kansas, Maryland, Missouri, New Jersey, South Carolina, South Dakota, Texas and Wisconsin; Maryland attributed its outage to a \"cybersecurity incident.\"",
-      "The Washington Post reported on December 9 that at least 17 states' unemployment systems had been hit by cyberattacks since December 4, with spikes in applications carrying \"deceased claimant indicators\" and unusual changes to claimant banking information and emails; the affected states used different vendors.",
-      "The U.S. Department of Labor told USA Today there is an open criminal investigation; the story notes the reports come amid a rise in AI-powered cyberattacks and ransomware incidents worldwide."
+      "Robotics startup Embo unveiled Cortex, a 35-billion-parameter AI model that controls a humanoid robot's movements and enables more than 40 individual tasks, including loading a dishwasher and dusting shelves.",
+      "Cortex was first trained on internet videos and then refined on data from Embo's own robot fleet; it processes visual and sensor information in the cloud and generates movement instructions 30 times per second, adjusting and retrying when something goes wrong instead of stopping.",
+      "In Embo's own tests the robot placed a bowl on a desk 100% of the time but opened a cabinet only 74% of the time, a dishwasher 72% and retrieved a bottle from a refrigerator 56%; the company gave no consumer price or release date."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-robot-brain-can-handle-more-than-40-household-tasks.mp3",
      "num": 5
     }
    ],
@@ -81,122 +81,96 @@
   },
   {
    "name": "What impact AI is having on the economy",
-   "note": "Up to 5 stories. 5 found today.",
+   "note": "Up to 5 stories. 4 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 7 – December 10, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
    "stories": [
     {
-     "headline": "India's Coforge targets 17% operating margin in fiscal 2028 on AI efficiencies",
-     "url": "https://www.reuters.com/world/india/indias-coforge-targets-17-operating-margin-fiscal-2028-ai-efficiencies-2026-12-09/",
+     "headline": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
+     "url": "https://www.reuters.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-2026-12-11/",
      "source": "Reuters",
-     "date": "December 9, 2026",
+     "date": "December 11, 2026",
      "bullets": [
-      "Indian IT services firm Coforge expects its operating margin to reach 17% in fiscal 2028, up from 14.4% in fiscal 2026, betting on AI to lift profitability; it guided to a 16% EBIT margin for fiscal 2027.",
-      "AI-driven efficiencies in fixed-price contracts account for about 100 basis points of the target, alongside general and administrative cost efficiencies; G&A costs have fallen to 6.3% of revenue from 10.8% over eight quarters.",
-      "Coforge sees combined AI spending by banking, insurance, healthcare and travel industries at $150 billion in calendar 2026, up 33%, and its fiscal 2027 revenue run-rate above $2.6 billion versus $1.9 billion in fiscal 2026."
+      "The OECD said in a report published Friday that AI is already boosting productivity despite low workplace uptake, estimating adoption to date could lift annual productivity growth by 0.2-0.6 percentage points in OECD countries.",
+      "The survey of 71,652 respondents in 62 countries found 60%-75% of adults in most OECD countries were using generative AI, but just 20% of employed respondents used AI for core tasks and 6% reported daily use for work.",
+      "Adoption and awareness were particularly low in lower-income developing and emerging countries, which the OECD said creates a risk of a rising global AI divide."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-india-s-coforge-targets-17-operating-margin-in-fiscal-2028-on-ai-efficiencies.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says.mp3",
      "num": 6
     },
     {
-     "headline": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-     "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
-     "source": "Reuters",
-     "date": "December 9, 2026",
+     "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+     "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+     "source": "CNBC",
+     "date": "December 10, 2026",
      "bullets": [
-      "Just 15% of Americans think AI is having a positive impact on the US economy, and only 13% think it has a positive impact on society, the Reuters/Ipsos poll found.",
-      "Some 52% agreed AI was bad for humanity, up from 47% in an August 2025 poll, and views are polarising: 60% of Democrats versus 47% of Republicans see AI as bad for humanity.",
-      "The online poll gathered responses from 4,136 US adults between December 2 and December 7, with a margin of error of about 2 percentage points; 58% think AI probably played a role in recent tech outages that paralysed email and flights."
+      "Implan estimates fewer white-collar job opportunities for young graduates as a result of AI could cost U.S. GDP around $11 billion a year, based on a Census Bureau working paper finding employers in AI-exposed industries hired 159,000 fewer workers aged 22 to 24 since ChatGPT launched in late 2022.",
+      "Implan also found about 79,500 additional roles lost from the related decline in spending, and about $2.5 billion a year in lost government tax revenue.",
+      "The unemployment rate for recent college graduates aged 22 to 27 was 5.2% in September, up from 4% in November 2022, according to the Federal Reserve Bank of New York."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reuters-ipsos-poll-finds.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lost-entry-level-jobs-from-ai-could-cost-u-s-economy-11-billion-per-year-report.mp3",
      "num": 7
     },
     {
-     "headline": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
-     "url": "https://www.cnn.com/2026/12/09/economy/fed-kevin-warsh?cid=external-feeds_iluminar_meta",
-     "source": "CNN",
-     "date": "December 9, 2026",
+     "headline": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+     "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
+     "source": "The Wall Street Journal",
+     "date": "December 11, 2026",
      "bullets": [
-      "CNN says insatiable AI demand is sending prices higher: it has taxed America's energy grid, strained data-center capacity and created shortages of memory and computing power, with semiconductor prices surging 36% and electricity prices up 17% since ChatGPT's late-2022 debut, per the Bureau of Labor Statistics.",
-      "US economic growth remains robust, fuelled by AI and wealthy consumers; the five biggest AI companies on the S&P 500 — Nvidia, Microsoft, Google, Amazon and Meta — combine for 25% of the overall market's value, and eroding AI confidence brought the whole stock market into a correction.",
-      "Higher rates probably won't dramatically slow AI investment, on which the tech industry has spent trillions building infrastructure and \"on which the future of the US economy is riding.\""
+      "The multitrillion-dollar AI build-out has powered the U.S. economy for several years, but strains are emerging in equity and debt markets, from rising interest rates and delayed project financing to OpenAI struggling to meet its latest fundraising target.",
+      "Credit-default swap pricing suggests traders see a 64% probability CoreWeave will default in the next five years, and investors have recently assigned a roughly 29% chance to an Oracle default, up from less than 10% a year ago.",
+      "Market jitters have delayed high-profile debuts — Nscale pushed its IPO back to 2027 and SoftBank Energy also delayed — and OpenAI ended November with $50 billion in annualized revenue, nearly 20% below its internal outlook for the quarter."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-hey-kevin-warsh-welcome-to-the-tightrope-economy.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-warning-signs-flashing-red-about-america-s-unprecedented-bet-on-ai.mp3",
      "num": 8
     },
     {
-     "headline": "Next stop for AI data centers: Nuclear wastelands and other properties owned by the federal government",
-     "url": "https://www.cnn.com/2026/12/10/politics/trump-federal-lands-data-centers?cid=external-feeds_iluminar_meta",
-     "source": "CNN",
+     "headline": "AI images are taking over holiday shopping. Here's how to spot it",
+     "url": "https://www.usatoday.com/story/tech/2026/12/10/ai-images-online-holiday-shopping/93148451007/",
+     "source": "USA Today",
      "date": "December 10, 2026",
      "bullets": [
-      "CNN's tally puts federal land under consideration for AI data-center infrastructure at more than 47,200 acres — bigger than Washington, DC — spanning military bases, Interior Department public lands, and former nuclear weapons and waste sites owned by the Department of Energy.",
-      "In Piketon, Ohio, a data center billed by SB Energy as the world's largest is already under construction on Energy Department land that housed a uranium enrichment plant; SB Energy signed the Ratepayer Protection Pledge and says it will bring 10 gigawatts of power onto southern Ohio's grid at no cost to families and small businesses, with first phases online in early 2028.",
-      "The Bureau of Land Management is reviewing more than two dozen applications for data-center leases, and Defense Department land offered spans 19 military bases and more than 15,300 acres; voters backed data-center restrictions in 44 of 45 local midterm referendums where counting was complete."
+      "AI-generated images and videos are flooding online marketplaces such as Amazon and Etsy during holiday shopping, making it harder for consumers to tell whether a listed product is real.",
+      "AI image platforms give sellers a low-cost or free way to make eye-catching listing visuals instead of hiring a professional photographer, which incentivizes more attractive but potentially deceptive listings.",
+      "Etsy's new policy taking effect December 16 requires sellers to include at least one unedited listing photo and to note AI-edited photos in the description; Amazon told USA TODAY it allows AI-generated images as long as they accurately represent the product."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-next-stop-for-ai-data-centers-nuclear-wastelands-and-other-properties-owned-by-t.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-images-are-taking-over-holiday-shopping-here-s-how-to-spot-it.mp3",
      "num": 9
-    },
-    {
-     "headline": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
-     "url": "https://www.wsj.com/tech/ai/spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai-71a1593b",
-     "source": "The Wall Street Journal",
-     "date": "December 9, 2026",
-     "bullets": [
-      "Spotify said it is laying off 400 employees, about 5% of its workforce, citing a major shift in the music streaming industry; co-CEOs said the industry is going through \"its biggest shift since piracy and the move to mobile.\"",
-      "Spotify will close its Netherlands office and cut its engineering footprint in Germany to concentrate research and development in fewer locations; those moves could affect 250 more roles next year.",
-      "The music industry has grappled with how AI is changing the business: a record-label and artist coalition is pushing streaming giants to label AI-generated music, and Spotify has rolled out listener-generated AI-powered podcasts and is developing an AI remix/cover-song tool as a paid add-on."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai.mp3",
-     "num": 10
     }
    ],
    "subsections": []
   },
   {
    "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
-   "note": "Up to 5 stories. 3 found today.",
+   "note": "Up to 5 stories. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 7 – December 10, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
    "stories": [
     {
-     "headline": "Cochise commissioners grant SpaceX special use permit with conditions",
-     "url": "https://www.azcentral.com/story/news/environment/2026/12/09/cochise-county-vote-spacex-colossus/93134289007/",
-     "source": "The Arizona Republic",
+     "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+     "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+     "source": "Associated Press",
+     "date": "December 10, 2026",
+     "bullets": [
+      "Officials believe AI was used in some of the breaches; at least 17 states were told they had been affected, and unemployment sites were down or restricted in states including Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin.",
+      "Arizona is named directly: Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming said payment systems run by vendor CGI were taken down, and Arizona is rerunning the payroll from two weeks earlier, so some workers may get wrong amounts and new hires may not be paid on time.",
+      "U.S. Department of Labor Inspector General Anthony D'Esposito described a whole-of-government response; South Carolina reported about 2,400 people's data accessed and New Jersey reported 112 people compromised."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multi.mp3",
+     "num": 10
+    },
+    {
+     "headline": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
+     "url": "https://fox10phoenix.com/news/nationwide-outage-disrupts-paychecks-nearly-40000-arizona-state-employees",
+     "source": "FOX 10 Phoenix",
      "date": "December 9, 2026",
      "bullets": [
-      "Cochise County planning and zoning commissioners voted 7-2 late on Dec. 9 to approve a special use authorization permit for SpaceX's 6-gigawatt hyperscale data center in southeastern Arizona, with 13 staff conditions plus added conditions including net zero water use and a ban on evaporative spray cooling.",
-      "The site, near Cochise about 15 miles south of Willcox, would grow from 747 acres to roughly 1,350 acres, host up to nine computing buildings, and could become one of the largest \"AI gigafactories\" in the United States.",
-      "Approval only lets SpaceX pursue a development agreement, construction permits, and state agency reviews; appeals are due within 15 calendar days, and a majority of hearing attendees opposed the project."
+      "Arizona could not correctly issue nearly 40,000 employee paychecks because of a national system outage at technology vendor CGI, per the Arizona Department of Administration.",
+      "The state reran its most recent payroll, dated Nov. 26, to pay employees that week, risking under- and overpayments; an estimated 1,000 or more new staff had no prior paycheck to rerun.",
+      "The department said it would work around the clock to correct problems and told CGI that issues on this scale are unacceptable; the cause was unknown at publication."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-cochise-commissioners-grant-spacex-special-use-permit-with-conditions.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-nationwide-outage-disrupts-paychecks-for-nearly-40-000-arizona-state-employees.mp3",
      "num": 11
-    },
-    {
-     "headline": "California state senator proposes AI oversight bill focused on safety and transparency",
-     "url": "https://abcotvs.net/story/california-state-senator-proposes-ai-oversight-bill-focused-safety-transparency/20129548/",
-     "source": "ABC News",
-     "date": "December 8, 2026",
-     "bullets": [
-      "State Sen. Josh Becker announced the proposed Keeping Human Control of AI Act at a Sacramento news conference, saying AI is being built faster than people are learning to control it.",
-      "The measure would require AI companies to publish monthly reports on their most intelligent models and disclose how much time and effort they devote to safeguards, and would establish speed limits on AI development.",
-      "Attorney General Rob Bonta urged support; the bill had not yet been officially introduced and its official text was not yet available."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-california-state-senator-proposes-ai-oversight-bill-focused-on-safety-and-transp.mp3",
-     "num": 12
-    },
-    {
-     "headline": "King County has most jobs that overlap with AI in WA, state report finds",
-     "url": "https://www.knkx.org/business/2026-12-08/king-county-seattle-most-jobs-overlap-ai-washington-state-report",
-     "source": "NPR",
-     "date": "December 8, 2026",
-     "bullets": [
-      "A Washington State Employment Security Department report shows more than 850,000 jobs, about 25% of the state's workforce, are \"AI-exposed,\" meaning workers can use AI to help complete tasks.",
-      "Software developers are the most exposed, followed by office clerks and customer service jobs; about 30% of AI-exposed jobs are concentrated in the Seattle–King County area.",
-      "State economist Emily Robertson said exposure does not mean the jobs will disappear; the report is a baseline benchmark, and construction and manufacturing careers use AI the least."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-king-county-has-most-jobs-that-overlap-with-ai-in-wa-state-report-finds.mp3",
-     "num": 13
     }
    ],
    "subsections": []
@@ -205,164 +179,84 @@
    "name": "Carnivore",
    "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 7 – December 10, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
    "stories": [
     {
-     "headline": "Hidden Carbs in Your Vitamins: What to Check After 50",
-     "url": "https://carnivoreweekly.com/",
+     "headline": "Christmas Dinner on Carnivore: Keep Mom's Traditions",
+     "url": "https://carnivoreweekly.com/blog/2026-12-11-carnivore-christmas-dinner-family-traditions.html",
      "source": "Carnivore Weekly",
-     "date": "December 10, 2026",
+     "date": "December 11, 2026",
      "bullets": [
-      "Your meals can be clean, but the vitamins on your counter might carry several grams of carbs a dose.",
-      "The article is written for readers after 50 and explains how to check your vitamins for those hidden carbs."
+      "A carnivore Christmas dinner does not mean throwing out family recipes — make Mom's recipes the real way for everyone else, and build your own plate around the roast, turkey dark meat and pan drippings.",
+      "Plate suggestions include prime rib or beef roast, turkey dark meat skin-on, plain ham with glaze served separately, pan drippings instead of flour gravy, deviled eggs, and cheese if dairy is eaten — about 30-40 grams of protein at a meal.",
+      "For the 'just one bite' moment, the article suggests a kind ready sentence, and says one bite does not undo weeks of work — the next meal is a normal carnivore meal, with no skipping to make up for it."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-hidden-carbs-in-your-vitamins-what-to-check-after-50.mp3",
-     "num": 14
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-christmas-dinner-on-carnivore-keep-mom-s-traditions.mp3",
+     "num": 12
     }
    ],
    "subsections": []
   },
   {
    "name": "Keto",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 7 – December 10, 2026.",
-   "stories": [
-    {
-     "headline": "Duck breast with orange red cabbage and Gorgonzola",
-     "url": "https://www.dietdoctor.com/recipes/duck-breast-with-orange-red-cabbage-and-gorgonzola",
-     "source": "Diet Doctor",
-     "date": "December 7, 2026",
-     "bullets": [
-      "Tender duck breast with beautifully crisp skin, served with orange-infused red cabbage, creamy Gorgonzola, and toasted walnuts, with fresh thyme — described as an impressive low carb dinner that is surprisingly easy to prepare.",
-      "The recipe makes 4 servings; the duck skin is scored in a crosshatch pattern, seasoned with salt and pepper, and cooked skin-side down in a cold, dry skillet over medium heat for about 8–12 minutes until the fat renders and the skin is crisp, then turned for another 3–4 minutes.",
-      "The cabbage is sautéed in the rendered duck fat with garlic powder and salt for 5–6 minutes, then finished with orange zest, orange juice, and thyme for 2–3 minutes, and the sliced duck is served over it topped with crumbled Gorgonzola and toasted walnuts."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-duck-breast-with-orange-red-cabbage-and-gorgonzola.mp3",
-     "num": 15
-    }
-   ],
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "stories": [],
    "subsections": []
   },
   {
    "name": "Payson, AZ",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 7 – December 10, 2026.",
-   "stories": [
-    {
-     "headline": "'King of Payson' elk killed in alleged poaching case",
-     "url": "https://www.azcentral.com/story/news/crime-public-safety/arizona/2026/12/09/arizona-game-fish-investigate-buddy-the-elk-poaching/93145265007/",
-     "source": "The Arizona Republic",
-     "date": "December 9, 2026",
-     "bullets": [
-      "A beloved bull elk, Buddy, is dead after a person allegedly harvested his body illegally within Payson town limits, according to the Arizona Game and Fish Department; he was killed in a residential area near McKamey and Ponderosa streets during the weekend of Nov. 22.",
-      "Game and Fish filed a criminal complaint in Payson Justice Court on Dec. 2: Cody Lopez faced five charges — including taking wildlife before daylight, discharging a weapon within a quarter-mile of a home, possessing big game without a tag, waste of edible game meat, and taking wildlife while trespassing — and Damon Malone faced one charge, unlawful possession or transportation of wildlife; both men are 31.",
-      "Buddy, a Rocky Mountain elk dubbed the \"king of Payson\" by resident Deb Hewitt-Frost, was known for roaming neighborhood streets and falling asleep in people's front yards for nearly a decade, and inspired local artists and photographers."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-king-of-payson-elk-killed-in-alleged-poaching-case.mp3",
-     "num": 16
-    }
-   ],
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "stories": [],
    "subsections": []
   },
   {
    "name": "Solar",
-   "note": "Up to 5 stories, with subsections Panels and Battery. 6 found today.",
+   "note": "Up to 5 stories, with subsections Panels and Battery. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 7 – December 10, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
    "stories": [
     {
-     "headline": "Is Pakistan at risk of fumbling its solar energy revolution?",
-     "url": "https://worldwebnewspapers.com/2026/12/09/is-pakistan-at-risk-of-fumbling-its-solar-energy-revolution-bbc-news/",
-     "source": "BBC News",
-     "date": "December 9, 2026",
+     "headline": "Germany approves renewable energy reform package",
+     "url": "https://www.reuters.com/business/energy/germany-approves-renewable-energy-reform-package-2026-12-10/",
+     "source": "Reuters",
+     "date": "December 10, 2026",
      "bullets": [
-      "Pakistan has become a poster child for solarisation, a path forged not by the government but by its own people, helping the country be more self-sufficient in a country that imports huge amounts of fuel.",
-      "As people move to solar, fewer people remain to pay the fixed cost of keeping the national grid running; prices go up, encouraging more people to move to solar — known as the grid death spiral.",
-      "BBC's Carrie Davies looks at how the country's solar revolution came to be and where it could be going."
+      "Germany's lower house passed bills to reform renewable energy subsidies and speed up grid expansion, aiming for a cheaper, more publicly accepted energy transition.",
+      "After two decades of feed-in subsidies and guaranteed prices, Berlin plans to phase out billions of euros of those subsidies as wind and solar take a larger share, arguing the sector is mature enough for market forces.",
+      "The package also aims to make better use of existing grid capacity and speed construction of new power lines."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-is-pakistan-at-risk-of-fumbling-its-solar-energy-revolution.mp3",
-     "num": 17
-    },
-    {
-     "headline": "Plans for solar farm near primary school rejected",
-     "url": "https://www.everywherenews.net/news/articles/cm9w9enw7kvdo",
-     "source": "BBC News",
-     "date": "December 9, 2026",
-     "bullets": [
-      "Plans for a 236-acre, 49.9-megawatt solar farm and battery energy storage system close to Scotton Lingerfield Primary School and a children's nursery near Knaresborough were rejected by North Yorkshire Council's strategic planning committee, despite planning officers recommending approval.",
-      "The Boom Power scheme at Lawrence House Farm, between Scotton, Lingerfield and Brearton, would have powered about 13,450 homes a year and attracted 246 objections over fire safety, loss of high-quality agricultural land, countryside impact, and construction traffic.",
-      "The developer had moved the battery storage compound more than 350m away from the school and nursery in response to concerns."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-plans-for-solar-farm-near-primary-school-rejected.mp3",
-     "num": 18
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-germany-approves-renewable-energy-reform-package.mp3",
+     "num": 13
     }
    ],
    "subsections": [
     {
      "name": "Panels",
-     "note": "Up to 5 stories. 1 found today.",
-     "nonews": "No real news found for this subsection in the named sources for December 7 – December 10, 2026.",
-     "stories": [
-      {
-       "headline": "Solar farm approved at Pride and Prejudice site Stourhead",
-       "url": "https://d33fn5lypxzr2z.cloudfront.net/news/articles/c9ly4pr4yg4ro",
-       "source": "BBC News",
-       "date": "December 10, 2026",
-       "bullets": [
-        "The National Trust plans to install about 300 solar panels on farmland close to its Stourhead estate, near Mere in Wiltshire, where scenes from the 2005 film adaptation of Pride and Prejudice were filmed.",
-        "Wiltshire Council approved the 1.47-hectare (3.6 acre) solar farm on 7 December, saying the benefits of renewable energy outweighed the potential impact on the countryside; Historic England did not object.",
-        "The Trust said the farm will reduce fossil-fuel use and save an estimated 112 tonnes of carbon dioxide each year; after 40 years the equipment must be removed and the area returned to farmland."
-       ],
-       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-solar-farm-approved-at-pride-and-prejudice-site-stourhead.mp3",
-       "num": 19
-      }
-     ]
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 8 – December 11, 2026.",
+     "stories": []
     },
     {
      "name": "Battery",
-     "note": "Up to 5 stories. 3 found today.",
-     "nonews": "No real news found for this subsection in the named sources for December 7 – December 10, 2026.",
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 8 – December 11, 2026.",
      "stories": [
       {
-       "headline": "Battery maker LG Energy Solution resumes operations at all plants after cyberattack",
-       "url": "https://www.reuters.com/business/energy/battery-maker-lg-energy-solution-resumes-operations-all-plants-after-cyberattack-2026-12-09/",
+       "headline": "Lithium has a double problem — price and pricing",
+       "url": "https://www.reuters.com/commentary/reuters-open-interest/lithium-has-double-problem-price-pricing-2026-12-11/",
        "source": "Reuters",
-       "date": "December 9, 2026",
+       "date": "December 11, 2026",
        "bullets": [
-        "LG Energy Solution said on Wednesday it had resumed operations at all 15 of its plants globally following a cyberattack.",
-        "The company, which supplies Tesla, General Motors and Hyundai Motor, said it had requested Korean police investigate and will improve its security system after overall safety checks.",
-        "On Monday it had preemptively shut down its network systems and suspended production at all plants at home and abroad after detecting an external cyberattack early on Sunday; it operates sites in South Korea, the United States, Canada, China, Poland and Indonesia."
+        "Reuters columnist Andy Home writes that the CME lithium carbonate price has plummeted over the past three months, wiping out the early-year rally and chilling new supply — Albemarle will not restart idled operations at its Kemerton plant in Western Australia.",
+        "Lithium serves two related sectors — EV batteries and energy-storage batteries — and pricing is dominated by China's Guangzhou Futures Exchange, where November futures volumes exceeded 9 million metric tons against a roughly 2 million-ton global physical market.",
+        "Chinese battery production rose 63.4% year on year January to September while end-use demand grew 33.4%, suggesting a destocking cycle; the column argues the price is now too low to incentivize enough supply for future demand."
        ],
-       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-battery-maker-lg-energy-solution-resumes-operations-at-all-plants-after-cyberatt.mp3",
-       "num": 20
-      },
-      {
-       "headline": "EU export ban on battery waste to non-OECD countries takes effect",
-       "url": "https://www.reuters.com/world/china/eu-export-ban-battery-waste-non-oecd-countries-takes-effect-2026-12-09/",
-       "source": "Reuters",
-       "date": "December 9, 2026",
-       "bullets": [
-        "The European Union's ban on exporting battery recycling waste — so-called black mass — to non-OECD countries went into effect on Wednesday, the European Commission said.",
-        "The Commission said effective recycling of black mass in the EU is essential because it contains valuable critical raw materials, as demand for batteries grows.",
-        "A study by clean transport advocates T&E found at least 60% of Europe's black mass was leaving the EU, amounting to about €150 million worth of material a year."
-       ],
-       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-eu-export-ban-on-battery-waste-to-non-oecd-countries-takes-effect.mp3",
-       "num": 21
-      },
-      {
-       "headline": "Hawaiian Electric unit receives conditional loan from US DOE",
-       "url": "https://www.reuters.com/legal/litigation/hawaiian-electric-unit-receives-conditional-loan-us-doe-2026-12-09/",
-       "source": "Reuters",
-       "date": "December 9, 2026",
-       "bullets": [
-        "Hawaiian Electric received a conditional commitment from the US Department of Energy for $3 billion in low-interest financing for energy infrastructure projects in Hawaii; customers are expected to save an estimated $2.25 billion over 30 years compared with conventional financing.",
-        "The financing will also fund a $120 million battery-storage project on Maui and could be used for future grid upgrades across the islands.",
-        "The Waena Battery Energy Storage System, which will include 54 Tesla Megapacks, is expected to begin service in 2027; the commitment is subject to technical, legal, environmental and financial conditions, including Hawaii Public Utilities Commission approval."
-       ],
-       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-hawaiian-electric-unit-receives-conditional-loan-from-us-doe.mp3",
-       "num": 22
+       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lithium-has-a-double-problem-price-and-pricing.mp3",
+       "num": 14
       }
      ]
     }
@@ -371,606 +265,395 @@
  ],
  "tracks": [
   {
-   "title": "Canva Unveils Cora: A Breakthrough in Creative AI",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-canva-unveils-cora-a-breakthrough-in-creative-ai.mp3",
-   "size_bytes": 740862,
+   "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-sph.mp3",
+   "size_bytes": 712062,
    "sentences": [
     {
-     "t": "Canva Unveils Cora: A Breakthrough in Creative AI",
+     "t": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
      "s": 0.0,
-     "e": 3.5
+     "e": 6.44
     },
     {
-     "t": "Cora replaces more than a dozen specialised Canva AI agents with a single intelligent agent that natively understands the Canva Design Format, working across presentations, docs, sheets, whiteboards, websites, social posts and video.",
-     "s": 3.5,
-     "e": 17.93
+     "t": "On December 4 OpenAI posted papers claiming the last undecided case of the smooth Poincaré conjecture fails, because an infinite number of exotic spheres live in that space.",
+     "s": 6.44,
+     "e": 19.32
     },
     {
-     "t": "Canva says the eight-month rebuild makes Cora more than 90% cheaper to deliver, and in internal evaluations it generated designs at up to 16 times lower cost than leading frontier alternatives.",
-     "s": 17.93,
-     "e": 31.48
+     "t": "Anthropic mathematician Levent Alpöge quickly followed with his own construction of an exotic 4-sphere, and MIT's Andrew Sutherland independently rebuilt and checked both single exotic 4-spheres.",
+     "s": 19.32,
+     "e": 31.28
     },
     {
-     "t": "Cora began rolling out globally on December 8; more than 80 million people already use Canva AI and monthly AI credit use has tripled this year to about one billion credits.",
-     "s": 31.48,
-     "e": 45.04
+     "t": "The infinite family has not yet been fully checked, and the AI proof also verified pieces of a 1982 Freedman theorem using the Lean proof-checking system.",
+     "s": 31.28,
+     "e": 43.24
     }
    ]
   },
   {
-   "title": "No, the Riemann hypothesis proof is not ‘alien math’",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-no-the-riemann-hypothesis-proof-is-not-alien-math.mp3",
-   "size_bytes": 793854,
+   "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-uncovers-hidden-ozempic-side-effects-in-400-000-reddit-posts.mp3",
+   "size_bytes": 811134,
    "sentences": [
     {
-     "t": "No, the Riemann hypothesis proof is not ‘alien math’",
+     "t": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
      "s": 0.0,
-     "e": 4.11
+     "e": 4.58
     },
     {
-     "t": "Mathematicians worldwide, helped by their own AI agents, are studying the Riemann hypothesis proof that Anthropic employee Levent Alpöge produced with an internal version of Claude and posted on November 20.",
-     "s": 4.11,
-     "e": 18.25
+     "t": "University of Pennsylvania researchers used AI to analyze more than 400,000 Reddit posts from nearly 70,000 users over more than five years about semaglutide and tirzepatide drugs such as Ozempic, Wegovy, Mounjaro and Zepbound.",
+     "s": 4.58,
+     "e": 20.14
     },
     {
-     "t": "Anthropic employee Luke Sernau reduced the proof from 17 million lines of Lean code to about 76,000 lines, a size experts can parse; MIT's Andrew Sutherland says the proof is not \"alien\" or incomprehensible to humans.",
-     "s": 18.25,
-     "e": 34.67
+     "t": "Two symptom groups stood out as underreported in trials and safety documents: reproductive problems including irregular menstrual cycles, and body-temperature changes such as chills and hot flashes; fatigue was the second most commonly reported symptom.",
+     "s": 20.14,
+     "e": 36.16
     },
     {
-     "t": "The argument mirrors Chebyshev's 1852 work, using a \"magic number\" divisible by every prime in a possible clump; who deserves credit — Alpöge or Claude — remains an open question.",
-     "s": 34.67,
-     "e": 48.36
+     "t": "The researchers stress the patterns do not prove the drugs caused the symptoms, and present AI social listening as a faster complement to, not a replacement for, clinical trials.",
+     "s": 36.16,
+     "e": 49.44
     }
    ]
   },
   {
-   "title": "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-mathematician-reports-eight-career-defining-ai-assisted-solutions.mp3",
-   "size_bytes": 728574,
+   "title": "The next big weight-loss drug is already raising unexpected safety questions",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-next-big-weight-loss-drug-is-already-raising-unexpected-safety-questions.mp3",
+   "size_bytes": 889854,
    "sentences": [
     {
-     "t": "Mathematician reports eight ‘career-defining’ AI-assisted solutions",
+     "t": "The next big weight-loss drug is already raising unexpected safety questions",
      "s": 0.0,
-     "e": 2.63
+     "e": 5.07
     },
     {
-     "t": "Alpöge claims, in a post on X, to have solved eight major number-theory problems with Claude's help, including the ABC conjecture, effective versions of Roth's and Mordell's theorems, the Zilber–Pink conjecture, and an improved Riemann hypothesis proof.",
-     "s": 2.63,
-     "e": 18.85
+     "t": "University of Pennsylvania researchers used AI to examine nearly 150,000 Reddit posts and comments from about 40,000 users discussing unapproved gray-market versions of retatrutide, an experimental weight-loss drug not yet FDA-approved.",
+     "s": 5.07,
+     "e": 19.35
     },
     {
-     "t": "The work has not yet been verified and, unlike his earlier results, has not been formalised in Lean, the code that methodically checks proofs for flaws.",
-     "s": 18.85,
-     "e": 30.25
+     "t": "Among 7,823 users describing identifiable symptoms, increased appetite was the most common complaint — the opposite of the digestive problems most reported in retatrutide's Phase 2 trials — with more reports also of sleep disturbances, elevated heart rate and muscle changes.",
+     "s": 19.35,
+     "e": 38.24
     },
     {
-     "t": "University of Reading's Chris Daw says if correct the results would be \"one of the most extraordinary developments in the history of number theory,\" with individual results worthy of a Fields medal.",
-     "s": 30.25,
-     "e": 44.28
+     "t": "The team stresses the results do not show retatrutide caused the symptoms and that users may not be taking genuine retatrutide, but says AI analysis of online posts can flag safety questions for follow-up study.",
+     "s": 38.24,
+     "e": 54.36
     }
    ]
   },
   {
-   "title": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-chinese-open-weight-ai-found-to-be-as-good-at-cyber-attacks-as-restricted-us-mod.mp3",
-   "size_bytes": 887550,
+   "title": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-google-s-ai-glasses-are-here-to-challenge-meta-are-they-worth-it.mp3",
+   "size_bytes": 861822,
    "sentences": [
     {
-     "t": "Chinese open-weight AI found to be as good at cyber-attacks as restricted US models",
+     "t": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
      "s": 0.0,
-     "e": 6.27
+     "e": 4.86
     },
     {
-     "t": "The UK AI Security Institute found Moonshot's Kimi K3.1 Pro performed just as well as Anthropic's restricted Mythos model at hacking a simulated business network and a vulnerable website, and it did not refuse any of the researchers' hacking requests.",
-     "s": 6.27,
-     "e": 24.19
+     "t": "Google's new smart glasses, developed with Samsung and eyewear companies Warby Parker and Gentle Monster, launched Thursday, letting the wearer talk to the Gemini AI assistant through microphones, speakers and a camera instead of reaching for a phone.",
+     "s": 4.86,
+     "e": 20.23
     },
     {
-     "t": "AISI said Kimi is the first open-weight model to reach this level: \"the capabilities at the frontier in June 2026 are now openly available,\" including autonomously attacking small simulated networks with baseline controls and working around real-time antivirus.",
-     "s": 24.19,
-     "e": 41.21
+     "t": "In CNN's testing Gemini used the camera to judge when scrambled eggs were ready and to identify a Skee-Ball game and offer tips, and both Google's and Meta's glasses remembered context from earlier conversations.",
+     "s": 20.23,
+     "e": 33.99
     },
     {
-     "t": "Unlike Mythos, which is available only to vetted organisations, Kimi can be run on users' own systems; once released, its safeguards can be removed and it cannot be recalled.",
-     "s": 41.21,
-     "e": 54.2
+     "t": "The glasses still failed multi-step tasks such as adding grocery ingredients to an Instacart cart or sending a photo, and they raise privacy concerns; Google says faces are redacted for Gemini requests and captured pictures and video are not used for ad targeting or AI training.",
+     "s": 33.99,
+     "e": 52.6
     }
    ]
   },
   {
-   "title": "Unemployment portals offline in at least 8 states; feds launch criminal probe",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-unemployment-portals-offline-in-at-least-8-states-feds-launch-criminal-probe.mp3",
-   "size_bytes": 917502,
+   "title": "AI robot brain can handle more than 40 household tasks",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-robot-brain-can-handle-more-than-40-household-tasks.mp3",
+   "size_bytes": 925182,
    "sentences": [
     {
-     "t": "Unemployment portals offline in at least 8 states; feds launch criminal probe",
+     "t": "AI robot brain can handle more than 40 household tasks",
      "s": 0.0,
-     "e": 5.66
+     "e": 4.42
     },
     {
-     "t": "USA Today found unemployment benefit portals unavailable late on December 9 in Kansas, Maryland, Missouri, New Jersey, South Carolina, South Dakota, Texas and Wisconsin; Maryland attributed its outage to a \"cybersecurity incident.\" The Washington Post reported on December 9 that at least 17 states' unemployment systems had been hit by cyberattacks since December 4, with spikes in applications carrying \"deceased claimant indicators\" and unusual changes to claimant banking information and emails; the affected states used different vendors.",
-     "s": 5.66,
-     "e": 41.94
+     "t": "Robotics startup Embo unveiled Cortex, a 35-billion-parameter AI model that controls a humanoid robot's movements and enables more than 40 individual tasks, including loading a dishwasher and dusting shelves.",
+     "s": 4.42,
+     "e": 17.23
     },
     {
-     "t": "The U.S.",
-     "s": 41.94,
-     "e": 42.88
+     "t": "Cortex was first trained on internet videos and then refined on data from Embo's own robot fleet; it processes visual and sensor information in the cloud and generates movement instructions 30 times per second, adjusting and retrying when something goes wrong instead of stopping.",
+     "s": 17.23,
+     "e": 36.68
     },
     {
-     "t": "Department of Labor told USA Today there is an open criminal investigation; the story notes the reports come amid a rise in AI-powered cyberattacks and ransomware incidents worldwide.",
-     "s": 42.88,
-     "e": 56.08
+     "t": "In Embo's own tests the robot placed a bowl on a desk 100% of the time but opened a cabinet only 74% of the time, a dishwasher 72% and retrieved a bottle from a refrigerator 56%; the company gave no consumer price or release date.",
+     "s": 36.68,
+     "e": 56.56
     }
    ]
   },
   {
-   "title": "India's Coforge targets 17% operating margin in fiscal 2028 on AI efficiencies",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-india-s-coforge-targets-17-operating-margin-in-fiscal-2028-on-ai-efficiencies.mp3",
-   "size_bytes": 977022,
+   "title": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says.mp3",
+   "size_bytes": 836862,
    "sentences": [
     {
-     "t": "India's Coforge targets 17% operating margin in fiscal 2028 on AI efficiencies",
+     "t": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
      "s": 0.0,
-     "e": 6.13
+     "e": 4.77
     },
     {
-     "t": "Indian IT services firm Coforge expects its operating margin to reach 17% in fiscal 2028, up from 14.4% in fiscal 2026, betting on AI to lift profitability; it guided to a 16% EBIT margin for fiscal 2027.",
-     "s": 6.13,
-     "e": 25.04
+     "t": "The OECD said in a report published Friday that AI is already boosting productivity despite low workplace uptake, estimating adoption to date could lift annual productivity growth by 0.2-0.6 percentage points in OECD countries.",
+     "s": 4.77,
+     "e": 20.99
     },
     {
-     "t": "AI-driven efficiencies in fixed-price contracts account for about 100 basis points of the target, alongside general and administrative cost efficiencies; G&A costs have fallen to 6.3% of revenue from 10.8% over eight quarters.",
-     "s": 25.04,
-     "e": 41.91
+     "t": "The survey of 71,652 respondents in 62 countries found 60%-75% of adults in most OECD countries were using generative AI, but just 20% of employed respondents used AI for core tasks and 6% reported daily use for work.",
+     "s": 20.99,
+     "e": 39.11
     },
     {
-     "t": "Coforge sees combined AI spending by banking, insurance, healthcare and travel industries at $150 billion in calendar 2026, up 33%, and its fiscal 2027 revenue run-rate above $2.6 billion versus $1.9 billion in fiscal 2026.",
-     "s": 41.91,
-     "e": 59.8
+     "t": "Adoption and awareness were particularly low in lower-income developing and emerging countries, which the OECD said creates a risk of a rising global AI divide.",
+     "s": 39.11,
+     "e": 51.04
     }
    ]
   },
   {
-   "title": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-americans-sour-on-nvidia-ceo-huang-skeptical-of-ai-reuters-ipsos-poll-finds.mp3",
-   "size_bytes": 913662,
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lost-entry-level-jobs-from-ai-could-cost-u-s-economy-11-billion-per-year-report.mp3",
+   "size_bytes": 907134,
    "sentences": [
     {
-     "t": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds",
+     "t": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
      "s": 0.0,
-     "e": 5.78
+     "e": 6.99
     },
     {
-     "t": "Just 15% of Americans think AI is having a positive impact on the US economy, and only 13% think it has a positive impact on society, the Reuters/Ipsos poll found.",
-     "s": 5.78,
-     "e": 20.22
+     "t": "Implan estimates fewer white-collar job opportunities for young graduates as a result of AI could cost U.S.",
+     "s": 6.99,
+     "e": 14.91
     },
     {
-     "t": "Some 52% agreed AI was bad for humanity, up from 47% in an August 2025 poll, and views are polarising: 60% of Democrats versus 47% of Republicans see AI as bad for humanity.",
-     "s": 20.22,
-     "e": 36.1
+     "t": "GDP around $11 billion a year, based on a Census Bureau working paper finding employers in AI-exposed industries hired 159,000 fewer workers aged 22 to 24 since ChatGPT launched in late 2022.",
+     "s": 14.91,
+     "e": 29.82
     },
     {
-     "t": "The online poll gathered responses from 4,136 US adults between December 2 and December 7, with a margin of error of about 2 percentage points; 58% think AI probably played a role in recent tech outages that paralysed email and flights.",
-     "s": 36.1,
-     "e": 55.84
+     "t": "Implan also found about 79,500 additional roles lost from the related decline in spending, and about $2.5 billion a year in lost government tax revenue.",
+     "s": 29.82,
+     "e": 41.46
+    },
+    {
+     "t": "The unemployment rate for recent college graduates aged 22 to 27 was 5.2% in September, up from 4% in November 2022, according to the Federal Reserve Bank of New York.",
+     "s": 41.46,
+     "e": 55.44
     }
    ]
   },
   {
-   "title": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-hey-kevin-warsh-welcome-to-the-tightrope-economy.mp3",
-   "size_bytes": 1000062,
+   "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-warning-signs-flashing-red-about-america-s-unprecedented-bet-on-ai.mp3",
+   "size_bytes": 918270,
    "sentences": [
     {
-     "t": "Hey, Kevin Warsh: Welcome to the tightrope economy!",
+     "t": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
      "s": 0.0,
-     "e": 3.74
+     "e": 4.9
     },
     {
-     "t": "CNN says insatiable AI demand is sending prices higher: it has taxed America's energy grid, strained data-center capacity and created shortages of memory and computing power, with semiconductor prices surging 36% and electricity prices up 17% since ChatGPT's late-2022 debut, per the Bureau of Labor Statistics.",
-     "s": 3.74,
-     "e": 25.24
+     "t": "The multitrillion-dollar AI build-out has powered the U.S. economy for several years, but strains are emerging in equity and debt markets, from rising interest rates and delayed project financing to OpenAI struggling to meet its latest fundraising target.",
+     "s": 4.9,
+     "e": 21.82
     },
     {
-     "t": "US economic growth remains robust, fuelled by AI and wealthy consumers; the five biggest AI companies on the S&P 500 — Nvidia, Microsoft, Google, Amazon and Meta — combine for 25% of the overall market's value, and eroding AI confidence brought the whole stock market into a correction.",
-     "s": 25.24,
-     "e": 47.68
+     "t": "Credit-default swap pricing suggests traders see a 64% probability CoreWeave will default in the next five years, and investors have recently assigned a roughly 29% chance to an Oracle default, up from less than 10% a year ago.",
+     "s": 21.82,
+     "e": 38.75
     },
     {
-     "t": "Higher rates probably won't dramatically slow AI investment, on which the tech industry has spent trillions building infrastructure and \"on which the future of the US economy is riding.\"",
-     "s": 47.68,
-     "e": 61.24
+     "t": "Market jitters have delayed high-profile debuts — Nscale pushed its IPO back to 2027 and SoftBank Energy also delayed — and OpenAI ended November with $50 billion in annualized revenue, nearly 20% below its internal outlook for the quarter.",
+     "s": 38.75,
+     "e": 56.12
     }
    ]
   },
   {
-   "title": "Next stop for AI data centers: Nuclear wastelands and other properties owned by the federal government",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-next-stop-for-ai-data-centers-nuclear-wastelands-and-other-properties-owned-by-t.mp3",
-   "size_bytes": 1190910,
+   "title": "AI images are taking over holiday shopping. Here's how to spot it",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-images-are-taking-over-holiday-shopping-here-s-how-to-spot-it.mp3",
+   "size_bytes": 813054,
    "sentences": [
     {
-     "t": "Next stop for AI data centers: Nuclear wastelands and other properties owned by the federal government",
+     "t": "AI images are taking over holiday shopping. Here's how to spot it",
      "s": 0.0,
-     "e": 7.09
+     "e": 5.36
     },
     {
-     "t": "CNN's tally puts federal land under consideration for AI data-center infrastructure at more than 47,200 acres — bigger than Washington, DC — spanning military bases, Interior Department public lands, and former nuclear weapons and waste sites owned by the Department of Energy.",
-     "s": 7.09,
-     "e": 25.72
+     "t": "AI-generated images and videos are flooding online marketplaces such as Amazon and Etsy during holiday shopping, making it harder for consumers to tell whether a listed product is real.",
+     "s": 5.36,
+     "e": 18.31
     },
     {
-     "t": "In Piketon, Ohio, a data center billed by SB Energy as the world's largest is already under construction on Energy Department land that housed a uranium enrichment plant; SB Energy signed the Ratepayer Protection Pledge and says it will bring 10 gigawatts of power onto southern Ohio's grid at no cost to families and small businesses, with first phases online in early 2028.",
-     "s": 25.72,
-     "e": 53.65
+     "t": "AI image platforms give sellers a low-cost or free way to make eye-catching listing visuals instead of hiring a professional photographer, which incentivizes more attractive but potentially deceptive listings.",
+     "s": 18.31,
+     "e": 31.25
     },
     {
-     "t": "The Bureau of Land Management is reviewing more than two dozen applications for data-center leases, and Defense Department land offered spans 19 military bases and more than 15,300 acres; voters backed data-center restrictions in 44 of 45 local midterm referendums where counting was complete.",
-     "s": 53.65,
-     "e": 73.16
+     "t": "Etsy's new policy taking effect December 16 requires sellers to include at least one unedited listing photo and to note AI-edited photos in the description; Amazon told USA TODAY it allows AI-generated images as long as they accurately represent the product.",
+     "s": 31.25,
+     "e": 49.56
     }
    ]
   },
   {
-   "title": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-spotify-to-cut-5-of-workforce-as-music-streaming-shifts-amid-ai.mp3",
-   "size_bytes": 854142,
+   "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multi.mp3",
+   "size_bytes": 952062,
    "sentences": [
     {
-     "t": "Spotify to Cut 5% of Workforce as Music Streaming Shifts Amid AI",
+     "t": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
      "s": 0.0,
-     "e": 5.0
+     "e": 5.21
     },
     {
-     "t": "Spotify said it is laying off 400 employees, about 5% of its workforce, citing a major shift in the music streaming industry; co-CEOs said the industry is going through \"its biggest shift since piracy and the move to mobile.\" Spotify will close its Netherlands office and cut its engineering footprint in Germany to concentrate research and development in fewer locations; those moves could affect 250 more roles next year.",
-     "s": 5.0,
-     "e": 33.77
+     "t": "Officials believe AI was used in some of the breaches; at least 17 states were told they had been affected, and unemployment sites were down or restricted in states including Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin.",
+     "s": 5.21,
+     "e": 23.2
     },
     {
-     "t": "The music industry has grappled with how AI is changing the business: a record-label and artist coalition is pushing streaming giants to label AI-generated music, and Spotify has rolled out listener-generated AI-powered podcasts and is developing an AI remix/cover-song tool as a paid add-on.",
-     "s": 33.77,
-     "e": 52.12
+     "t": "Arizona is named directly: Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming said payment systems run by vendor CGI were taken down, and Arizona is rerunning the payroll from two weeks earlier, so some workers may get wrong amounts and new hires may not be paid on time.",
+     "s": 23.2,
+     "e": 45.46
+    },
+    {
+     "t": "U.S.",
+     "s": 45.46,
+     "e": 45.93
+    },
+    {
+     "t": "Department of Labor Inspector General Anthony D'Esposito described a whole-of-government response; South Carolina reported about 2,400 people's data accessed and New Jersey reported 112 people compromised.",
+     "s": 45.93,
+     "e": 58.24
     }
    ]
   },
   {
-   "title": "Cochise commissioners grant SpaceX special use permit with conditions",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-cochise-commissioners-grant-spacex-special-use-permit-with-conditions.mp3",
-   "size_bytes": 929790,
+   "title": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-nationwide-outage-disrupts-paychecks-for-nearly-40-000-arizona-state-employees.mp3",
+   "size_bytes": 674814,
    "sentences": [
     {
-     "t": "Cochise commissioners grant SpaceX special use permit with conditions",
+     "t": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
      "s": 0.0,
-     "e": 4.13
+     "e": 4.31
     },
     {
-     "t": "Cochise County planning and zoning commissioners voted 7-2 late on Dec.",
-     "s": 4.13,
-     "e": 9.17
+     "t": "Arizona could not correctly issue nearly 40,000 employee paychecks because of a national system outage at technology vendor CGI, per the Arizona Department of Administration.",
+     "s": 4.31,
+     "e": 15.08
     },
     {
-     "t": "9 to approve a special use authorization permit for SpaceX's 6-gigawatt hyperscale data center in southeastern Arizona, with 13 staff conditions plus added conditions including net zero water use and a ban on evaporative spray cooling.",
-     "s": 9.17,
-     "e": 25.67
+     "t": "The state reran its most recent payroll, dated Nov.",
+     "s": 15.08,
+     "e": 18.95
     },
     {
-     "t": "The site, near Cochise about 15 miles south of Willcox, would grow from 747 acres to roughly 1,350 acres, host up to nine computing buildings, and could become one of the largest \"AI gigafactories\" in the United States.",
-     "s": 25.67,
-     "e": 43.09
+     "t": "26, to pay employees that week, risking under- and overpayments; an estimated 1,000 or more new staff had no prior paycheck to rerun.",
+     "s": 18.95,
+     "e": 28.86
     },
     {
-     "t": "Approval only lets SpaceX pursue a development agreement, construction permits, and state agency reviews; appeals are due within 15 calendar days, and a majority of hearing attendees opposed the project.",
-     "s": 43.09,
-     "e": 56.84
+     "t": "The department said it would work around the clock to correct problems and told CGI that issues on this scale are unacceptable; the cause was unknown at publication.",
+     "s": 28.86,
+     "e": 40.92
     }
    ]
   },
   {
-   "title": "California state senator proposes AI oversight bill focused on safety and transparency",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-california-state-senator-proposes-ai-oversight-bill-focused-on-safety-and-transp.mp3",
-   "size_bytes": 647550,
-   "sentences": [
-    {
-     "t": "California state senator proposes AI oversight bill focused on safety and transparency",
-     "s": 0.0,
-     "e": 4.75
-    },
-    {
-     "t": "State Sen.",
-     "s": 4.75,
-     "e": 5.54
-    },
-    {
-     "t": "Josh Becker announced the proposed Keeping Human Control of AI Act at a Sacramento news conference, saying AI is being built faster than people are learning to control it.",
-     "s": 5.54,
-     "e": 17.03
-    },
-    {
-     "t": "The measure would require AI companies to publish monthly reports on their most intelligent models and disclose how much time and effort they devote to safeguards, and would establish speed limits on AI development.",
-     "s": 17.03,
-     "e": 30.49
-    },
-    {
-     "t": "Attorney General Rob Bonta urged support; the bill had not yet been officially introduced and its official text was not yet available.",
-     "s": 30.49,
-     "e": 39.2
-    }
-   ]
-  },
-  {
-   "title": "King County has most jobs that overlap with AI in WA, state report finds",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-king-county-has-most-jobs-that-overlap-with-ai-in-wa-state-report-finds.mp3",
-   "size_bytes": 742014,
-   "sentences": [
-    {
-     "t": "King County has most jobs that overlap with AI in WA, state report finds",
-     "s": 0.0,
-     "e": 6.51
-    },
-    {
-     "t": "A Washington State Employment Security Department report shows more than 850,000 jobs, about 25% of the state's workforce, are \"AI-exposed,\" meaning workers can use AI to help complete tasks.",
-     "s": 6.51,
-     "e": 20.0
-    },
-    {
-     "t": "Software developers are the most exposed, followed by office clerks and customer service jobs; about 30% of AI-exposed jobs are concentrated in the Seattle–King County area.",
-     "s": 20.0,
-     "e": 32.1
-    },
-    {
-     "t": "State economist Emily Robertson said exposure does not mean the jobs will disappear; the report is a baseline benchmark, and construction and manufacturing careers use AI the least.",
-     "s": 32.1,
-     "e": 45.12
-    }
-   ]
-  },
-  {
-   "title": "Hidden Carbs in Your Vitamins: What to Check After 50",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-hidden-carbs-in-your-vitamins-what-to-check-after-50.mp3",
-   "size_bytes": 277374,
-   "sentences": [
-    {
-     "t": "Hidden Carbs in Your Vitamins: What to Check After 50",
-     "s": 0.0,
-     "e": 3.35
-    },
-    {
-     "t": "Your meals can be clean, but the vitamins on your counter might carry several grams of carbs a dose.",
-     "s": 3.35,
-     "e": 9.71
-    },
-    {
-     "t": "The article is written for readers after 50 and explains how to check your vitamins for those hidden carbs.",
-     "s": 9.71,
-     "e": 16.08
-    }
-   ]
-  },
-  {
-   "title": "Duck breast with orange red cabbage and Gorgonzola",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-duck-breast-with-orange-red-cabbage-and-gorgonzola.mp3",
-   "size_bytes": 899454,
-   "sentences": [
-    {
-     "t": "Duck breast with orange red cabbage and Gorgonzola",
-     "s": 0.0,
-     "e": 3.23
-    },
-    {
-     "t": "Tender duck breast with beautifully crisp skin, served with orange-infused red cabbage, creamy Gorgonzola, and toasted walnuts, with fresh thyme — described as an impressive low carb dinner that is surprisingly easy to prepare.",
-     "s": 3.23,
-     "e": 16.97
-    },
-    {
-     "t": "The recipe makes 4 servings; the duck skin is scored in a crosshatch pattern, seasoned with salt and pepper, and cooked skin-side down in a cold, dry skillet over medium heat for about 8–12 minutes until the fat renders and the skin is crisp, then turned for another 3–4 minutes.",
-     "s": 16.97,
-     "e": 37.18
-    },
-    {
-     "t": "The cabbage is sautéed in the rendered duck fat with garlic powder and salt for 5–6 minutes, then finished with orange zest, orange juice, and thyme for 2–3 minutes, and the sliced duck is served over it topped with crumbled Gorgonzola and toasted walnuts.",
-     "s": 37.18,
-     "e": 54.96
-    }
-   ]
-  },
-  {
-   "title": "'King of Payson' elk killed in alleged poaching case",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-king-of-payson-elk-killed-in-alleged-poaching-case.mp3",
-   "size_bytes": 1035774,
-   "sentences": [
-    {
-     "t": "'King of Payson' elk killed in alleged poaching case",
-     "s": 0.0,
-     "e": 3.62
-    },
-    {
-     "t": "A beloved bull elk, Buddy, is dead after a person allegedly harvested his body illegally within Payson town limits, according to the Arizona Game and Fish Department; he was killed in a residential area near McKamey and Ponderosa streets during the weekend of Nov.",
-     "s": 3.62,
-     "e": 21.29
-    },
-    {
-     "t": "22.",
-     "s": 21.29,
-     "e": 21.7
-    },
-    {
-     "t": "Game and Fish filed a criminal complaint in Payson Justice Court on Dec.",
-     "s": 21.7,
-     "e": 26.92
-    },
-    {
-     "t": "2: Cody Lopez faced five charges — including taking wildlife before daylight, discharging a weapon within a quarter-mile of a home, possessing big game without a tag, waste of edible game meat, and taking wildlife while trespassing — and Damon Malone faced one charge, unlawful possession or transportation of wildlife; both men are 31.",
-     "s": 26.92,
-     "e": 48.61
-    },
-    {
-     "t": "Buddy, a Rocky Mountain elk dubbed the \"king of Payson\" by resident Deb Hewitt-Frost, was known for roaming neighborhood streets and falling asleep in people's front yards for nearly a decade, and inspired local artists and photographers.",
-     "s": 48.61,
-     "e": 63.48
-    }
-   ]
-  },
-  {
-   "title": "Is Pakistan at risk of fumbling its solar energy revolution?",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-is-pakistan-at-risk-of-fumbling-its-solar-energy-revolution.mp3",
-   "size_bytes": 558462,
-   "sentences": [
-    {
-     "t": "Is Pakistan at risk of fumbling its solar energy revolution?",
-     "s": 0.0,
-     "e": 3.36
-    },
-    {
-     "t": "Pakistan has become a poster child for solarisation, a path forged not by the government but by its own people, helping the country be more self-sufficient in a country that imports huge amounts of fuel.",
-     "s": 3.36,
-     "e": 15.14
-    },
-    {
-     "t": "As people move to solar, fewer people remain to pay the fixed cost of keeping the national grid running; prices go up, encouraging more people to move to solar — known as the grid death spiral.",
-     "s": 15.14,
-     "e": 27.25
-    },
-    {
-     "t": "BBC's Carrie Davies looks at how the country's solar revolution came to be and where it could be going.",
-     "s": 27.25,
-     "e": 33.64
-    }
-   ]
-  },
-  {
-   "title": "Plans for solar farm near primary school rejected",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-plans-for-solar-farm-near-primary-school-rejected.mp3",
-   "size_bytes": 771582,
-   "sentences": [
-    {
-     "t": "Plans for solar farm near primary school rejected",
-     "s": 0.0,
-     "e": 3.58
-    },
-    {
-     "t": "Plans for a 236-acre, 49.9-megawatt solar farm and battery energy storage system close to Scotton Lingerfield Primary School and a children's nursery near Knaresborough were rejected by North Yorkshire Council's strategic planning committee, despite planning officers recommending approval.",
-     "s": 3.58,
-     "e": 20.57
-    },
-    {
-     "t": "The Boom Power scheme at Lawrence House Farm, between Scotton, Lingerfield and Brearton, would have powered about 13,450 homes a year and attracted 246 objections over fire safety, loss of high-quality agricultural land, countryside impact, and construction traffic.",
-     "s": 20.57,
-     "e": 37.57
-    },
-    {
-     "t": "The developer had moved the battery storage compound more than 350m away from the school and nursery in response to concerns.",
-     "s": 37.57,
-     "e": 46.96
-    }
-   ]
-  },
-  {
-   "title": "Solar farm approved at Pride and Prejudice site Stourhead",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-solar-farm-approved-at-pride-and-prejudice-site-stourhead.mp3",
+   "title": "Christmas Dinner on Carnivore: Keep Mom's Traditions",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-christmas-dinner-on-carnivore-keep-mom-s-traditions.mp3",
    "size_bytes": 769662,
    "sentences": [
     {
-     "t": "Solar farm approved at Pride and Prejudice site Stourhead",
+     "t": "Christmas Dinner on Carnivore: Keep Mom's Traditions",
      "s": 0.0,
-     "e": 3.94
+     "e": 2.67
     },
     {
-     "t": "The National Trust plans to install about 300 solar panels on farmland close to its Stourhead estate, near Mere in Wiltshire, where scenes from the 2005 film adaptation of Pride and Prejudice were filmed.",
-     "s": 3.94,
-     "e": 18.82
+     "t": "A carnivore Christmas dinner does not mean throwing out family recipes — make Mom's recipes the real way for everyone else, and build your own plate around the roast, turkey dark meat and pan drippings.",
+     "s": 2.67,
+     "e": 15.99
     },
     {
-     "t": "Wiltshire Council approved the 1.47-hectare (3.6 acre) solar farm on 7 December, saying the benefits of renewable energy outweighed the potential impact on the countryside; Historic England did not object.",
-     "s": 18.82,
-     "e": 31.96
+     "t": "Plate suggestions include prime rib or beef roast, turkey dark meat skin-on, plain ham with glaze served separately, pan drippings instead of flour gravy, deviled eggs, and cheese if dairy is eaten — about 30-40 grams of protein at a meal.",
+     "s": 15.99,
+     "e": 31.61
     },
     {
-     "t": "The Trust said the farm will reduce fossil-fuel use and save an estimated 112 tonnes of carbon dioxide each year; after 40 years the equipment must be removed and the area returned to farmland.",
-     "s": 31.96,
+     "t": "For the 'just one bite' moment, the article suggests a kind ready sentence, and says one bite does not undo weeks of work — the next meal is a normal carnivore meal, with no skipping to make up for it.",
+     "s": 31.61,
      "e": 46.84
     }
    ]
   },
   {
-   "title": "Battery maker LG Energy Solution resumes operations at all plants after cyberattack",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-battery-maker-lg-energy-solution-resumes-operations-at-all-plants-after-cyberatt.mp3",
-   "size_bytes": 711294,
+   "title": "Germany approves renewable energy reform package",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-germany-approves-renewable-energy-reform-package.mp3",
+   "size_bytes": 580734,
    "sentences": [
     {
-     "t": "Battery maker LG Energy Solution resumes operations at all plants after cyberattack",
+     "t": "Germany approves renewable energy reform package",
      "s": 0.0,
-     "e": 5.13
+     "e": 2.44
     },
     {
-     "t": "LG Energy Solution said on Wednesday it had resumed operations at all 15 of its plants globally following a cyberattack.",
-     "s": 5.13,
-     "e": 13.69
+     "t": "Germany's lower house passed bills to reform renewable energy subsidies and speed up grid expansion, aiming for a cheaper, more publicly accepted energy transition.",
+     "s": 2.44,
+     "e": 12.22
     },
     {
-     "t": "The company, which supplies Tesla, General Motors and Hyundai Motor, said it had requested Korean police investigate and will improve its security system after overall safety checks.",
-     "s": 13.69,
-     "e": 25.24
+     "t": "After two decades of feed-in subsidies and guaranteed prices, Berlin plans to phase out billions of euros of those subsidies as wind and solar take a larger share, arguing the sector is mature enough for market forces.",
+     "s": 12.22,
+     "e": 27.3
     },
     {
-     "t": "On Monday it had preemptively shut down its network systems and suspended production at all plants at home and abroad after detecting an external cyberattack early on Sunday; it operates sites in South Korea, the United States, Canada, China, Poland and Indonesia.",
-     "s": 25.24,
-     "e": 43.2
+     "t": "The package also aims to make better use of existing grid capacity and speed construction of new power lines.",
+     "s": 27.3,
+     "e": 35.04
     }
    ]
   },
   {
-   "title": "EU export ban on battery waste to non-OECD countries takes effect",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-eu-export-ban-on-battery-waste-to-non-oecd-countries-takes-effect.mp3",
-   "size_bytes": 669822,
+   "title": "Lithium has a double problem — price and pricing",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lithium-has-a-double-problem-price-and-pricing.mp3",
+   "size_bytes": 900990,
    "sentences": [
     {
-     "t": "EU export ban on battery waste to non-OECD countries takes effect",
+     "t": "Lithium has a double problem — price and pricing",
      "s": 0.0,
-     "e": 4.91
+     "e": 3.99
     },
     {
-     "t": "The European Union's ban on exporting battery recycling waste — so-called black mass — to non-OECD countries went into effect on Wednesday, the European Commission said.",
-     "s": 4.91,
-     "e": 16.51
+     "t": "Reuters columnist Andy Home writes that the CME lithium carbonate price has plummeted over the past three months, wiping out the early-year rally and chilling new supply — Albemarle will not restart idled operations at its Kemerton plant in Western Australia.",
+     "s": 3.99,
+     "e": 22.19
     },
     {
-     "t": "The Commission said effective recycling of black mass in the EU is essential because it contains valuable critical raw materials, as demand for batteries grows.",
-     "s": 16.51,
-     "e": 27.66
+     "t": "Lithium serves two related sectors — EV batteries and energy-storage batteries — and pricing is dominated by China's Guangzhou Futures Exchange, where November futures volumes exceeded 9 million metric tons against a roughly 2 million-ton global physical market.",
+     "s": 22.19,
+     "e": 39.06
     },
     {
-     "t": "A study by clean transport advocates T&E found at least 60% of Europe's black mass was leaving the EU, amounting to about €150 million worth of material a year.",
-     "s": 27.66,
-     "e": 40.6
-    }
-   ]
-  },
-  {
-   "title": "Hawaiian Electric unit receives conditional loan from US DOE",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-10-hawaiian-electric-unit-receives-conditional-loan-from-us-doe.mp3",
-   "size_bytes": 856062,
-   "sentences": [
-    {
-     "t": "Hawaiian Electric unit receives conditional loan from US DOE",
-     "s": 0.0,
-     "e": 4.35
-    },
-    {
-     "t": "Hawaiian Electric received a conditional commitment from the US Department of Energy for $3 billion in low-interest financing for energy infrastructure projects in Hawaii; customers are expected to save an estimated $2.25 billion over 30 years compared with conventional financing.",
-     "s": 4.35,
-     "e": 23.7
-    },
-    {
-     "t": "The financing will also fund a $120 million battery-storage project on Maui and could be used for future grid upgrades across the islands.",
-     "s": 23.7,
-     "e": 34.83
-    },
-    {
-     "t": "The Waena Battery Energy Storage System, which will include 54 Tesla Megapacks, is expected to begin service in 2027; the commitment is subject to technical, legal, environmental and financial conditions, including Hawaii Public Utilities Commission approval.",
-     "s": 34.83,
-     "e": 52.24
+     "t": "Chinese battery production rose 63.4% year on year January to September while end-use demand grew 33.4%, suggesting a destocking cycle; the column argues the price is now too low to incentivize enough supply for future demand.",
+     "s": 39.06,
+     "e": 55.04
     }
    ]
   }

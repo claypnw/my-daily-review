@@ -1,0 +1,662 @@
+{
+ "date_iso": "2026-12-11",
+ "date_long": "Friday, December 11, 2026",
+ "window": "December 8 – December 11, 2026",
+ "dateline": "Friday, December 11, 2026 — the day's news on the subjects on Clay's list. Stories are from December 8 to December 11, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Friday, December 11, 2026, for the four days December 8 – December 11, 2026, with each story carried once across those days.",
+ "sections": [
+  {
+   "name": "New breakthroughs in AI and its uses",
+   "note": "Up to 5 stories. 5 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "stories": [
+    {
+     "headline": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+     "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
+     "source": "Scientific American",
+     "date": "December 10, 2026",
+     "bullets": [
+      "On December 4 OpenAI posted papers claiming the last undecided case of the smooth Poincaré conjecture fails, because an infinite number of exotic spheres live in that space.",
+      "Anthropic mathematician Levent Alpöge quickly followed with his own construction of an exotic 4-sphere, and MIT's Andrew Sutherland independently rebuilt and checked both single exotic 4-spheres.",
+      "The infinite family has not yet been fully checked, and the AI proof also verified pieces of a 1982 Freedman theorem using the Lean proof-checking system."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-sph.mp3",
+     "num": 1
+    },
+    {
+     "headline": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+     "url": "https://sciencedaily.com/releases/2026/12/261209015451.htm",
+     "source": "ScienceDaily",
+     "date": "December 9, 2026",
+     "bullets": [
+      "University of Pennsylvania researchers used AI to analyze more than 400,000 Reddit posts from nearly 70,000 users over more than five years about semaglutide and tirzepatide drugs such as Ozempic, Wegovy, Mounjaro and Zepbound.",
+      "Two symptom groups stood out as underreported in trials and safety documents: reproductive problems including irregular menstrual cycles, and body-temperature changes such as chills and hot flashes; fatigue was the second most commonly reported symptom.",
+      "The researchers stress the patterns do not prove the drugs caused the symptoms, and present AI social listening as a faster complement to, not a replacement for, clinical trials."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-uncovers-hidden-ozempic-side-effects-in-400-000-reddit-posts.mp3",
+     "num": 2
+    },
+    {
+     "headline": "The next big weight-loss drug is already raising unexpected safety questions",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
+     "source": "ScienceDaily",
+     "date": "December 9, 2026",
+     "bullets": [
+      "University of Pennsylvania researchers used AI to examine nearly 150,000 Reddit posts and comments from about 40,000 users discussing unapproved gray-market versions of retatrutide, an experimental weight-loss drug not yet FDA-approved.",
+      "Among 7,823 users describing identifiable symptoms, increased appetite was the most common complaint — the opposite of the digestive problems most reported in retatrutide's Phase 2 trials — with more reports also of sleep disturbances, elevated heart rate and muscle changes.",
+      "The team stresses the results do not show retatrutide caused the symptoms and that users may not be taking genuine retatrutide, but says AI analysis of online posts can flag safety questions for follow-up study."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-next-big-weight-loss-drug-is-already-raising-unexpected-safety-questions.mp3",
+     "num": 3
+    },
+    {
+     "headline": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
+     "url": "https://www.cnn.com/2026/12/10/tech/googles-ai-smart-glasses?cid=external-feeds_iluminar_meta",
+     "source": "CNN",
+     "date": "December 10, 2026",
+     "bullets": [
+      "Google's new smart glasses, developed with Samsung and eyewear companies Warby Parker and Gentle Monster, launched Thursday, letting the wearer talk to the Gemini AI assistant through microphones, speakers and a camera instead of reaching for a phone.",
+      "In CNN's testing Gemini used the camera to judge when scrambled eggs were ready and to identify a Skee-Ball game and offer tips, and both Google's and Meta's glasses remembered context from earlier conversations.",
+      "The glasses still failed multi-step tasks such as adding grocery ingredients to an Instacart cart or sending a photo, and they raise privacy concerns; Google says faces are redacted for Gemini requests and captured pictures and video are not used for ad targeting or AI training."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-google-s-ai-glasses-are-here-to-challenge-meta-are-they-worth-it.mp3",
+     "num": 4
+    },
+    {
+     "headline": "AI robot brain can handle more than 40 household tasks",
+     "url": "https://foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
+     "source": "Fox News",
+     "date": "December 10, 2026",
+     "bullets": [
+      "Robotics startup Embo unveiled Cortex, a 35-billion-parameter AI model that controls a humanoid robot's movements and enables more than 40 individual tasks, including loading a dishwasher and dusting shelves.",
+      "Cortex was first trained on internet videos and then refined on data from Embo's own robot fleet; it processes visual and sensor information in the cloud and generates movement instructions 30 times per second, adjusting and retrying when something goes wrong instead of stopping.",
+      "In Embo's own tests the robot placed a bowl on a desk 100% of the time but opened a cabinet only 74% of the time, a dishwasher 72% and retrieved a bottle from a refrigerator 56%; the company gave no consumer price or release date."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-robot-brain-can-handle-more-than-40-household-tasks.mp3",
+     "num": 5
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on the economy",
+   "note": "Up to 5 stories. 4 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "stories": [
+    {
+     "headline": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
+     "url": "https://www.reuters.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-2026-12-11/",
+     "source": "Reuters",
+     "date": "December 11, 2026",
+     "bullets": [
+      "The OECD said in a report published Friday that AI is already boosting productivity despite low workplace uptake, estimating adoption to date could lift annual productivity growth by 0.2-0.6 percentage points in OECD countries.",
+      "The survey of 71,652 respondents in 62 countries found 60%-75% of adults in most OECD countries were using generative AI, but just 20% of employed respondents used AI for core tasks and 6% reported daily use for work.",
+      "Adoption and awareness were particularly low in lower-income developing and emerging countries, which the OECD said creates a risk of a rising global AI divide."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says.mp3",
+     "num": 6
+    },
+    {
+     "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+     "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
+     "source": "CNBC",
+     "date": "December 10, 2026",
+     "bullets": [
+      "Implan estimates fewer white-collar job opportunities for young graduates as a result of AI could cost U.S. GDP around $11 billion a year, based on a Census Bureau working paper finding employers in AI-exposed industries hired 159,000 fewer workers aged 22 to 24 since ChatGPT launched in late 2022.",
+      "Implan also found about 79,500 additional roles lost from the related decline in spending, and about $2.5 billion a year in lost government tax revenue.",
+      "The unemployment rate for recent college graduates aged 22 to 27 was 5.2% in September, up from 4% in November 2022, according to the Federal Reserve Bank of New York."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lost-entry-level-jobs-from-ai-could-cost-u-s-economy-11-billion-per-year-report.mp3",
+     "num": 7
+    },
+    {
+     "headline": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+     "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
+     "source": "The Wall Street Journal",
+     "date": "December 11, 2026",
+     "bullets": [
+      "The multitrillion-dollar AI build-out has powered the U.S. economy for several years, but strains are emerging in equity and debt markets, from rising interest rates and delayed project financing to OpenAI struggling to meet its latest fundraising target.",
+      "Credit-default swap pricing suggests traders see a 64% probability CoreWeave will default in the next five years, and investors have recently assigned a roughly 29% chance to an Oracle default, up from less than 10% a year ago.",
+      "Market jitters have delayed high-profile debuts — Nscale pushed its IPO back to 2027 and SoftBank Energy also delayed — and OpenAI ended November with $50 billion in annualized revenue, nearly 20% below its internal outlook for the quarter."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-warning-signs-flashing-red-about-america-s-unprecedented-bet-on-ai.mp3",
+     "num": 8
+    },
+    {
+     "headline": "AI images are taking over holiday shopping. Here's how to spot it",
+     "url": "https://www.usatoday.com/story/tech/2026/12/10/ai-images-online-holiday-shopping/93148451007/",
+     "source": "USA Today",
+     "date": "December 10, 2026",
+     "bullets": [
+      "AI-generated images and videos are flooding online marketplaces such as Amazon and Etsy during holiday shopping, making it harder for consumers to tell whether a listed product is real.",
+      "AI image platforms give sellers a low-cost or free way to make eye-catching listing visuals instead of hiring a professional photographer, which incentivizes more attractive but potentially deceptive listings.",
+      "Etsy's new policy taking effect December 16 requires sellers to include at least one unedited listing photo and to note AI-edited photos in the description; Amazon told USA TODAY it allows AI-generated images as long as they accurately represent the product."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-images-are-taking-over-holiday-shopping-here-s-how-to-spot-it.mp3",
+     "num": 9
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
+   "note": "Up to 5 stories. 2 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "stories": [
+    {
+     "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+     "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
+     "source": "Associated Press",
+     "date": "December 10, 2026",
+     "bullets": [
+      "Officials believe AI was used in some of the breaches; at least 17 states were told they had been affected, and unemployment sites were down or restricted in states including Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin.",
+      "Arizona is named directly: Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming said payment systems run by vendor CGI were taken down, and Arizona is rerunning the payroll from two weeks earlier, so some workers may get wrong amounts and new hires may not be paid on time.",
+      "U.S. Department of Labor Inspector General Anthony D'Esposito described a whole-of-government response; South Carolina reported about 2,400 people's data accessed and New Jersey reported 112 people compromised."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multi.mp3",
+     "num": 10
+    },
+    {
+     "headline": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
+     "url": "https://fox10phoenix.com/news/nationwide-outage-disrupts-paychecks-nearly-40000-arizona-state-employees",
+     "source": "FOX 10 Phoenix",
+     "date": "December 9, 2026",
+     "bullets": [
+      "Arizona could not correctly issue nearly 40,000 employee paychecks because of a national system outage at technology vendor CGI, per the Arizona Department of Administration.",
+      "The state reran its most recent payroll, dated Nov. 26, to pay employees that week, risking under- and overpayments; an estimated 1,000 or more new staff had no prior paycheck to rerun.",
+      "The department said it would work around the clock to correct problems and told CGI that issues on this scale are unacceptable; the cause was unknown at publication."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-nationwide-outage-disrupts-paychecks-for-nearly-40-000-arizona-state-employees.mp3",
+     "num": 11
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Carnivore",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "stories": [
+    {
+     "headline": "Christmas Dinner on Carnivore: Keep Mom's Traditions",
+     "url": "https://carnivoreweekly.com/blog/2026-12-11-carnivore-christmas-dinner-family-traditions.html",
+     "source": "Carnivore Weekly",
+     "date": "December 11, 2026",
+     "bullets": [
+      "A carnivore Christmas dinner does not mean throwing out family recipes — make Mom's recipes the real way for everyone else, and build your own plate around the roast, turkey dark meat and pan drippings.",
+      "Plate suggestions include prime rib or beef roast, turkey dark meat skin-on, plain ham with glaze served separately, pan drippings instead of flour gravy, deviled eggs, and cheese if dairy is eaten — about 30-40 grams of protein at a meal.",
+      "For the 'just one bite' moment, the article suggests a kind ready sentence, and says one bite does not undo weeks of work — the next meal is a normal carnivore meal, with no skipping to make up for it."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-christmas-dinner-on-carnivore-keep-mom-s-traditions.mp3",
+     "num": 12
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Keto",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Payson, AZ",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Solar",
+   "note": "Up to 5 stories, with subsections Panels and Battery. 2 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "stories": [
+    {
+     "headline": "Germany approves renewable energy reform package",
+     "url": "https://www.reuters.com/business/energy/germany-approves-renewable-energy-reform-package-2026-12-10/",
+     "source": "Reuters",
+     "date": "December 10, 2026",
+     "bullets": [
+      "Germany's lower house passed bills to reform renewable energy subsidies and speed up grid expansion, aiming for a cheaper, more publicly accepted energy transition.",
+      "After two decades of feed-in subsidies and guaranteed prices, Berlin plans to phase out billions of euros of those subsidies as wind and solar take a larger share, arguing the sector is mature enough for market forces.",
+      "The package also aims to make better use of existing grid capacity and speed construction of new power lines."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-germany-approves-renewable-energy-reform-package.mp3",
+     "num": 13
+    }
+   ],
+   "subsections": [
+    {
+     "name": "Panels",
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 8 – December 11, 2026.",
+     "stories": []
+    },
+    {
+     "name": "Battery",
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 8 – December 11, 2026.",
+     "stories": [
+      {
+       "headline": "Lithium has a double problem — price and pricing",
+       "url": "https://www.reuters.com/commentary/reuters-open-interest/lithium-has-double-problem-price-pricing-2026-12-11/",
+       "source": "Reuters",
+       "date": "December 11, 2026",
+       "bullets": [
+        "Reuters columnist Andy Home writes that the CME lithium carbonate price has plummeted over the past three months, wiping out the early-year rally and chilling new supply — Albemarle will not restart idled operations at its Kemerton plant in Western Australia.",
+        "Lithium serves two related sectors — EV batteries and energy-storage batteries — and pricing is dominated by China's Guangzhou Futures Exchange, where November futures volumes exceeded 9 million metric tons against a roughly 2 million-ton global physical market.",
+        "Chinese battery production rose 63.4% year on year January to September while end-use demand grew 33.4%, suggesting a destocking cycle; the column argues the price is now too low to incentivize enough supply for future demand."
+       ],
+       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lithium-has-a-double-problem-price-and-pricing.mp3",
+       "num": 14
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-sph.mp3",
+   "size_bytes": 712062,
+   "sentences": [
+    {
+     "t": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
+     "s": 0.0,
+     "e": 6.44
+    },
+    {
+     "t": "On December 4 OpenAI posted papers claiming the last undecided case of the smooth Poincaré conjecture fails, because an infinite number of exotic spheres live in that space.",
+     "s": 6.44,
+     "e": 19.32
+    },
+    {
+     "t": "Anthropic mathematician Levent Alpöge quickly followed with his own construction of an exotic 4-sphere, and MIT's Andrew Sutherland independently rebuilt and checked both single exotic 4-spheres.",
+     "s": 19.32,
+     "e": 31.28
+    },
+    {
+     "t": "The infinite family has not yet been fully checked, and the AI proof also verified pieces of a 1982 Freedman theorem using the Lean proof-checking system.",
+     "s": 31.28,
+     "e": 43.24
+    }
+   ]
+  },
+  {
+   "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-uncovers-hidden-ozempic-side-effects-in-400-000-reddit-posts.mp3",
+   "size_bytes": 811134,
+   "sentences": [
+    {
+     "t": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
+     "s": 0.0,
+     "e": 4.58
+    },
+    {
+     "t": "University of Pennsylvania researchers used AI to analyze more than 400,000 Reddit posts from nearly 70,000 users over more than five years about semaglutide and tirzepatide drugs such as Ozempic, Wegovy, Mounjaro and Zepbound.",
+     "s": 4.58,
+     "e": 20.14
+    },
+    {
+     "t": "Two symptom groups stood out as underreported in trials and safety documents: reproductive problems including irregular menstrual cycles, and body-temperature changes such as chills and hot flashes; fatigue was the second most commonly reported symptom.",
+     "s": 20.14,
+     "e": 36.16
+    },
+    {
+     "t": "The researchers stress the patterns do not prove the drugs caused the symptoms, and present AI social listening as a faster complement to, not a replacement for, clinical trials.",
+     "s": 36.16,
+     "e": 49.44
+    }
+   ]
+  },
+  {
+   "title": "The next big weight-loss drug is already raising unexpected safety questions",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-next-big-weight-loss-drug-is-already-raising-unexpected-safety-questions.mp3",
+   "size_bytes": 889854,
+   "sentences": [
+    {
+     "t": "The next big weight-loss drug is already raising unexpected safety questions",
+     "s": 0.0,
+     "e": 5.07
+    },
+    {
+     "t": "University of Pennsylvania researchers used AI to examine nearly 150,000 Reddit posts and comments from about 40,000 users discussing unapproved gray-market versions of retatrutide, an experimental weight-loss drug not yet FDA-approved.",
+     "s": 5.07,
+     "e": 19.35
+    },
+    {
+     "t": "Among 7,823 users describing identifiable symptoms, increased appetite was the most common complaint — the opposite of the digestive problems most reported in retatrutide's Phase 2 trials — with more reports also of sleep disturbances, elevated heart rate and muscle changes.",
+     "s": 19.35,
+     "e": 38.24
+    },
+    {
+     "t": "The team stresses the results do not show retatrutide caused the symptoms and that users may not be taking genuine retatrutide, but says AI analysis of online posts can flag safety questions for follow-up study.",
+     "s": 38.24,
+     "e": 54.36
+    }
+   ]
+  },
+  {
+   "title": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-google-s-ai-glasses-are-here-to-challenge-meta-are-they-worth-it.mp3",
+   "size_bytes": 861822,
+   "sentences": [
+    {
+     "t": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
+     "s": 0.0,
+     "e": 4.86
+    },
+    {
+     "t": "Google's new smart glasses, developed with Samsung and eyewear companies Warby Parker and Gentle Monster, launched Thursday, letting the wearer talk to the Gemini AI assistant through microphones, speakers and a camera instead of reaching for a phone.",
+     "s": 4.86,
+     "e": 20.23
+    },
+    {
+     "t": "In CNN's testing Gemini used the camera to judge when scrambled eggs were ready and to identify a Skee-Ball game and offer tips, and both Google's and Meta's glasses remembered context from earlier conversations.",
+     "s": 20.23,
+     "e": 33.99
+    },
+    {
+     "t": "The glasses still failed multi-step tasks such as adding grocery ingredients to an Instacart cart or sending a photo, and they raise privacy concerns; Google says faces are redacted for Gemini requests and captured pictures and video are not used for ad targeting or AI training.",
+     "s": 33.99,
+     "e": 52.6
+    }
+   ]
+  },
+  {
+   "title": "AI robot brain can handle more than 40 household tasks",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-robot-brain-can-handle-more-than-40-household-tasks.mp3",
+   "size_bytes": 925182,
+   "sentences": [
+    {
+     "t": "AI robot brain can handle more than 40 household tasks",
+     "s": 0.0,
+     "e": 4.42
+    },
+    {
+     "t": "Robotics startup Embo unveiled Cortex, a 35-billion-parameter AI model that controls a humanoid robot's movements and enables more than 40 individual tasks, including loading a dishwasher and dusting shelves.",
+     "s": 4.42,
+     "e": 17.23
+    },
+    {
+     "t": "Cortex was first trained on internet videos and then refined on data from Embo's own robot fleet; it processes visual and sensor information in the cloud and generates movement instructions 30 times per second, adjusting and retrying when something goes wrong instead of stopping.",
+     "s": 17.23,
+     "e": 36.68
+    },
+    {
+     "t": "In Embo's own tests the robot placed a bowl on a desk 100% of the time but opened a cabinet only 74% of the time, a dishwasher 72% and retrieved a bottle from a refrigerator 56%; the company gave no consumer price or release date.",
+     "s": 36.68,
+     "e": 56.56
+    }
+   ]
+  },
+  {
+   "title": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says.mp3",
+   "size_bytes": 836862,
+   "sentences": [
+    {
+     "t": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
+     "s": 0.0,
+     "e": 4.77
+    },
+    {
+     "t": "The OECD said in a report published Friday that AI is already boosting productivity despite low workplace uptake, estimating adoption to date could lift annual productivity growth by 0.2-0.6 percentage points in OECD countries.",
+     "s": 4.77,
+     "e": 20.99
+    },
+    {
+     "t": "The survey of 71,652 respondents in 62 countries found 60%-75% of adults in most OECD countries were using generative AI, but just 20% of employed respondents used AI for core tasks and 6% reported daily use for work.",
+     "s": 20.99,
+     "e": 39.11
+    },
+    {
+     "t": "Adoption and awareness were particularly low in lower-income developing and emerging countries, which the OECD said creates a risk of a rising global AI divide.",
+     "s": 39.11,
+     "e": 51.04
+    }
+   ]
+  },
+  {
+   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lost-entry-level-jobs-from-ai-could-cost-u-s-economy-11-billion-per-year-report.mp3",
+   "size_bytes": 907134,
+   "sentences": [
+    {
+     "t": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+     "s": 0.0,
+     "e": 6.99
+    },
+    {
+     "t": "Implan estimates fewer white-collar job opportunities for young graduates as a result of AI could cost U.S.",
+     "s": 6.99,
+     "e": 14.91
+    },
+    {
+     "t": "GDP around $11 billion a year, based on a Census Bureau working paper finding employers in AI-exposed industries hired 159,000 fewer workers aged 22 to 24 since ChatGPT launched in late 2022.",
+     "s": 14.91,
+     "e": 29.82
+    },
+    {
+     "t": "Implan also found about 79,500 additional roles lost from the related decline in spending, and about $2.5 billion a year in lost government tax revenue.",
+     "s": 29.82,
+     "e": 41.46
+    },
+    {
+     "t": "The unemployment rate for recent college graduates aged 22 to 27 was 5.2% in September, up from 4% in November 2022, according to the Federal Reserve Bank of New York.",
+     "s": 41.46,
+     "e": 55.44
+    }
+   ]
+  },
+  {
+   "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-warning-signs-flashing-red-about-america-s-unprecedented-bet-on-ai.mp3",
+   "size_bytes": 918270,
+   "sentences": [
+    {
+     "t": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+     "s": 0.0,
+     "e": 4.9
+    },
+    {
+     "t": "The multitrillion-dollar AI build-out has powered the U.S. economy for several years, but strains are emerging in equity and debt markets, from rising interest rates and delayed project financing to OpenAI struggling to meet its latest fundraising target.",
+     "s": 4.9,
+     "e": 21.82
+    },
+    {
+     "t": "Credit-default swap pricing suggests traders see a 64% probability CoreWeave will default in the next five years, and investors have recently assigned a roughly 29% chance to an Oracle default, up from less than 10% a year ago.",
+     "s": 21.82,
+     "e": 38.75
+    },
+    {
+     "t": "Market jitters have delayed high-profile debuts — Nscale pushed its IPO back to 2027 and SoftBank Energy also delayed — and OpenAI ended November with $50 billion in annualized revenue, nearly 20% below its internal outlook for the quarter.",
+     "s": 38.75,
+     "e": 56.12
+    }
+   ]
+  },
+  {
+   "title": "AI images are taking over holiday shopping. Here's how to spot it",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-images-are-taking-over-holiday-shopping-here-s-how-to-spot-it.mp3",
+   "size_bytes": 813054,
+   "sentences": [
+    {
+     "t": "AI images are taking over holiday shopping. Here's how to spot it",
+     "s": 0.0,
+     "e": 5.36
+    },
+    {
+     "t": "AI-generated images and videos are flooding online marketplaces such as Amazon and Etsy during holiday shopping, making it harder for consumers to tell whether a listed product is real.",
+     "s": 5.36,
+     "e": 18.31
+    },
+    {
+     "t": "AI image platforms give sellers a low-cost or free way to make eye-catching listing visuals instead of hiring a professional photographer, which incentivizes more attractive but potentially deceptive listings.",
+     "s": 18.31,
+     "e": 31.25
+    },
+    {
+     "t": "Etsy's new policy taking effect December 16 requires sellers to include at least one unedited listing photo and to note AI-edited photos in the description; Amazon told USA TODAY it allows AI-generated images as long as they accurately represent the product.",
+     "s": 31.25,
+     "e": 49.56
+    }
+   ]
+  },
+  {
+   "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multi.mp3",
+   "size_bytes": 952062,
+   "sentences": [
+    {
+     "t": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+     "s": 0.0,
+     "e": 5.21
+    },
+    {
+     "t": "Officials believe AI was used in some of the breaches; at least 17 states were told they had been affected, and unemployment sites were down or restricted in states including Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin.",
+     "s": 5.21,
+     "e": 23.2
+    },
+    {
+     "t": "Arizona is named directly: Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming said payment systems run by vendor CGI were taken down, and Arizona is rerunning the payroll from two weeks earlier, so some workers may get wrong amounts and new hires may not be paid on time.",
+     "s": 23.2,
+     "e": 45.46
+    },
+    {
+     "t": "U.S.",
+     "s": 45.46,
+     "e": 45.93
+    },
+    {
+     "t": "Department of Labor Inspector General Anthony D'Esposito described a whole-of-government response; South Carolina reported about 2,400 people's data accessed and New Jersey reported 112 people compromised.",
+     "s": 45.93,
+     "e": 58.24
+    }
+   ]
+  },
+  {
+   "title": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-nationwide-outage-disrupts-paychecks-for-nearly-40-000-arizona-state-employees.mp3",
+   "size_bytes": 674814,
+   "sentences": [
+    {
+     "t": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
+     "s": 0.0,
+     "e": 4.31
+    },
+    {
+     "t": "Arizona could not correctly issue nearly 40,000 employee paychecks because of a national system outage at technology vendor CGI, per the Arizona Department of Administration.",
+     "s": 4.31,
+     "e": 15.08
+    },
+    {
+     "t": "The state reran its most recent payroll, dated Nov.",
+     "s": 15.08,
+     "e": 18.95
+    },
+    {
+     "t": "26, to pay employees that week, risking under- and overpayments; an estimated 1,000 or more new staff had no prior paycheck to rerun.",
+     "s": 18.95,
+     "e": 28.86
+    },
+    {
+     "t": "The department said it would work around the clock to correct problems and told CGI that issues on this scale are unacceptable; the cause was unknown at publication.",
+     "s": 28.86,
+     "e": 40.92
+    }
+   ]
+  },
+  {
+   "title": "Christmas Dinner on Carnivore: Keep Mom's Traditions",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-christmas-dinner-on-carnivore-keep-mom-s-traditions.mp3",
+   "size_bytes": 769662,
+   "sentences": [
+    {
+     "t": "Christmas Dinner on Carnivore: Keep Mom's Traditions",
+     "s": 0.0,
+     "e": 2.67
+    },
+    {
+     "t": "A carnivore Christmas dinner does not mean throwing out family recipes — make Mom's recipes the real way for everyone else, and build your own plate around the roast, turkey dark meat and pan drippings.",
+     "s": 2.67,
+     "e": 15.99
+    },
+    {
+     "t": "Plate suggestions include prime rib or beef roast, turkey dark meat skin-on, plain ham with glaze served separately, pan drippings instead of flour gravy, deviled eggs, and cheese if dairy is eaten — about 30-40 grams of protein at a meal.",
+     "s": 15.99,
+     "e": 31.61
+    },
+    {
+     "t": "For the 'just one bite' moment, the article suggests a kind ready sentence, and says one bite does not undo weeks of work — the next meal is a normal carnivore meal, with no skipping to make up for it.",
+     "s": 31.61,
+     "e": 46.84
+    }
+   ]
+  },
+  {
+   "title": "Germany approves renewable energy reform package",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-germany-approves-renewable-energy-reform-package.mp3",
+   "size_bytes": 580734,
+   "sentences": [
+    {
+     "t": "Germany approves renewable energy reform package",
+     "s": 0.0,
+     "e": 2.44
+    },
+    {
+     "t": "Germany's lower house passed bills to reform renewable energy subsidies and speed up grid expansion, aiming for a cheaper, more publicly accepted energy transition.",
+     "s": 2.44,
+     "e": 12.22
+    },
+    {
+     "t": "After two decades of feed-in subsidies and guaranteed prices, Berlin plans to phase out billions of euros of those subsidies as wind and solar take a larger share, arguing the sector is mature enough for market forces.",
+     "s": 12.22,
+     "e": 27.3
+    },
+    {
+     "t": "The package also aims to make better use of existing grid capacity and speed construction of new power lines.",
+     "s": 27.3,
+     "e": 35.04
+    }
+   ]
+  },
+  {
+   "title": "Lithium has a double problem — price and pricing",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lithium-has-a-double-problem-price-and-pricing.mp3",
+   "size_bytes": 900990,
+   "sentences": [
+    {
+     "t": "Lithium has a double problem — price and pricing",
+     "s": 0.0,
+     "e": 3.99
+    },
+    {
+     "t": "Reuters columnist Andy Home writes that the CME lithium carbonate price has plummeted over the past three months, wiping out the early-year rally and chilling new supply — Albemarle will not restart idled operations at its Kemerton plant in Western Australia.",
+     "s": 3.99,
+     "e": 22.19
+    },
+    {
+     "t": "Lithium serves two related sectors — EV batteries and energy-storage batteries — and pricing is dominated by China's Guangzhou Futures Exchange, where November futures volumes exceeded 9 million metric tons against a roughly 2 million-ton global physical market.",
+     "s": 22.19,
+     "e": 39.06
+    },
+    {
+     "t": "Chinese battery production rose 63.4% year on year January to September while end-use demand grew 33.4%, suggesting a destocking cycle; the column argues the price is now too low to incentivize enough supply for future demand.",
+     "s": 39.06,
+     "e": 55.04
+    }
+   ]
+  }
+ ],
+ "player": true
+}
