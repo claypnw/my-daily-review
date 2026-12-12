@@ -1,176 +1,124 @@
 {
- "date_iso": "2026-12-11",
- "date_long": "Friday, December 11, 2026",
- "window": "December 8 – December 11, 2026",
- "dateline": "Friday, December 11, 2026 — the day's news on the subjects on Clay's list. Stories are from December 8 to December 11, 2026, from the named source list, and each story is carried once across the four days.",
- "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Friday, December 11, 2026, for the four days December 8 – December 11, 2026, with each story carried once across those days.",
+ "date_iso": "2026-12-12",
+ "date_long": "Saturday, December 12, 2026",
+ "window": "December 9 – December 12, 2026",
+ "dateline": "Saturday, December 12, 2026 — the day's news on the subjects on Clay's list. Stories are from December 9 to December 12, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Saturday, December 12, 2026, for the four days December 9 – December 12, 2026, with each story carried once across those days.",
  "sections": [
   {
    "name": "New breakthroughs in AI and its uses",
-   "note": "Up to 5 stories. 5 found today.",
+   "note": "Up to 5 stories. 4 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 9 – December 12, 2026.",
    "stories": [
     {
-     "headline": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
-     "url": "https://www.scientificamerican.com/article/last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-spheres/",
-     "source": "Scientific American",
-     "date": "December 10, 2026",
+     "headline": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+     "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+     "source": "Reuters",
+     "date": "December 11, 2026",
      "bullets": [
-      "On December 4 OpenAI posted papers claiming the last undecided case of the smooth Poincaré conjecture fails, because an infinite number of exotic spheres live in that space.",
-      "Anthropic mathematician Levent Alpöge quickly followed with his own construction of an exotic 4-sphere, and MIT's Andrew Sutherland independently rebuilt and checked both single exotic 4-spheres.",
-      "The infinite family has not yet been fully checked, and the AI proof also verified pieces of a 1982 Freedman theorem using the Lean proof-checking system."
+      "OpenAI launched GPT-6.3 Astra, a new flagship model with a persistent mode that can work autonomously on a single problem for more than a day.",
+      "The model can process sound and video directly rather than relying on transcripts or still frames, and OpenAI is tripling usage limits for ChatGPT Plus, Pro and Business subscribers while keeping developer prices unchanged.",
+      "OpenAI rated the model Critical for cybersecurity risk under its internal safety framework, as executives said encryption risks would grow as AI models get better at math."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-sph.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic.mp3",
      "num": 1
     },
     {
-     "headline": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-     "url": "https://sciencedaily.com/releases/2026/12/261209015451.htm",
-     "source": "ScienceDaily",
-     "date": "December 9, 2026",
+     "headline": "Bill Gates says cyberattacks will start 'happening every week'",
+     "url": "https://www.usatoday.com/story/tech/2026/12/11/bill-gates-cyberattacks-interview/93188287007/",
+     "source": "USA Today",
+     "date": "December 11, 2026",
      "bullets": [
-      "University of Pennsylvania researchers used AI to analyze more than 400,000 Reddit posts from nearly 70,000 users over more than five years about semaglutide and tirzepatide drugs such as Ozempic, Wegovy, Mounjaro and Zepbound.",
-      "Two symptom groups stood out as underreported in trials and safety documents: reproductive problems including irregular menstrual cycles, and body-temperature changes such as chills and hot flashes; fatigue was the second most commonly reported symptom.",
-      "The researchers stress the patterns do not prove the drugs caused the symptoms, and present AI social listening as a faster complement to, not a replacement for, clinical trials."
+      "In a December 11 interview on CNBC's Squawk Box, Bill Gates predicted cyberattacks will start happening every week as hackers use sophisticated AI tools to target businesses.",
+      "Gates said the attacks could cause businesses to lose information or shut down, and said he told leaders in Washington this is not doom marketing or an exaggeration of the products' power.",
+      "In a letter to Congress, Gates laid out seven steps for lawmakers' first 100 days, including using AI themselves, requiring safety disclosures from developers and setting baseline standards for minors."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-uncovers-hidden-ozempic-side-effects-in-400-000-reddit-posts.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-bill-gates-says-cyberattacks-will-start-happening-every-week.mp3",
      "num": 2
     },
     {
-     "headline": "The next big weight-loss drug is already raising unexpected safety questions",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261209060250.htm",
-     "source": "ScienceDaily",
-     "date": "December 9, 2026",
+     "headline": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing",
+     "url": "https://www.cnn.com/2026/12/11/politics/trump-lincoln-promenade-ai?cid=external-feeds_iluminar_meta",
+     "source": "CNN",
+     "date": "December 11, 2026",
      "bullets": [
-      "University of Pennsylvania researchers used AI to examine nearly 150,000 Reddit posts and comments from about 40,000 users discussing unapproved gray-market versions of retatrutide, an experimental weight-loss drug not yet FDA-approved.",
-      "Among 7,823 users describing identifiable symptoms, increased appetite was the most common complaint — the opposite of the digestive problems most reported in retatrutide's Phase 2 trials — with more reports also of sleep disturbances, elevated heart rate and muscle changes.",
-      "The team stresses the results do not show retatrutide caused the symptoms and that users may not be taking genuine retatrutide, but says AI analysis of online posts can flag safety questions for follow-up study."
+      "Two architectural firms backed away from President Donald Trump's proposed Lincoln Memorial promenade after he shared AI-generated plans for the project on social media, CNN reported.",
+      "Sources said the firms were told to turn the AI image into a design deliverable within hours, but the image had hallmark AI errors such as traffic going the wrong direction and did not account for scale, safety or accessibility.",
+      "CNN verified that multiple images were generated by OpenAI using a detection tool that scans for watermarks, and no formal design renderings had yet gone before the federal commissions that must approve changes to the DC landscape."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-next-big-weight-loss-drug-is-already-raising-unexpected-safety-questions.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-exclusive-trump-s-ai-made-lincoln-promenade-images-have-sent-architectural-firms.mp3",
      "num": 3
     },
     {
-     "headline": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
-     "url": "https://www.cnn.com/2026/12/10/tech/googles-ai-smart-glasses?cid=external-feeds_iluminar_meta",
-     "source": "CNN",
+     "headline": "AI is helping Bedfordshire Police fight crime – but should it?",
+     "url": "https://www.bbc.com/news/articles/crx238vk2jzvo",
+     "source": "BBC News",
      "date": "December 10, 2026",
      "bullets": [
-      "Google's new smart glasses, developed with Samsung and eyewear companies Warby Parker and Gentle Monster, launched Thursday, letting the wearer talk to the Gemini AI assistant through microphones, speakers and a camera instead of reaching for a phone.",
-      "In CNN's testing Gemini used the camera to judge when scrambled eggs were ready and to identify a Skee-Ball game and offer tips, and both Google's and Meta's glasses remembered context from earlier conversations.",
-      "The glasses still failed multi-step tasks such as adding grocery ingredients to an Instacart cart or sending a photo, and they raise privacy concerns; Google says faces are redacted for Gemini requests and captured pictures and video are not used for ad targeting or AI training."
+      "Bedfordshire Police has developed Nectar, an AI toolkit built on a Palantir system that sits across 40 of its IT systems and offers 43 applications.",
+      "The force says the seven applications analysed so far have saved more than 40,000 working hours, equivalent to almost 30 full-time officers, and about £2m a year, including translating 100,000 messages from seized phones in a day in a cash-machine fraud case.",
+      "Nectar also cross-references police databases to flag people who might be at risk of domestic violence, leading to 324 disclosures in 2025, while an AI ethics expert raised concerns about accuracy, bias and privacy."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-google-s-ai-glasses-are-here-to-challenge-meta-are-they-worth-it.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-ai-is-helping-bedfordshire-police-fight-crime-but-should-it.mp3",
      "num": 4
-    },
-    {
-     "headline": "AI robot brain can handle more than 40 household tasks",
-     "url": "https://foxnews.com/tech/ai-robot-brain-handle-40-household-tasks",
-     "source": "Fox News",
-     "date": "December 10, 2026",
-     "bullets": [
-      "Robotics startup Embo unveiled Cortex, a 35-billion-parameter AI model that controls a humanoid robot's movements and enables more than 40 individual tasks, including loading a dishwasher and dusting shelves.",
-      "Cortex was first trained on internet videos and then refined on data from Embo's own robot fleet; it processes visual and sensor information in the cloud and generates movement instructions 30 times per second, adjusting and retrying when something goes wrong instead of stopping.",
-      "In Embo's own tests the robot placed a bowl on a desk 100% of the time but opened a cabinet only 74% of the time, a dishwasher 72% and retrieved a bottle from a refrigerator 56%; the company gave no consumer price or release date."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-robot-brain-can-handle-more-than-40-household-tasks.mp3",
-     "num": 5
     }
    ],
    "subsections": []
   },
   {
    "name": "What impact AI is having on the economy",
-   "note": "Up to 5 stories. 4 found today.",
+   "note": "Up to 5 stories. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 9 – December 12, 2026.",
    "stories": [
     {
-     "headline": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
-     "url": "https://www.reuters.com/business/early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says-2026-12-11/",
+     "headline": "Anthropic to join tech heavyweights in Nasdaq 100 on December 21",
+     "url": "https://www.reuters.com/business/autos-transportation/anthropic-join-tech-heavyweights-nasdaq-100-december-21-2026-12-12/",
+     "source": "Reuters",
+     "date": "December 12, 2026",
+     "bullets": [
+      "Nasdaq said the US artificial intelligence company Anthropic will be added to the Nasdaq 100 index, effective before market open on December 21, 2026.",
+      "Anthropic joins alongside General Motors, Hilton Worldwide, Kimberly-Clark and Medline, while CoreWeave, Alnylam, DexCom, Microchip Technology and Old Dominion Freight Line will be removed.",
+      "Reuters noted Anthropic is the first pure-play AI company to enter public markets, and its index inclusion could trigger a wave of buying from index-tracking funds as investors still work out how to value it."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21.mp3",
+     "num": 5
+    },
+    {
+     "headline": "US stock futures inch lower after AI, rate-hike bets drive selloff",
+     "url": "https://www.reuters.com/business/us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff-2026-12-11/",
      "source": "Reuters",
      "date": "December 11, 2026",
      "bullets": [
-      "The OECD said in a report published Friday that AI is already boosting productivity despite low workplace uptake, estimating adoption to date could lift annual productivity growth by 0.2-0.6 percentage points in OECD countries.",
-      "The survey of 71,652 respondents in 62 countries found 60%-75% of adults in most OECD countries were using generative AI, but just 20% of employed respondents used AI for core tasks and 6% reported daily use for work.",
-      "Adoption and awareness were particularly low in lower-income developing and emerging countries, which the OECD said creates a risk of a rising global AI divide."
+      "US stock index futures wobbled on Friday after a fresh AI-driven selloff on Thursday, when all three main Wall Street indexes ended about 3% lower on financing concerns in the AI sector.",
+      "The selloff followed Nvidia-backed Nscale pausing construction at a West Virginia data center meant to supply computing power to Anthropic, hours after Nvidia raised financing concerns in its delayed regulatory filing.",
+      "An analyst quoted by Reuters said AI and every sector that supported it physically and financially were feeling the heat of tightening financial conditions, with contagion risk from circular financing."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff.mp3",
      "num": 6
-    },
-    {
-     "headline": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-     "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html",
-     "source": "CNBC",
-     "date": "December 10, 2026",
-     "bullets": [
-      "Implan estimates fewer white-collar job opportunities for young graduates as a result of AI could cost U.S. GDP around $11 billion a year, based on a Census Bureau working paper finding employers in AI-exposed industries hired 159,000 fewer workers aged 22 to 24 since ChatGPT launched in late 2022.",
-      "Implan also found about 79,500 additional roles lost from the related decline in spending, and about $2.5 billion a year in lost government tax revenue.",
-      "The unemployment rate for recent college graduates aged 22 to 27 was 5.2% in September, up from 4% in November 2022, according to the Federal Reserve Bank of New York."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lost-entry-level-jobs-from-ai-could-cost-u-s-economy-11-billion-per-year-report.mp3",
-     "num": 7
-    },
-    {
-     "headline": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
-     "url": "https://www.wsj.com/tech/ai/the-warnings-signs-flashing-red-about-americas-unprecedented-bet-on-ai-63324a4b",
-     "source": "The Wall Street Journal",
-     "date": "December 11, 2026",
-     "bullets": [
-      "The multitrillion-dollar AI build-out has powered the U.S. economy for several years, but strains are emerging in equity and debt markets, from rising interest rates and delayed project financing to OpenAI struggling to meet its latest fundraising target.",
-      "Credit-default swap pricing suggests traders see a 64% probability CoreWeave will default in the next five years, and investors have recently assigned a roughly 29% chance to an Oracle default, up from less than 10% a year ago.",
-      "Market jitters have delayed high-profile debuts — Nscale pushed its IPO back to 2027 and SoftBank Energy also delayed — and OpenAI ended November with $50 billion in annualized revenue, nearly 20% below its internal outlook for the quarter."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-warning-signs-flashing-red-about-america-s-unprecedented-bet-on-ai.mp3",
-     "num": 8
-    },
-    {
-     "headline": "AI images are taking over holiday shopping. Here's how to spot it",
-     "url": "https://www.usatoday.com/story/tech/2026/12/10/ai-images-online-holiday-shopping/93148451007/",
-     "source": "USA Today",
-     "date": "December 10, 2026",
-     "bullets": [
-      "AI-generated images and videos are flooding online marketplaces such as Amazon and Etsy during holiday shopping, making it harder for consumers to tell whether a listed product is real.",
-      "AI image platforms give sellers a low-cost or free way to make eye-catching listing visuals instead of hiring a professional photographer, which incentivizes more attractive but potentially deceptive listings.",
-      "Etsy's new policy taking effect December 16 requires sellers to include at least one unedited listing photo and to note AI-edited photos in the description; Amazon told USA TODAY it allows AI-generated images as long as they accurately represent the product."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-images-are-taking-over-holiday-shopping-here-s-how-to-spot-it.mp3",
-     "num": 9
     }
    ],
    "subsections": []
   },
   {
    "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
-   "note": "Up to 5 stories. 2 found today.",
+   "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 9 – December 12, 2026.",
    "stories": [
     {
-     "headline": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-     "url": "https://apnews.com/article/unemployment-systems-offline-cyberattacks-ai-states-b545275efc95e5df6670ea1ea192e53c",
-     "source": "Associated Press",
-     "date": "December 10, 2026",
+     "headline": "AI Giants commit $200 million to San Francisco housing fund",
+     "url": "https://www.usatoday.com/story/news/state/california/san-francisco/2026/12/11/ai-giants-commit-200-million-to-san-francisco-housing-fund/93192854007/",
+     "source": "USA Today",
+     "date": "December 11, 2026",
      "bullets": [
-      "Officials believe AI was used in some of the breaches; at least 17 states were told they had been affected, and unemployment sites were down or restricted in states including Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin.",
-      "Arizona is named directly: Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming said payment systems run by vendor CGI were taken down, and Arizona is rerunning the payroll from two weeks earlier, so some workers may get wrong amounts and new hires may not be paid on time.",
-      "U.S. Department of Labor Inspector General Anthony D'Esposito described a whole-of-government response; South Carolina reported about 2,400 people's data accessed and New Jersey reported 112 people compromised."
+      "OpenAI and Anthropic each committed $100 million to help the Housing Accelerator Fund create the San Francisco Housing Catalyst Fund, for a total of $240 million in donations to jumpstart stalled housing projects across the city.",
+      "USA Today says AI industry wealth has accumulated among San Francisco developers and investors and worsened the city's housing crisis, with the median single-family sale price at about $2.2 million and one-bedroom rent up about 26% year over year to around $4,400.",
+      "The fund's first planned investment is $30 million in financing for Mercy Housing California's Alma Cove affordable homes for seniors on Treasure Island, with 2,500 new homes expected within three years and construction possibly starting in spring 2027."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multi.mp3",
-     "num": 10
-    },
-    {
-     "headline": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
-     "url": "https://fox10phoenix.com/news/nationwide-outage-disrupts-paychecks-nearly-40000-arizona-state-employees",
-     "source": "FOX 10 Phoenix",
-     "date": "December 9, 2026",
-     "bullets": [
-      "Arizona could not correctly issue nearly 40,000 employee paychecks because of a national system outage at technology vendor CGI, per the Arizona Department of Administration.",
-      "The state reran its most recent payroll, dated Nov. 26, to pay employees that week, risking under- and overpayments; an estimated 1,000 or more new staff had no prior paycheck to rerun.",
-      "The department said it would work around the clock to correct problems and told CGI that issues on this scale are unacceptable; the cause was unknown at publication."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-nationwide-outage-disrupts-paychecks-for-nearly-40-000-arizona-state-employees.mp3",
-     "num": 11
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-ai-giants-commit-200-million-to-san-francisco-housing-fund.mp3",
+     "num": 7
     }
    ],
    "subsections": []
@@ -179,481 +127,559 @@
    "name": "Carnivore",
    "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 9 – December 12, 2026.",
    "stories": [
     {
-     "headline": "Christmas Dinner on Carnivore: Keep Mom's Traditions",
-     "url": "https://carnivoreweekly.com/blog/2026-12-11-carnivore-christmas-dinner-family-traditions.html",
+     "headline": "Breaking a Long Fast After 50: Why Slow Matters",
+     "url": "https://carnivoreweekly.com/blog/2026-12-12-breaking-a-long-fast-after-50.html",
      "source": "Carnivore Weekly",
-     "date": "December 11, 2026",
+     "date": "December 12, 2026",
      "bullets": [
-      "A carnivore Christmas dinner does not mean throwing out family recipes — make Mom's recipes the real way for everyone else, and build your own plate around the roast, turkey dark meat and pan drippings.",
-      "Plate suggestions include prime rib or beef roast, turkey dark meat skin-on, plain ham with glaze served separately, pan drippings instead of flour gravy, deviled eggs, and cheese if dairy is eaten — about 30-40 grams of protein at a meal.",
-      "For the 'just one bite' moment, the article suggests a kind ready sentence, and says one bite does not undo weeks of work — the next meal is a normal carnivore meal, with no skipping to make up for it."
+      "Fasts beyond about 72 hours belong under medical supervision, Carnivore Weekly says, and a long fast should be broken with a doctor's refeeding plan, ideally with blood tests, because eating again is the risky part.",
+      "When food returns after a long stretch without eating, insulin rises and cells pull phosphate, potassium and magnesium from the blood, a shift called refeeding syndrome that can affect heart rhythm and breathing muscles.",
+      "Shorter fasts of 24 to 48 hours are commonly broken small and slow: a cup of bone broth, a couple of eggs or a few bites of tender meat, then a real meal an hour or two later."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-christmas-dinner-on-carnivore-keep-mom-s-traditions.mp3",
-     "num": 12
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-breaking-a-long-fast-after-50-why-slow-matters.mp3",
+     "num": 8
     }
    ],
    "subsections": []
   },
   {
    "name": "Keto",
-   "note": "Up to 5 stories.",
+   "note": "Up to 5 stories. 5 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
-   "stories": [],
+   "main_nonews": "No real news found for this subject in the named sources for December 9 – December 12, 2026.",
+   "stories": [
+    {
+     "headline": "Going keto works well in diabetic mice—with a risk of kidney stones, however",
+     "url": "https://medicalxpress.com/news/2026-12-keto-diabetic-mice-kidney-stones.html",
+     "source": "Medical Xpress",
+     "date": "December 11, 2026",
+     "bullets": [
+      "In a study published in EMBO Molecular Medicine, obese mice with type 2 diabetes fed a ketogenic diet for six weeks showed dramatic improvements in body weight, blood glucose and several markers of kidney structure and function.",
+      "The Universite de Montreal team also found a significant accumulation of calcium deposits in kidney tissue, known as nephrocalcinosis, which could increase the risk of kidney stones, plus an accumulation of lipids in the kidneys.",
+      "Lead researcher Rami Al Batran said the diet should not be discouraged on this evidence, but should be supervised by health care professionals who can monitor kidney function, and human studies are still needed."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-going-keto-works-well-in-diabetic-mice-with-a-risk-of-kidney-stones-however.mp3",
+     "num": 9
+    },
+    {
+     "headline": "Sugar-free flan (crème caramel)",
+     "url": "https://www.dietdoctor.com/recipes/sugar-free-flan-creme-caramel",
+     "source": "Diet Doctor",
+     "date": "December 11, 2026",
+     "bullets": [
+      "Diet Doctor's keto version of the classic flan is made without added sugar, using powdered erythritol and fiber syrup instead of sugar for the caramel-like topping.",
+      "The silky vanilla custard is baked in a water bath at 300°F (150°C) for 45 to 55 minutes, until the edges are set but the centers still wobble slightly.",
+      "The recipe makes six servings, can be made a day ahead and kept covered in the refrigerator for up to three days, and freezing is not recommended."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-sugar-free-flan-cr-me-caramel.mp3",
+     "num": 10
+    },
+    {
+     "headline": "Turkish chicken soup with mint butter",
+     "url": "https://www.dietdoctor.com/recipes/turkish-chicken-soup-with-mint-butter",
+     "source": "Diet Doctor",
+     "date": "December 11, 2026",
+     "bullets": [
+      "This Turkish-inspired low carb soup combines tender shredded chicken and cauliflower rice in a creamy broth enriched with Greek yogurt, egg yolks and a touch of lemon.",
+      "The soup is finished with aromatic mint butter and a hint of chili, melted briefly until fragrant and drizzled over each bowl just before serving.",
+      "It makes four servings and keeps in an airtight container in the refrigerator for up to three days, according to Diet Doctor."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-turkish-chicken-soup-with-mint-butter.mp3",
+     "num": 11
+    },
+    {
+     "headline": "Bundt pan cabbage rolls",
+     "url": "https://www.dietdoctor.com/recipes/bundt-pan-cabbage-rolls",
+     "source": "Diet Doctor",
+     "date": "December 11, 2026",
+     "bullets": [
+      "All the flavors of classic cabbage rolls without rolling each one: cabbage leaves line a Bundt pan and are filled with seasoned ground beef and cauliflower rice.",
+      "The cabbage ring bakes under tomato slices and marinara sauce for 45 minutes covered and 10 to 20 minutes more, until the meat reaches at least 160°F (71°C).",
+      "Sliced into wedges and served with herb yogurt, the low carb dinner can be frozen in individual portions for up to three months."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-bundt-pan-cabbage-rolls.mp3",
+     "num": 12
+    },
+    {
+     "headline": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+     "url": "https://sciencedaily.com/releases/2026/12/261209060235.htm",
+     "source": "ScienceDaily",
+     "date": "December 11, 2026",
+     "bullets": [
+      "University of Michigan researchers found diabetic mice regained normal blood sugar levels after several weeks of intermittent fasting, even while continuing to eat a high-fat diet, in a study published in Molecular Metabolism.",
+      "Mice fed only every other day and mice fed continuously consumed and burned the same number of calories and kept the same body weight, but the fasting mice had more insulin stored in their pancreatic beta cells.",
+      "The team cautions the benefits may not be permanent if dietary management is abandoned, and further research is needed to determine whether the same benefits occur in humans."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-intermittent-fasting-completely-reverses-diabetes-in-mice-even-on-a-high-fat-die.mp3",
+     "num": 13
+    }
+   ],
    "subsections": []
   },
   {
    "name": "Payson, AZ",
-   "note": "Up to 5 stories.",
+   "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
-   "stories": [],
+   "main_nonews": "No real news found for this subject in the named sources for December 9 – December 12, 2026.",
+   "stories": [
+    {
+     "headline": "Tonto-TV News - Thursday December 10th, 2026",
+     "url": "https://www.youtube.com/watch?v=pAmcECEORD8",
+     "source": "Tonto TV",
+     "date": "December 10, 2026",
+     "bullets": [
+      "A barricaded subject prompted a heavy law enforcement response near Globe, with no further updates since the previous evening.",
+      "Four people were taken to hospitals following an ambulance collision in Apache Junction, and prescribed burning in the Prescott National Forest is expected to continue through February.",
+      "In weather, relatively warm temperatures were expected to give way to a weekend cooldown that could bring freezing temperatures even to some lower desert communities, and winter fun returns to Payson this weekend."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-tonto-tv-news-thursday-december-10th-2026.mp3",
+     "num": 14
+    }
+   ],
    "subsections": []
   },
   {
    "name": "Solar",
-   "note": "Up to 5 stories, with subsections Panels and Battery. 2 found today.",
-   "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 8 – December 11, 2026.",
-   "stories": [
-    {
-     "headline": "Germany approves renewable energy reform package",
-     "url": "https://www.reuters.com/business/energy/germany-approves-renewable-energy-reform-package-2026-12-10/",
-     "source": "Reuters",
-     "date": "December 10, 2026",
-     "bullets": [
-      "Germany's lower house passed bills to reform renewable energy subsidies and speed up grid expansion, aiming for a cheaper, more publicly accepted energy transition.",
-      "After two decades of feed-in subsidies and guaranteed prices, Berlin plans to phase out billions of euros of those subsidies as wind and solar take a larger share, arguing the sector is mature enough for market forces.",
-      "The package also aims to make better use of existing grid capacity and speed construction of new power lines."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-germany-approves-renewable-energy-reform-package.mp3",
-     "num": 13
-    }
-   ],
+   "note": "Up to 5 stories, with subsections Panels and Battery. 1 found today.",
+   "main_stands": false,
+   "main_nonews": "No real news found for this subject in the named sources for December 9 – December 12, 2026.",
+   "stories": [],
    "subsections": [
     {
      "name": "Panels",
-     "note": "Up to 5 stories.",
-     "nonews": "No real news found for this subsection in the named sources for December 8 – December 11, 2026.",
-     "stories": []
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 9 – December 12, 2026.",
+     "stories": [
+      {
+       "headline": "Solar farm on 127-acre plot approved by council",
+       "url": "https://www.bbc.com/news/articles/cwn83k8n40ldo",
+       "source": "BBC News",
+       "date": "December 12, 2026",
+       "bullets": [
+        "Planning permission has been granted for a solar farm on 127 acres (51.4 hectares) of agricultural land north of Brentingby, near Melton in Leicestershire, put forward by Windel Solar 12 Ltd.",
+        "Planning documents said the farm is hoped to produce enough electricity to power approximately 13,100 homes per year.",
+        "Melton Borough Council granted permission for 40 years, with the land to revert to agricultural use after that period, BBC News reported."
+       ],
+       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-solar-farm-on-127-acre-plot-approved-by-council.mp3",
+       "num": 15
+      }
+     ]
     },
     {
      "name": "Battery",
-     "note": "Up to 5 stories. 1 found today.",
-     "nonews": "No real news found for this subsection in the named sources for December 8 – December 11, 2026.",
-     "stories": [
-      {
-       "headline": "Lithium has a double problem — price and pricing",
-       "url": "https://www.reuters.com/commentary/reuters-open-interest/lithium-has-double-problem-price-pricing-2026-12-11/",
-       "source": "Reuters",
-       "date": "December 11, 2026",
-       "bullets": [
-        "Reuters columnist Andy Home writes that the CME lithium carbonate price has plummeted over the past three months, wiping out the early-year rally and chilling new supply — Albemarle will not restart idled operations at its Kemerton plant in Western Australia.",
-        "Lithium serves two related sectors — EV batteries and energy-storage batteries — and pricing is dominated by China's Guangzhou Futures Exchange, where November futures volumes exceeded 9 million metric tons against a roughly 2 million-ton global physical market.",
-        "Chinese battery production rose 63.4% year on year January to September while end-use demand grew 33.4%, suggesting a destocking cycle; the column argues the price is now too low to incentivize enough supply for future demand."
-       ],
-       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lithium-has-a-double-problem-price-and-pricing.mp3",
-       "num": 14
-      }
-     ]
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 9 – December 12, 2026.",
+     "stories": []
     }
    ]
   }
  ],
  "tracks": [
   {
-   "title": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-last-big-question-in-topology-solved-by-ai-through-infinite-hordes-of-exotic-sph.mp3",
-   "size_bytes": 712062,
+   "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-openai-unveils-gpt-6-3-astra-as-it-seeks-to-keep-pace-with-anthropic.mp3",
+   "size_bytes": 683262,
    "sentences": [
     {
-     "t": "Last big question in topology solved by AI through infinite hordes of exotic spheres",
-     "s": 0.0,
-     "e": 6.44
-    },
-    {
-     "t": "On December 4 OpenAI posted papers claiming the last undecided case of the smooth Poincaré conjecture fails, because an infinite number of exotic spheres live in that space.",
-     "s": 6.44,
-     "e": 19.32
-    },
-    {
-     "t": "Anthropic mathematician Levent Alpöge quickly followed with his own construction of an exotic 4-sphere, and MIT's Andrew Sutherland independently rebuilt and checked both single exotic 4-spheres.",
-     "s": 19.32,
-     "e": 31.28
-    },
-    {
-     "t": "The infinite family has not yet been fully checked, and the AI proof also verified pieces of a 1982 Freedman theorem using the Lean proof-checking system.",
-     "s": 31.28,
-     "e": 43.24
-    }
-   ]
-  },
-  {
-   "title": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-uncovers-hidden-ozempic-side-effects-in-400-000-reddit-posts.mp3",
-   "size_bytes": 811134,
-   "sentences": [
-    {
-     "t": "AI uncovers hidden Ozempic side effects in 400,000 Reddit posts",
-     "s": 0.0,
-     "e": 4.58
-    },
-    {
-     "t": "University of Pennsylvania researchers used AI to analyze more than 400,000 Reddit posts from nearly 70,000 users over more than five years about semaglutide and tirzepatide drugs such as Ozempic, Wegovy, Mounjaro and Zepbound.",
-     "s": 4.58,
-     "e": 20.14
-    },
-    {
-     "t": "Two symptom groups stood out as underreported in trials and safety documents: reproductive problems including irregular menstrual cycles, and body-temperature changes such as chills and hot flashes; fatigue was the second most commonly reported symptom.",
-     "s": 20.14,
-     "e": 36.16
-    },
-    {
-     "t": "The researchers stress the patterns do not prove the drugs caused the symptoms, and present AI social listening as a faster complement to, not a replacement for, clinical trials.",
-     "s": 36.16,
-     "e": 49.44
-    }
-   ]
-  },
-  {
-   "title": "The next big weight-loss drug is already raising unexpected safety questions",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-next-big-weight-loss-drug-is-already-raising-unexpected-safety-questions.mp3",
-   "size_bytes": 889854,
-   "sentences": [
-    {
-     "t": "The next big weight-loss drug is already raising unexpected safety questions",
+     "t": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic",
      "s": 0.0,
      "e": 5.07
     },
     {
-     "t": "University of Pennsylvania researchers used AI to examine nearly 150,000 Reddit posts and comments from about 40,000 users discussing unapproved gray-market versions of retatrutide, an experimental weight-loss drug not yet FDA-approved.",
+     "t": "OpenAI launched GPT-6.3 Astra, a new flagship model with a persistent mode that can work autonomously on a single problem for more than a day.",
      "s": 5.07,
-     "e": 19.35
+     "e": 15.65
     },
     {
-     "t": "Among 7,823 users describing identifiable symptoms, increased appetite was the most common complaint — the opposite of the digestive problems most reported in retatrutide's Phase 2 trials — with more reports also of sleep disturbances, elevated heart rate and muscle changes.",
-     "s": 19.35,
-     "e": 38.24
+     "t": "The model can process sound and video directly rather than relying on transcripts or still frames, and OpenAI is tripling usage limits for ChatGPT Plus, Pro and Business subscribers while keeping developer prices unchanged.",
+     "s": 15.65,
+     "e": 30.02
     },
     {
-     "t": "The team stresses the results do not show retatrutide caused the symptoms and that users may not be taking genuine retatrutide, but says AI analysis of online posts can flag safety questions for follow-up study.",
-     "s": 38.24,
-     "e": 54.36
+     "t": "OpenAI rated the model Critical for cybersecurity risk under its internal safety framework, as executives said encryption risks would grow as AI models get better at math.",
+     "s": 30.02,
+     "e": 41.44
     }
    ]
   },
   {
-   "title": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-google-s-ai-glasses-are-here-to-challenge-meta-are-they-worth-it.mp3",
-   "size_bytes": 861822,
+   "title": "Bill Gates says cyberattacks will start 'happening every week'",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-bill-gates-says-cyberattacks-will-start-happening-every-week.mp3",
+   "size_bytes": 662910,
    "sentences": [
     {
-     "t": "Google’s AI glasses are here to challenge Meta. Are they worth it?",
+     "t": "Bill Gates says cyberattacks will start 'happening every week'",
      "s": 0.0,
-     "e": 4.86
+     "e": 3.69
     },
     {
-     "t": "Google's new smart glasses, developed with Samsung and eyewear companies Warby Parker and Gentle Monster, launched Thursday, letting the wearer talk to the Gemini AI assistant through microphones, speakers and a camera instead of reaching for a phone.",
-     "s": 4.86,
-     "e": 20.23
+     "t": "In a December 11 interview on CNBC's Squawk Box, Bill Gates predicted cyberattacks will start happening every week as hackers use sophisticated AI tools to target businesses.",
+     "s": 3.69,
+     "e": 14.75
     },
     {
-     "t": "In CNN's testing Gemini used the camera to judge when scrambled eggs were ready and to identify a Skee-Ball game and offer tips, and both Google's and Meta's glasses remembered context from earlier conversations.",
-     "s": 20.23,
-     "e": 33.99
+     "t": "Gates said the attacks could cause businesses to lose information or shut down, and said he told leaders in Washington this is not doom marketing or an exaggeration of the products' power.",
+     "s": 14.75,
+     "e": 27.87
     },
     {
-     "t": "The glasses still failed multi-step tasks such as adding grocery ingredients to an Instacart cart or sending a photo, and they raise privacy concerns; Google says faces are redacted for Gemini requests and captured pictures and video are not used for ad targeting or AI training.",
-     "s": 33.99,
-     "e": 52.6
+     "t": "In a letter to Congress, Gates laid out seven steps for lawmakers' first 100 days, including using AI themselves, requiring safety disclosures from developers and setting baseline standards for minors.",
+     "s": 27.87,
+     "e": 40.16
     }
    ]
   },
   {
-   "title": "AI robot brain can handle more than 40 household tasks",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-robot-brain-can-handle-more-than-40-household-tasks.mp3",
-   "size_bytes": 925182,
+   "title": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-exclusive-trump-s-ai-made-lincoln-promenade-images-have-sent-architectural-firms.mp3",
+   "size_bytes": 791934,
    "sentences": [
     {
-     "t": "AI robot brain can handle more than 40 household tasks",
+     "t": "Exclusive: Trump’s AI-made Lincoln promenade images have sent architectural firms fleeing",
      "s": 0.0,
-     "e": 4.42
+     "e": 4.65
     },
     {
-     "t": "Robotics startup Embo unveiled Cortex, a 35-billion-parameter AI model that controls a humanoid robot's movements and enables more than 40 individual tasks, including loading a dishwasher and dusting shelves.",
-     "s": 4.42,
-     "e": 17.23
+     "t": "Two architectural firms backed away from President Donald Trump's proposed Lincoln Memorial promenade after he shared AI-generated plans for the project on social media, CNN reported.",
+     "s": 4.65,
+     "e": 15.66
     },
     {
-     "t": "Cortex was first trained on internet videos and then refined on data from Embo's own robot fleet; it processes visual and sensor information in the cloud and generates movement instructions 30 times per second, adjusting and retrying when something goes wrong instead of stopping.",
-     "s": 17.23,
-     "e": 36.68
+     "t": "Sources said the firms were told to turn the AI image into a design deliverable within hours, but the image had hallmark AI errors such as traffic going the wrong direction and did not account for scale, safety or accessibility.",
+     "s": 15.66,
+     "e": 32.58
     },
     {
-     "t": "In Embo's own tests the robot placed a bowl on a desk 100% of the time but opened a cabinet only 74% of the time, a dishwasher 72% and retrieved a bottle from a refrigerator 56%; the company gave no consumer price or release date.",
-     "s": 36.68,
-     "e": 56.56
+     "t": "CNN verified that multiple images were generated by OpenAI using a detection tool that scans for watermarks, and no formal design renderings had yet gone before the federal commissions that must approve changes to the DC landscape.",
+     "s": 32.58,
+     "e": 48.24
     }
    ]
   },
   {
-   "title": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-early-ai-usage-lifts-productivity-poorer-nations-lagging-oecd-says.mp3",
-   "size_bytes": 836862,
+   "title": "AI is helping Bedfordshire Police fight crime – but should it?",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-ai-is-helping-bedfordshire-police-fight-crime-but-should-it.mp3",
+   "size_bytes": 809214,
    "sentences": [
     {
-     "t": "Early AI usage lifts productivity, poorer nations lagging, OECD says",
+     "t": "AI is helping Bedfordshire Police fight crime – but should it?",
      "s": 0.0,
-     "e": 4.77
+     "e": 4.84
     },
     {
-     "t": "The OECD said in a report published Friday that AI is already boosting productivity despite low workplace uptake, estimating adoption to date could lift annual productivity growth by 0.2-0.6 percentage points in OECD countries.",
-     "s": 4.77,
-     "e": 20.99
+     "t": "Bedfordshire Police has developed Nectar, an AI toolkit built on a Palantir system that sits across 40 of its IT systems and offers 43 applications.",
+     "s": 4.84,
+     "e": 15.85
     },
     {
-     "t": "The survey of 71,652 respondents in 62 countries found 60%-75% of adults in most OECD countries were using generative AI, but just 20% of employed respondents used AI for core tasks and 6% reported daily use for work.",
-     "s": 20.99,
-     "e": 39.11
+     "t": "The force says the seven applications analysed so far have saved more than 40,000 working hours, equivalent to almost 30 full-time officers, and about £2m a year, including translating 100,000 messages from seized phones in a day in a cash-machine fraud case.",
+     "s": 15.85,
+     "e": 34.35
     },
     {
-     "t": "Adoption and awareness were particularly low in lower-income developing and emerging countries, which the OECD said creates a risk of a rising global AI divide.",
-     "s": 39.11,
-     "e": 51.04
+     "t": "Nectar also cross-references police databases to flag people who might be at risk of domestic violence, leading to 324 disclosures in 2025, while an AI ethics expert raised concerns about accuracy, bias and privacy.",
+     "s": 34.35,
+     "e": 49.32
     }
    ]
   },
   {
-   "title": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lost-entry-level-jobs-from-ai-could-cost-u-s-economy-11-billion-per-year-report.mp3",
-   "size_bytes": 907134,
+   "title": "Anthropic to join tech heavyweights in Nasdaq 100 on December 21",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-anthropic-to-join-tech-heavyweights-in-nasdaq-100-on-december-21.mp3",
+   "size_bytes": 723582,
    "sentences": [
     {
-     "t": "Lost entry-level jobs from AI could cost U.S. economy $11 billion per year, report says",
+     "t": "Anthropic to join tech heavyweights in Nasdaq 100 on December 21",
      "s": 0.0,
-     "e": 6.99
+     "e": 5.14
     },
     {
-     "t": "Implan estimates fewer white-collar job opportunities for young graduates as a result of AI could cost U.S.",
-     "s": 6.99,
-     "e": 14.91
+     "t": "Nasdaq said the US artificial intelligence company Anthropic will be added to the Nasdaq 100 index, effective before market open on December 21, 2026.",
+     "s": 5.14,
+     "e": 16.37
     },
     {
-     "t": "GDP around $11 billion a year, based on a Census Bureau working paper finding employers in AI-exposed industries hired 159,000 fewer workers aged 22 to 24 since ChatGPT launched in late 2022.",
-     "s": 14.91,
-     "e": 29.82
+     "t": "Anthropic joins alongside General Motors, Hilton Worldwide, Kimberly-Clark and Medline, while CoreWeave, Alnylam, DexCom, Microchip Technology and Old Dominion Freight Line will be removed.",
+     "s": 16.37,
+     "e": 27.59
     },
     {
-     "t": "Implan also found about 79,500 additional roles lost from the related decline in spending, and about $2.5 billion a year in lost government tax revenue.",
-     "s": 29.82,
-     "e": 41.46
-    },
-    {
-     "t": "The unemployment rate for recent college graduates aged 22 to 27 was 5.2% in September, up from 4% in November 2022, according to the Federal Reserve Bank of New York.",
-     "s": 41.46,
-     "e": 55.44
+     "t": "Reuters noted Anthropic is the first pure-play AI company to enter public markets, and its index inclusion could trigger a wave of buying from index-tracking funds as investors still work out how to value it.",
+     "s": 27.59,
+     "e": 43.96
     }
    ]
   },
   {
-   "title": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-the-warning-signs-flashing-red-about-america-s-unprecedented-bet-on-ai.mp3",
-   "size_bytes": 918270,
+   "title": "US stock futures inch lower after AI, rate-hike bets drive selloff",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-us-stock-futures-inch-lower-after-ai-rate-hike-bets-drive-selloff.mp3",
+   "size_bytes": 763902,
    "sentences": [
     {
-     "t": "The Warning Signs Flashing Red About America’s Unprecedented Bet on AI",
+     "t": "US stock futures inch lower after AI, rate-hike bets drive selloff",
      "s": 0.0,
-     "e": 4.9
+     "e": 4.92
     },
     {
-     "t": "The multitrillion-dollar AI build-out has powered the U.S. economy for several years, but strains are emerging in equity and debt markets, from rising interest rates and delayed project financing to OpenAI struggling to meet its latest fundraising target.",
-     "s": 4.9,
-     "e": 21.82
+     "t": "US stock index futures wobbled on Friday after a fresh AI-driven selloff on Thursday, when all three main Wall Street indexes ended about 3% lower on financing concerns in the AI sector.",
+     "s": 4.92,
+     "e": 19.22
     },
     {
-     "t": "Credit-default swap pricing suggests traders see a 64% probability CoreWeave will default in the next five years, and investors have recently assigned a roughly 29% chance to an Oracle default, up from less than 10% a year ago.",
-     "s": 21.82,
-     "e": 38.75
+     "t": "The selloff followed Nvidia-backed Nscale pausing construction at a West Virginia data center meant to supply computing power to Anthropic, hours after Nvidia raised financing concerns in its delayed regulatory filing.",
+     "s": 19.22,
+     "e": 33.07
     },
     {
-     "t": "Market jitters have delayed high-profile debuts — Nscale pushed its IPO back to 2027 and SoftBank Energy also delayed — and OpenAI ended November with $50 billion in annualized revenue, nearly 20% below its internal outlook for the quarter.",
-     "s": 38.75,
-     "e": 56.12
+     "t": "An analyst quoted by Reuters said AI and every sector that supported it physically and financially were feeling the heat of tightening financial conditions, with contagion risk from circular financing.",
+     "s": 33.07,
+     "e": 46.48
     }
    ]
   },
   {
-   "title": "AI images are taking over holiday shopping. Here's how to spot it",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-ai-images-are-taking-over-holiday-shopping-here-s-how-to-spot-it.mp3",
-   "size_bytes": 813054,
+   "title": "AI Giants commit $200 million to San Francisco housing fund",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-ai-giants-commit-200-million-to-san-francisco-housing-fund.mp3",
+   "size_bytes": 941694,
    "sentences": [
     {
-     "t": "AI images are taking over holiday shopping. Here's how to spot it",
+     "t": "AI Giants commit $200 million to San Francisco housing fund",
      "s": 0.0,
-     "e": 5.36
+     "e": 4.57
     },
     {
-     "t": "AI-generated images and videos are flooding online marketplaces such as Amazon and Etsy during holiday shopping, making it harder for consumers to tell whether a listed product is real.",
-     "s": 5.36,
-     "e": 18.31
+     "t": "OpenAI and Anthropic each committed $100 million to help the Housing Accelerator Fund create the San Francisco Housing Catalyst Fund, for a total of $240 million in donations to jumpstart stalled housing projects across the city.",
+     "s": 4.57,
+     "e": 21.03
     },
     {
-     "t": "AI image platforms give sellers a low-cost or free way to make eye-catching listing visuals instead of hiring a professional photographer, which incentivizes more attractive but potentially deceptive listings.",
-     "s": 18.31,
-     "e": 31.25
+     "t": "USA Today says AI industry wealth has accumulated among San Francisco developers and investors and worsened the city's housing crisis, with the median single-family sale price at about $2.2 million and one-bedroom rent up about 26% year over year to around $4,400.",
+     "s": 21.03,
+     "e": 40.23
     },
     {
-     "t": "Etsy's new policy taking effect December 16 requires sellers to include at least one unedited listing photo and to note AI-edited photos in the description; Amazon told USA TODAY it allows AI-generated images as long as they accurately represent the product.",
-     "s": 31.25,
-     "e": 49.56
+     "t": "The fund's first planned investment is $30 million in financing for Mercy Housing California's Alma Cove affordable homes for seniors on Treasure Island, with 2,500 new homes expected within three years and construction possibly starting in spring 2027.",
+     "s": 40.23,
+     "e": 57.6
     }
    ]
   },
   {
-   "title": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-cyberattacks-are-affecting-unemployment-claims-and-government-paychecks-in-multi.mp3",
-   "size_bytes": 952062,
+   "title": "Breaking a Long Fast After 50: Why Slow Matters",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-breaking-a-long-fast-after-50-why-slow-matters.mp3",
+   "size_bytes": 758142,
    "sentences": [
     {
-     "t": "Cyberattacks are affecting unemployment claims and government paychecks in multiple states",
+     "t": "Breaking a Long Fast After 50: Why Slow Matters",
      "s": 0.0,
-     "e": 5.21
+     "e": 3.58
     },
     {
-     "t": "Officials believe AI was used in some of the breaches; at least 17 states were told they had been affected, and unemployment sites were down or restricted in states including Kansas, Maryland, Missouri, New Jersey, Texas and Wisconsin.",
-     "s": 5.21,
-     "e": 23.2
+     "t": "Fasts beyond about 72 hours belong under medical supervision, Carnivore Weekly says, and a long fast should be broken with a doctor's refeeding plan, ideally with blood tests, because eating again is the risky part.",
+     "s": 3.58,
+     "e": 17.49
     },
     {
-     "t": "Arizona is named directly: Arizona, Colorado, Illinois, Iowa, Michigan and Wyoming said payment systems run by vendor CGI were taken down, and Arizona is rerunning the payroll from two weeks earlier, so some workers may get wrong amounts and new hires may not be paid on time.",
-     "s": 23.2,
-     "e": 45.46
+     "t": "When food returns after a long stretch without eating, insulin rises and cells pull phosphate, potassium and magnesium from the blood, a shift called refeeding syndrome that can affect heart rhythm and breathing muscles.",
+     "s": 17.49,
+     "e": 31.01
     },
     {
-     "t": "U.S.",
-     "s": 45.46,
-     "e": 45.93
-    },
-    {
-     "t": "Department of Labor Inspector General Anthony D'Esposito described a whole-of-government response; South Carolina reported about 2,400 people's data accessed and New Jersey reported 112 people compromised.",
-     "s": 45.93,
-     "e": 58.24
+     "t": "Shorter fasts of 24 to 48 hours are commonly broken small and slow: a cup of bone broth, a couple of eggs or a few bites of tender meat, then a real meal an hour or two later.",
+     "s": 31.01,
+     "e": 46.12
     }
    ]
   },
   {
-   "title": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-nationwide-outage-disrupts-paychecks-for-nearly-40-000-arizona-state-employees.mp3",
-   "size_bytes": 674814,
+   "title": "Going keto works well in diabetic mice—with a risk of kidney stones, however",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-going-keto-works-well-in-diabetic-mice-with-a-risk-of-kidney-stones-however.mp3",
+   "size_bytes": 801534,
    "sentences": [
     {
-     "t": "Nationwide outage disrupts paychecks for nearly 40,000 Arizona state employees",
+     "t": "Going keto works well in diabetic mice—with a risk of kidney stones, however",
      "s": 0.0,
-     "e": 4.31
+     "e": 5.34
     },
     {
-     "t": "Arizona could not correctly issue nearly 40,000 employee paychecks because of a national system outage at technology vendor CGI, per the Arizona Department of Administration.",
-     "s": 4.31,
-     "e": 15.08
+     "t": "In a study published in EMBO Molecular Medicine, obese mice with type 2 diabetes fed a ketogenic diet for six weeks showed dramatic improvements in body weight, blood glucose and several markers of kidney structure and function.",
+     "s": 5.34,
+     "e": 20.52
     },
     {
-     "t": "The state reran its most recent payroll, dated Nov.",
-     "s": 15.08,
-     "e": 18.95
+     "t": "The Universite de Montreal team also found a significant accumulation of calcium deposits in kidney tissue, known as nephrocalcinosis, which could increase the risk of kidney stones, plus an accumulation of lipids in the kidneys.",
+     "s": 20.52,
+     "e": 34.89
     },
     {
-     "t": "26, to pay employees that week, risking under- and overpayments; an estimated 1,000 or more new staff had no prior paycheck to rerun.",
-     "s": 18.95,
-     "e": 28.86
-    },
-    {
-     "t": "The department said it would work around the clock to correct problems and told CGI that issues on this scale are unacceptable; the cause was unknown at publication.",
-     "s": 28.86,
-     "e": 40.92
+     "t": "Lead researcher Rami Al Batran said the diet should not be discouraged on this evidence, but should be supervised by health care professionals who can monitor kidney function, and human studies are still needed.",
+     "s": 34.89,
+     "e": 48.84
     }
    ]
   },
   {
-   "title": "Christmas Dinner on Carnivore: Keep Mom's Traditions",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-christmas-dinner-on-carnivore-keep-mom-s-traditions.mp3",
-   "size_bytes": 769662,
+   "title": "Sugar-free flan (crème caramel)",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-sugar-free-flan-cr-me-caramel.mp3",
+   "size_bytes": 606462,
    "sentences": [
     {
-     "t": "Christmas Dinner on Carnivore: Keep Mom's Traditions",
+     "t": "Sugar-free flan (crème caramel)",
      "s": 0.0,
-     "e": 2.67
+     "e": 1.7
     },
     {
-     "t": "A carnivore Christmas dinner does not mean throwing out family recipes — make Mom's recipes the real way for everyone else, and build your own plate around the roast, turkey dark meat and pan drippings.",
-     "s": 2.67,
-     "e": 15.99
+     "t": "Diet Doctor's keto version of the classic flan is made without added sugar, using powdered erythritol and fiber syrup instead of sugar for the caramel-like topping.",
+     "s": 1.7,
+     "e": 12.78
     },
     {
-     "t": "Plate suggestions include prime rib or beef roast, turkey dark meat skin-on, plain ham with glaze served separately, pan drippings instead of flour gravy, deviled eggs, and cheese if dairy is eaten — about 30-40 grams of protein at a meal.",
-     "s": 15.99,
-     "e": 31.61
+     "t": "The silky vanilla custard is baked in a water bath at 300°F (150°C) for 45 to 55 minutes, until the edges are set but the centers still wobble slightly.",
+     "s": 12.78,
+     "e": 25.14
     },
     {
-     "t": "For the 'just one bite' moment, the article suggests a kind ready sentence, and says one bite does not undo weeks of work — the next meal is a normal carnivore meal, with no skipping to make up for it.",
-     "s": 31.61,
-     "e": 46.84
+     "t": "The recipe makes six servings, can be made a day ahead and kept covered in the refrigerator for up to three days, and freezing is not recommended.",
+     "s": 25.14,
+     "e": 36.64
     }
    ]
   },
   {
-   "title": "Germany approves renewable energy reform package",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-germany-approves-renewable-energy-reform-package.mp3",
-   "size_bytes": 580734,
+   "title": "Turkish chicken soup with mint butter",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-turkish-chicken-soup-with-mint-butter.mp3",
+   "size_bytes": 502014,
    "sentences": [
     {
-     "t": "Germany approves renewable energy reform package",
+     "t": "Turkish chicken soup with mint butter",
      "s": 0.0,
-     "e": 2.44
+     "e": 2.26
     },
     {
-     "t": "Germany's lower house passed bills to reform renewable energy subsidies and speed up grid expansion, aiming for a cheaper, more publicly accepted energy transition.",
-     "s": 2.44,
-     "e": 12.22
+     "t": "This Turkish-inspired low carb soup combines tender shredded chicken and cauliflower rice in a creamy broth enriched with Greek yogurt, egg yolks and a touch of lemon.",
+     "s": 2.26,
+     "e": 12.42
     },
     {
-     "t": "After two decades of feed-in subsidies and guaranteed prices, Berlin plans to phase out billions of euros of those subsidies as wind and solar take a larger share, arguing the sector is mature enough for market forces.",
-     "s": 12.22,
-     "e": 27.3
+     "t": "The soup is finished with aromatic mint butter and a hint of chili, melted briefly until fragrant and drizzled over each bowl just before serving.",
+     "s": 12.42,
+     "e": 21.84
     },
     {
-     "t": "The package also aims to make better use of existing grid capacity and speed construction of new power lines.",
-     "s": 27.3,
-     "e": 35.04
+     "t": "It makes four servings and keeps in an airtight container in the refrigerator for up to three days, according to Diet Doctor.",
+     "s": 21.84,
+     "e": 30.12
     }
    ]
   },
   {
-   "title": "Lithium has a double problem — price and pricing",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-11-lithium-has-a-double-problem-price-and-pricing.mp3",
-   "size_bytes": 900990,
+   "title": "Bundt pan cabbage rolls",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-bundt-pan-cabbage-rolls.mp3",
+   "size_bytes": 550014,
    "sentences": [
     {
-     "t": "Lithium has a double problem — price and pricing",
+     "t": "Bundt pan cabbage rolls",
      "s": 0.0,
-     "e": 3.99
+     "e": 1.62
     },
     {
-     "t": "Reuters columnist Andy Home writes that the CME lithium carbonate price has plummeted over the past three months, wiping out the early-year rally and chilling new supply — Albemarle will not restart idled operations at its Kemerton plant in Western Australia.",
-     "s": 3.99,
-     "e": 22.19
+     "t": "All the flavors of classic cabbage rolls without rolling each one: cabbage leaves line a Bundt pan and are filled with seasoned ground beef and cauliflower rice.",
+     "s": 1.62,
+     "e": 12.52
     },
     {
-     "t": "Lithium serves two related sectors — EV batteries and energy-storage batteries — and pricing is dominated by China's Guangzhou Futures Exchange, where November futures volumes exceeded 9 million metric tons against a roughly 2 million-ton global physical market.",
-     "s": 22.19,
-     "e": 39.06
+     "t": "The cabbage ring bakes under tomato slices and marinara sauce for 45 minutes covered and 10 to 20 minutes more, until the meat reaches at least 160°F (71°C).",
+     "s": 12.52,
+     "e": 23.83
     },
     {
-     "t": "Chinese battery production rose 63.4% year on year January to September while end-use demand grew 33.4%, suggesting a destocking cycle; the column argues the price is now too low to incentivize enough supply for future demand.",
-     "s": 39.06,
-     "e": 55.04
+     "t": "Sliced into wedges and served with herb yogurt, the low carb dinner can be frozen in individual portions for up to three months.",
+     "s": 23.83,
+     "e": 33.12
+    }
+   ]
+  },
+  {
+   "title": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-intermittent-fasting-completely-reverses-diabetes-in-mice-even-on-a-high-fat-die.mp3",
+   "size_bytes": 722814,
+   "sentences": [
+    {
+     "t": "Intermittent fasting completely reverses diabetes in mice, even on a high-fat diet",
+     "s": 0.0,
+     "e": 4.79
+    },
+    {
+     "t": "University of Michigan researchers found diabetic mice regained normal blood sugar levels after several weeks of intermittent fasting, even while continuing to eat a high-fat diet, in a study published in Molecular Metabolism.",
+     "s": 4.79,
+     "e": 17.97
+    },
+    {
+     "t": "Mice fed only every other day and mice fed continuously consumed and burned the same number of calories and kept the same body weight, but the fasting mice had more insulin stored in their pancreatic beta cells.",
+     "s": 17.97,
+     "e": 32.74
+    },
+    {
+     "t": "The team cautions the benefits may not be permanent if dietary management is abandoned, and further research is needed to determine whether the same benefits occur in humans.",
+     "s": 32.74,
+     "e": 43.92
+    }
+   ]
+  },
+  {
+   "title": "Tonto-TV News - Thursday December 10th, 2026",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-tonto-tv-news-thursday-december-10th-2026.mp3",
+   "size_bytes": 550782,
+   "sentences": [
+    {
+     "t": "Tonto-TV News - Thursday December 10th, 2026",
+     "s": 0.0,
+     "e": 2.7
+    },
+    {
+     "t": "A barricaded subject prompted a heavy law enforcement response near Globe, with no further updates since the previous evening.",
+     "s": 2.7,
+     "e": 10.03
+    },
+    {
+     "t": "Four people were taken to hospitals following an ambulance collision in Apache Junction, and prescribed burning in the Prescott National Forest is expected to continue through February.",
+     "s": 10.03,
+     "e": 20.44
+    },
+    {
+     "t": "In weather, relatively warm temperatures were expected to give way to a weekend cooldown that could bring freezing temperatures even to some lower desert communities, and winter fun returns to Payson this weekend.",
+     "s": 20.44,
+     "e": 33.16
+    }
+   ]
+  },
+  {
+   "title": "Solar farm on 127-acre plot approved by council",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-12-solar-farm-on-127-acre-plot-approved-by-council.mp3",
+   "size_bytes": 598014,
+   "sentences": [
+    {
+     "t": "Solar farm on 127-acre plot approved by council",
+     "s": 0.0,
+     "e": 3.66
+    },
+    {
+     "t": "Planning permission has been granted for a solar farm on 127 acres (51.4 hectares) of agricultural land north of Brentingby, near Melton in Leicestershire, put forward by Windel Solar 12 Ltd.",
+     "s": 3.66,
+     "e": 17.83
+    },
+    {
+     "t": "Planning documents said the farm is hoped to produce enough electricity to power approximately 13,100 homes per year.",
+     "s": 17.83,
+     "e": 26.06
+    },
+    {
+     "t": "Melton Borough Council granted permission for 40 years, with the land to revert to agricultural use after that period, BBC News reported.",
+     "s": 26.06,
+     "e": 36.12
     }
    ]
   }
