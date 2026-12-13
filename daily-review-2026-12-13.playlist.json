@@ -1,0 +1,250 @@
+[
+  {
+    "title": "Dario Amodei named Time's Person of the Year",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-dario-amodei-named-time-s-person-of-the-year.mp3",
+    "size_bytes": 690174,
+    "sentences": [
+      {
+        "t": "Dario Amodei named Time's Person of the Year",
+        "s": 0.0,
+        "e": 3.64
+      },
+      {
+        "t": "Time chose Anthropic CEO Dario Amodei as its 2026 Person of the Year, announced December 10; editor-in-chief Sam Jacobs called him a prophet of the AI age who stands out in the small group of tech titans making historic decisions.",
+        "s": 3.64,
+        "e": 21.85
+      },
+      {
+        "t": "Amodei co-founded Anthropic, the maker of Claude, in 2021 after leading large-language-model development at OpenAI.",
+        "s": 21.85,
+        "e": 28.68
+      },
+      {
+        "t": "Anthropic debuted on the stock market last month, closing its first day at $97.17 with a market value of $1.27 trillion; the article also recaps Anthropic's February Pentagon dispute.",
+        "s": 28.68,
+        "e": 41.88
+      }
+    ]
+  },
+  {
+    "title": "\u2018A counterintelligence catastrophe\u2019: Lawmakers say Jensen Huang\u2019s latest testimony did not allay bipartisan concerns",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-a-counterintelligence-catastrophe-lawmakers-say-jensen-huang-s-latest-testimony.mp3",
+    "size_bytes": 709374,
+    "sentences": [
+      {
+        "t": "\u2018A counterintelligence catastrophe\u2019: Lawmakers say Jensen Huang\u2019s latest testimony did not allay bipartisan concerns",
+        "s": 0.0,
+        "e": 6.7
+      },
+      {
+        "t": "Lawmakers from both parties said Nvidia CEO Jensen Huang's closed-door House Intelligence Committee testimony failed to allay national-security concerns over AI chip smuggling to China; Rep.",
+        "s": 6.7,
+        "e": 19.15
+      },
+      {
+        "t": "Jim Himes called it a counterintelligence catastrophe.",
+        "s": 19.15,
+        "e": 22.5
+      },
+      {
+        "t": "Huang apologized for poor judgment and acknowledged reports that Nvidia chips were diverted to China.",
+        "s": 22.5,
+        "e": 29.68
+      },
+      {
+        "t": "Huang announced Nvidia will retain ownership of systems it supplies overseas, conduct periodic physical inspections, and require cloud providers to disclose end users and obtain Commerce Department licenses.",
+        "s": 29.68,
+        "e": 43.08
+      }
+    ]
+  },
+  {
+    "title": "'Era of globalism is over,' Vance to tell CEOs ahead of G20",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-era-of-globalism-is-over-vance-to-tell-ceos-ahead-of-g20.mp3",
+    "size_bytes": 641022,
+    "sentences": [
+      {
+        "t": "'Era of globalism is over,' Vance to tell CEOs ahead of G20",
+        "s": 0.0,
+        "e": 4.85
+      },
+      {
+        "t": "Vice President JD Vance was to tell the G20 Business Roundtable in Florida that the era of globalism is over, citing H-1B visas and offshoring.",
+        "s": 4.85,
+        "e": 14.95
+      },
+      {
+        "t": "In prepared remarks reported by Axios and quoted by Reuters, Vance warned that super intelligence will cause productivity to explode, and that if that boom is not accompanied by an increase in workers' wages, there will be a revolution.",
+        "s": 14.95,
+        "e": 30.72
+      },
+      {
+        "t": "Vance framed defending capitalism as producing good jobs and a living wage, and urged executives to share prosperity with workers.",
+        "s": 30.72,
+        "e": 38.8
+      }
+    ]
+  },
+  {
+    "title": "What to expect from this week's G20 summit",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-what-to-expect-from-this-week-s-g20-summit.mp3",
+    "size_bytes": 715902,
+    "sentences": [
+      {
+        "t": "What to expect from this week's G20 summit",
+        "s": 0.0,
+        "e": 3.59
+      },
+      {
+        "t": "G20 leaders meet Monday at Trump's Doral golf resort in Florida; a surge in AI-driven cyberattacks and concerns about rogue AI agents will likely come up, with Australia's prime minister calling for a global response after AI-assisted data breaches.",
+        "s": 3.59,
+        "e": 21.07
+      },
+      {
+        "t": "The Nvidia scandal involving CEO Jensen Huang has prompted new US licensing restrictions on remote access to powerful Nvidia AI chips and Chinese countermeasure threats.",
+        "s": 21.07,
+        "e": 32.27
+      },
+      {
+        "t": "Also on the agenda: extending the US-China trade truce expiring January 10, and possible tariff deals capping India's rate at 17% and Vietnam's at 20%.",
+        "s": 32.27,
+        "e": 43.48
+      }
+    ]
+  },
+  {
+    "title": "After SpaceX data center vote, critics say the process was rushed",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-after-spacex-data-center-vote-critics-say-the-process-was-rushed.mp3",
+    "size_bytes": 859902,
+    "sentences": [
+      {
+        "t": "After SpaceX data center vote, critics say the process was rushed",
+        "s": 0.0,
+        "e": 4.81
+      },
+      {
+        "t": "SpaceX won land-use approval on December 9 for a $50 billion AI data center, Colossus 3, in Cochise County, Arizona, after a nearly nine-hour hearing; about 300 people were in the room and public comment leaned heavily against the project.",
+        "s": 4.81,
+        "e": 22.3
+      },
+      {
+        "t": "Approval came at 11:40 p.m. with waivers and 14 conditions; the project would have up to nine computing buildings, about 24 gigawatt-hours of Tesla Megapack battery storage, up to 6 gigawatts of power demand, and completion expected by the end of 2028.",
+        "s": 22.3,
+        "e": 40.67
+      },
+      {
+        "t": "Attorney General Kris Mayes said the vote showed willful disregard of public concerns; the decision is final unless appealed within 15 days to the Board of Supervisors.",
+        "s": 40.67,
+        "e": 52.48
+      }
+    ]
+  },
+  {
+    "title": "Feeling Flat and Too Serious on Keto After 50",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-feeling-flat-and-too-serious-on-keto-after-50.mp3",
+    "size_bytes": 991230,
+    "sentences": [
+      {
+        "t": "Feeling Flat and Too Serious on Keto After 50",
+        "s": 0.0,
+        "e": 3.64
+      },
+      {
+        "t": "Feeling emotionally flat six to eight weeks into carnivore or strict keto is usually not the diet itself, the article says; the four common causes named are eating too little, too little salt, poor sleep, or a thyroid or hormone shift that arrived at the same time.",
+        "s": 3.64,
+        "e": 22.65
+      },
+      {
+        "t": "Most people on carnivore are given a protein target of roughly 0.8 to 1.0 grams per pound of goal weight, spread as 30 to 40 grams per meal, and most land around 3 to 5 grams of sodium a day; the suggested fix is protein on a schedule for a week or two rather than forcing food.",
+        "s": 22.65,
+        "e": 45.71
+      },
+      {
+        "t": "The article advises seeing a doctor promptly for low mood lasting two weeks or more, loss of interest, or any thoughts of self-harm, and notes low-carb eating can nudge thyroid lab values without that being thyroid disease.",
+        "s": 45.71,
+        "e": 60.68
+      }
+    ]
+  },
+  {
+    "title": "2 men face charges in connection with Buddy the elk's killing",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-2-men-face-charges-in-connection-with-buddy-the-elk-s-killing.mp3",
+    "size_bytes": 786942,
+    "sentences": [
+      {
+        "t": "2 men face charges in connection with Buddy the elk's killing",
+        "s": 0.0,
+        "e": 4.29
+      },
+      {
+        "t": "The Arizona Game and Fish Department filed a criminal complaint in Payson Justice Court on December 2 over the killing of Buddy the elk within Payson town limits; Cody Lopez faced five charges and Damon Malone faced one charge.",
+        "s": 4.29,
+        "e": 19.48
+      },
+      {
+        "t": "The complaint states the men were in a white 2020 Ford pickup when the incident took place on November 23 at 1 a.m. along McKamey Street; Lopez's charges include taking wildlife before daylight, discharging a weapon within a quarter-mile of a home, and taking wildlife while trespassing.",
+        "s": 19.48,
+        "e": 37.79
+      },
+      {
+        "t": "Both men are 31 and were expected in court on December 30; Buddy had roamed Payson neighborhoods and slept in front yards for nearly a decade.",
+        "s": 37.79,
+        "e": 47.92
+      }
+    ]
+  },
+  {
+    "title": "Council plans to borrow money to buy \u00a326m solar farm",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-council-plans-to-borrow-money-to-buy-26m-solar-farm.mp3",
+    "size_bytes": 639102,
+    "sentences": [
+      {
+        "t": "Council plans to borrow money to buy \u00a326m solar farm",
+        "s": 0.0,
+        "e": 4.35
+      },
+      {
+        "t": "West Suffolk Council will discuss buying an almost 71-acre (29-hectare) solar farm outside its boundaries, borrowing \u00a326.1 million to do so.",
+        "s": 4.35,
+        "e": 13.47
+      },
+      {
+        "t": "Council papers say the farm could generate nearly 32 gigawatt-hours a year, has a grid connection, and construction is due to start next year ahead of switch-on in spring 2028.",
+        "s": 13.47,
+        "e": 26.51
+      },
+      {
+        "t": "Once running it is expected to run for 40 years and generate \u00a3600,000 a year after the council's borrowing bill; the opportunity was brought forward by Greenheath Ltd.",
+        "s": 26.51,
+        "e": 38.68
+      }
+    ]
+  },
+  {
+    "title": "Former Studley Grange landfill site could become solar farm",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-former-studley-grange-landfill-site-could-become-solar-farm.mp3",
+    "size_bytes": 719742,
+    "sentences": [
+      {
+        "t": "Former Studley Grange landfill site could become solar farm",
+        "s": 0.0,
+        "e": 3.86
+      },
+      {
+        "t": "Waste firm Biffa hopes to turn 6.5 hectares of the former Studley Grange landfill site, between Royal Wootton Bassett and Swindon, into a 2.2-megawatt solar farm with thousands of solar panels.",
+        "s": 3.86,
+        "e": 17.15
+      },
+      {
+        "t": "Planning officers said using previously developed landfill for renewable energy carries significant benefits, and the site already has a grid connection used for electricity from landfill gas.",
+        "s": 17.15,
+        "e": 28.72
+      },
+      {
+        "t": "Concerns raised include impact on the Wilts and Berks Canal and the neglected Grade II-listed Studley Grange farmhouse; revised plans include a native hedgerow to screen the development from the canal, and officers recommended approval.",
+        "s": 28.72,
+        "e": 43.72
+      }
+    ]
+  }
+]
