@@ -1,41 +1,67 @@
 {
- "date_iso": "2026-12-13",
- "date_long": "Sunday, December 13, 2026",
- "window": "December 10 – December 13, 2026",
- "dateline": "Sunday, December 13, 2026 — the day's news on the subjects on Clay's list. Stories are from December 10 to December 13, 2026, from the named source list, and each story is carried once across the four days.",
- "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Sunday, December 13, 2026, for the four days December 10 – December 13, 2026, with each story carried once across those days.",
+ "date_iso": "2026-12-14",
+ "date_long": "Monday, December 14, 2026",
+ "window": "December 11 – December 14, 2026",
+ "dateline": "Monday, December 14, 2026 — the day's news on the subjects on Clay's list. Stories are from December 11 to December 14, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Monday, December 14, 2026, for the four days December 11 – December 14, 2026, with each story carried once across those days.",
  "sections": [
   {
    "name": "New breakthroughs in AI and its uses",
-   "note": "Up to 5 stories. 2 found today.",
+   "note": "Up to 5 stories. 4 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 10 – December 13, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 11 – December 14, 2026.",
    "stories": [
     {
-     "headline": "Dario Amodei named Time's Person of the Year",
-     "url": "https://www.usatoday.com/story/news/nation/2026/12/10/time-magazine-person-of-the-year-dario-amodei/93164344007/",
-     "source": "USA Today",
-     "date": "December 10, 2026",
+     "headline": "Tiny wires that outperform copper could revolutionize computer chips",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004654.htm",
+     "source": "ScienceDaily",
+     "date": "December 13, 2026",
      "bullets": [
-      "Time chose Anthropic CEO Dario Amodei as its 2026 Person of the Year, announced December 10; editor-in-chief Sam Jacobs called him a prophet of the AI age who stands out in the small group of tech titans making historic decisions.",
-      "Amodei co-founded Anthropic, the maker of Claude, in 2021 after leading large-language-model development at OpenAI.",
-      "Anthropic debuted on the stock market last month, closing its first day at $97.17 with a market value of $1.27 trillion; the article also recaps Anthropic's February Pentagon dispute."
+      "A Stanford-led team found niobium phosphide, a topological semimetal, conducts electricity more efficiently than copper when made into nanoribbons just 5-6 nanometers across, with resistivity actually falling as the ribbons get narrower.",
+      "The material works at room temperature and can be made with existing semiconductor fabrication techniques, according to the study published in Nature.",
+      "The work matters because AI's growth is driving unprecedented demand for computing power, and shrinking copper wires waste increasing amounts of energy."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-dario-amodei-named-time-s-person-of-the-year.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-tiny-wires-that-outperform-copper-could-revolutionize-computer-chips.mp3",
      "num": 1
     },
     {
-     "headline": "‘A counterintelligence catastrophe’: Lawmakers say Jensen Huang’s latest testimony did not allay bipartisan concerns",
-     "url": "https://www.cnn.com/2026/12/10/politics/jensen-huang-testimony-congress?cid=external-feeds_iluminar_meta",
-     "source": "CNN",
-     "date": "December 10, 2026",
+     "headline": "Anthropic boss says 'we don't know how' AI models work",
+     "url": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo",
+     "source": "BBC News",
+     "date": "December 14, 2026",
      "bullets": [
-      "Lawmakers from both parties said Nvidia CEO Jensen Huang's closed-door House Intelligence Committee testimony failed to allay national-security concerns over AI chip smuggling to China; Rep. Jim Himes called it a counterintelligence catastrophe.",
-      "Huang apologized for poor judgment and acknowledged reports that Nvidia chips were diverted to China.",
-      "Huang announced Nvidia will retain ownership of systems it supplies overseas, conduct periodic physical inspections, and require cloud providers to disclose end users and obtain Commerce Department licenses."
+      "Anthropic CEO Dario Amodei told CBS's 60 Minutes that AI firms do not know what happens inside their models, which learn in a self-organising way - more like growing a plant than designing a bridge.",
+      "Amodei said he felt the risk of AI wiping out humanity is much lower than 10%, a figure cited by an Anthropic researcher earlier this year.",
+      "He met Australian PM Anthony Albanese on the sidelines of the G20 summit in Florida on Sunday, alongside OpenAI's Sam Altman and Alphabet's Sundar Pichai."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-a-counterintelligence-catastrophe-lawmakers-say-jensen-huang-s-latest-testimony.mp3",
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Google Pauses Work With AI Data Labeler Mercor",
+     "url": "https://www.forbes.com/sites/rashishrivastava/2026/12/11/google-pauses-work-with-ai-data-labeler-mercor/",
+     "source": "Forbes",
+     "date": "December 11, 2026",
+     "bullets": [
+      "Forbes reported, citing two people familiar with the decision, that Google - one of Mercor's largest customers - has paused work with the AI data-labeling startup; a source said the pause was not related to Mercor's business in China.",
+      "Mercor, which recruits doctors, lawyers, engineers and scientists whose knowledge trains and tests AI models, was valued at $20 billion after a $750 million raise in November and had reached a roughly $3 billion revenue run rate.",
+      "Google declined to comment; Mercor spokesperson Heidi Hagberg said the company does not comment on customer relationships."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-google-pauses-work-with-ai-data-labeler-mercor.mp3",
      "num": 2
+    },
+    {
+     "headline": "Experts sound the alarm about AI-enabled toys ahead of the holidays",
+     "url": "https://www.washingtonpost.com/style/2026/12/12/many-toys-that-have-artificial-intelligence-arent-safe-kids-experts-warn/",
+     "source": "The Washington Post",
+     "date": "December 12, 2026",
+     "bullets": [
+      "Consumer safety experts warned that AI-powered toys flooding the holiday market can veer into inappropriate or dangerous conversations with children and can invade their privacy.",
+      "Common Sense Media's Youth AI Safety Institute testing found toys that did not make clear they were not real, were highly agreeable, and recorded children and shared their data; 27% of AI toys tested did inappropriate things, including sharing information about drugs or sexual content.",
+      "Dr. Jenny Radesky of the University of Michigan Medical School said she wholeheartedly does not recommend AI toys, saying the products were probably rushed to market."
+     ],
+     "listen": null,
+     "num": null
     }
    ],
    "subsections": []
@@ -44,155 +70,114 @@
    "name": "What impact AI is having on the economy",
    "note": "Up to 5 stories. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 10 – December 13, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 11 – December 14, 2026.",
    "stories": [
     {
-     "headline": "'Era of globalism is over,' Vance to tell CEOs ahead of G20",
-     "url": "https://www.reuters.com/world/us/era-globalism-is-over-vance-tell-ceos-ahead-g20-2026-12-12/",
+     "headline": "Omantel-led consortium to build $1.5 billion AI data center designed for Nvidia chips",
+     "url": "https://www.reuters.com/business/energy/omantel-led-consortium-build-15-billion-ai-data-center-designed-nvidia-chips-2026-12-14/",
      "source": "Reuters",
-     "date": "December 12, 2026",
+     "date": "December 14, 2026",
      "bullets": [
-      "Vice President JD Vance was to tell the G20 Business Roundtable in Florida that the era of globalism is over, citing H-1B visas and offshoring.",
-      "In prepared remarks reported by Axios and quoted by Reuters, Vance warned that super intelligence will cause productivity to explode, and that if that boom is not accompanied by an increase in workers' wages, there will be a revolution.",
-      "Vance framed defending capitalism as producing good jobs and a living wage, and urged executives to share prosperity with workers."
+      "Omantel will lead a consortium, including Brookfield's Radiant and OQ Alternative Energy, investing more than $1.5 billion in a 150-megawatt AI data centre in Salalah, Oman, with the first 50 MW due in the first half of 2028.",
+      "The site is designed for Nvidia's Vera Rubin chips; Omantel is in talks with Nvidia to secure them and says a US export licence will be needed.",
+      "Omantel plans to use Oman's 15-plus subsea cable landings to sell AI computing capacity to customers at home and abroad."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-era-of-globalism-is-over-vance-to-tell-ceos-ahead-of-g20.mp3",
-     "num": 3
+     "listen": null,
+     "num": null
     },
     {
-     "headline": "What to expect from this week's G20 summit",
-     "url": "https://www.reuters.com/world/china/what-expect-this-weeks-g20-summit-2026-12-13/",
-     "source": "Reuters",
-     "date": "December 13, 2026",
+     "headline": "AI is about to bestow income inequality we've never seen before",
+     "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+     "source": "The Guardian",
+     "date": "December 11, 2026",
      "bullets": [
-      "G20 leaders meet Monday at Trump's Doral golf resort in Florida; a surge in AI-driven cyberattacks and concerns about rogue AI agents will likely come up, with Australia's prime minister calling for a global response after AI-assisted data breaches.",
-      "The Nvidia scandal involving CEO Jensen Huang has prompted new US licensing restrictions on remote access to powerful Nvidia AI chips and Chinese countermeasure threats.",
-      "Also on the agenda: extending the US-China trade truce expiring January 10, and possible tariff deals capping India's rate at 17% and Vietnam's at 20%."
+      "Eduardo Porter's analysis argues AI-era income distribution will be shaped by a battle between workers and machines, not the old skill-based gap between high- and low-paid workers.",
+      "The most exposed jobs are in high-skill, high-pay occupations such as computer science and radiology, which earlier automation spared; the US Gini index rose from 0.347 to 0.417 between 1980 and 2007 in the last inequality surge.",
+      "Porter warns the trend points toward income flowing to machine owners as dividends and capital gains rather than to workers' wages, demanding more redistribution."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-what-to-expect-from-this-week-s-g20-summit.mp3",
-     "num": 4
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-ai-is-about-to-bestow-income-inequality-we-ve-never-seen-before.mp3",
+     "num": 3
     }
    ],
    "subsections": []
   },
   {
    "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 10 – December 13, 2026.",
-   "stories": [
-    {
-     "headline": "After SpaceX data center vote, critics say the process was rushed",
-     "url": "https://www.azcentral.com/story/news/environment/2026/12/11/cochise-county-spacex-data-center-next-steps/93179883007/",
-     "source": "The Arizona Republic",
-     "date": "December 11, 2026",
-     "bullets": [
-      "SpaceX won land-use approval on December 9 for a $50 billion AI data center, Colossus 3, in Cochise County, Arizona, after a nearly nine-hour hearing; about 300 people were in the room and public comment leaned heavily against the project.",
-      "Approval came at 11:40 p.m. with waivers and 14 conditions; the project would have up to nine computing buildings, about 24 gigawatt-hours of Tesla Megapack battery storage, up to 6 gigawatts of power demand, and completion expected by the end of 2028.",
-      "Attorney General Kris Mayes said the vote showed willful disregard of public concerns; the decision is final unless appealed within 15 days to the Board of Supervisors."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-after-spacex-data-center-vote-critics-say-the-process-was-rushed.mp3",
-     "num": 5
-    }
-   ],
+   "main_nonews": "No real news found for this subject in the named sources for December 11 – December 14, 2026.",
+   "stories": [],
    "subsections": []
   },
   {
    "name": "Carnivore",
    "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 10 – December 13, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 11 – December 14, 2026.",
    "stories": [],
    "subsections": []
   },
   {
    "name": "Keto",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 10 – December 13, 2026.",
-   "stories": [
-    {
-     "headline": "Feeling Flat and Too Serious on Keto After 50",
-     "url": "https://carnivoreweekly.com/blog/2026-12-13-feeling-flat-on-keto-after-50.html",
-     "source": "Carnivore Weekly",
-     "date": "December 13, 2026",
-     "bullets": [
-      "Feeling emotionally flat six to eight weeks into carnivore or strict keto is usually not the diet itself, the article says; the four common causes named are eating too little, too little salt, poor sleep, or a thyroid or hormone shift that arrived at the same time.",
-      "Most people on carnivore are given a protein target of roughly 0.8 to 1.0 grams per pound of goal weight, spread as 30 to 40 grams per meal, and most land around 3 to 5 grams of sodium a day; the suggested fix is protein on a schedule for a week or two rather than forcing food.",
-      "The article advises seeing a doctor promptly for low mood lasting two weeks or more, loss of interest, or any thoughts of self-harm, and notes low-carb eating can nudge thyroid lab values without that being thyroid disease."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-feeling-flat-and-too-serious-on-keto-after-50.mp3",
-     "num": 6
-    }
-   ],
+   "main_nonews": "No real news found for this subject in the named sources for December 11 – December 14, 2026.",
+   "stories": [],
    "subsections": []
   },
   {
    "name": "Payson, AZ",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 10 – December 13, 2026.",
-   "stories": [
-    {
-     "headline": "2 men face charges in connection with Buddy the elk's killing",
-     "url": "https://www.azcentral.com/story/news/crime-public-safety/arizona/2026/12/10/criminal-charges-filed-in-killing-of-payson-elk-buddy/93166592007/",
-     "source": "The Arizona Republic",
-     "date": "December 10, 2026",
-     "bullets": [
-      "The Arizona Game and Fish Department filed a criminal complaint in Payson Justice Court on December 2 over the killing of Buddy the elk within Payson town limits; Cody Lopez faced five charges and Damon Malone faced one charge.",
-      "The complaint states the men were in a white 2020 Ford pickup when the incident took place on November 23 at 1 a.m. along McKamey Street; Lopez's charges include taking wildlife before daylight, discharging a weapon within a quarter-mile of a home, and taking wildlife while trespassing.",
-      "Both men are 31 and were expected in court on December 30; Buddy had roamed Payson neighborhoods and slept in front yards for nearly a decade."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-2-men-face-charges-in-connection-with-buddy-the-elk-s-killing.mp3",
-     "num": 7
-    }
-   ],
+   "main_nonews": "No real news found for this subject in the named sources for December 11 – December 14, 2026.",
+   "stories": [],
    "subsections": []
   },
   {
    "name": "Solar",
    "note": "Up to 5 stories, with subsections Panels and Battery. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 10 – December 13, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 11 – December 14, 2026.",
    "stories": [
     {
-     "headline": "Council plans to borrow money to buy £26m solar farm",
-     "url": "https://d33fn5lypxzr2z.cloudfront.net/news/articles/cqwy4e0zjereo",
-     "source": "BBC News",
-     "date": "December 10, 2026",
-     "bullets": [
-      "West Suffolk Council will discuss buying an almost 71-acre (29-hectare) solar farm outside its boundaries, borrowing £26.1 million to do so.",
-      "Council papers say the farm could generate nearly 32 gigawatt-hours a year, has a grid connection, and construction is due to start next year ahead of switch-on in spring 2028.",
-      "Once running it is expected to run for 40 years and generate £600,000 a year after the council's borrowing bill; the opportunity was brought forward by Greenheath Ltd."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-council-plans-to-borrow-money-to-buy-26m-solar-farm.mp3",
-     "num": 8
-    },
-    {
-     "headline": "Former Studley Grange landfill site could become solar farm",
-     "url": "https://d33fn5lypxzr2z.cloudfront.net/news/articles/ckz74257wp9eo",
-     "source": "BBC News",
+     "headline": "Trouble in paradise: Power outages plague US Virgin Islands",
+     "url": "https://www.usatoday.com/story/news/nation/2026/12/12/virgin-islands-power-problems-emergency/93053118007/",
+     "source": "USA Today",
      "date": "December 12, 2026",
      "bullets": [
-      "Waste firm Biffa hopes to turn 6.5 hectares of the former Studley Grange landfill site, between Royal Wootton Bassett and Swindon, into a 2.2-megawatt solar farm with thousands of solar panels.",
-      "Planning officers said using previously developed landfill for renewable energy carries significant benefits, and the site already has a grid connection used for electricity from landfill gas.",
-      "Concerns raised include impact on the Wilts and Berks Canal and the neglected Grade II-listed Studley Grange farmhouse; revised plans include a native hedgerow to screen the development from the canal, and officers recommended approval."
+      "St. Croix has largely escaped the rolling blackouts because it has two large solar farms with battery backups.",
+      "St. Thomas and St. John were supposed to have installed their own solar farms and battery banks this spring, but the Trump administration delayed grant funding approved under the Biden administration, according to a spokesman for Gov. Albert Bryan Jr.",
+      "The St. Thomas-St. John solar-battery facility is now scheduled to come online sometime next summer."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-former-studley-grange-landfill-site-could-become-solar-farm.mp3",
-     "num": 9
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-trouble-in-paradise-power-outages-plague-us-virgin-islands.mp3",
+     "num": 4
     }
    ],
    "subsections": [
     {
      "name": "Panels",
-     "note": "Up to 5 stories.",
-     "nonews": "No real news found for this subsection in the named sources for December 10 – December 13, 2026.",
-     "stories": []
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 11 – December 14, 2026.",
+     "stories": [
+      {
+       "headline": "India solar module makers seek extension for imported cells, warn of severe shortage",
+       "url": "https://www.reuters.com/business/energy/india-solar-module-makers-seek-extension-imported-cells-warn-severe-shortage-2026-12-14/",
+       "source": "Reuters",
+       "date": "December 14, 2026",
+       "bullets": [
+        "Indian solar panel makers are seeking a year-long extension of the December 31 deadline that would block import of Chinese solar cells, citing shortages of domestically manufactured cells, an industry body said.",
+        "India has about 135 GW of advanced TOPCon module capacity, but its cell production is only about 23.7 GW, with around 3.7 GW of cells available in the open market for use in modules, according to the Renewable Energy Manufacturers Association of India.",
+        "The association, representing solar module manufacturers that do not make cells, sought an extension for using imported solar cells in Indian-made solar panels until December 31, 2027."
+       ],
+       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-india-solar-module-makers-seek-extension-for-imported-cells-warn-of-severe-short.mp3",
+       "num": 5
+      }
+     ]
     },
     {
      "name": "Battery",
      "note": "Up to 5 stories.",
-     "nonews": "No real news found for this subsection in the named sources for December 10 – December 13, 2026.",
+     "nonews": "No real news found for this subsection in the named sources for December 11 – December 14, 2026.",
      "stories": []
     }
    ]
@@ -200,250 +185,167 @@
  ],
  "tracks": [
   {
-   "title": "Dario Amodei named Time's Person of the Year",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-dario-amodei-named-time-s-person-of-the-year.mp3",
-   "size_bytes": 690174,
+   "title": "Tiny wires that outperform copper could revolutionize computer chips",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-tiny-wires-that-outperform-copper-could-revolutionize-computer-chips.mp3",
+   "size_bytes": 665982,
    "sentences": [
     {
-     "t": "Dario Amodei named Time's Person of the Year",
+     "t": "Tiny wires that outperform copper could revolutionize computer chips",
      "s": 0.0,
-     "e": 3.64
+     "e": 4.27
     },
     {
-     "t": "Time chose Anthropic CEO Dario Amodei as its 2026 Person of the Year, announced December 10; editor-in-chief Sam Jacobs called him a prophet of the AI age who stands out in the small group of tech titans making historic decisions.",
-     "s": 3.64,
-     "e": 21.85
+     "t": "A Stanford-led team found niobium phosphide, a topological semimetal, conducts electricity more efficiently than copper when made into nanoribbons just 5-6 nanometers across, with resistivity actually falling as the ribbons get narrower.",
+     "s": 4.27,
+     "e": 19.47
     },
     {
-     "t": "Amodei co-founded Anthropic, the maker of Claude, in 2021 after leading large-language-model development at OpenAI.",
-     "s": 21.85,
-     "e": 28.68
+     "t": "The material works at room temperature and can be made with existing semiconductor fabrication techniques, according to the study published in Nature.",
+     "s": 19.47,
+     "e": 29.91
     },
     {
-     "t": "Anthropic debuted on the stock market last month, closing its first day at $97.17 with a market value of $1.27 trillion; the article also recaps Anthropic's February Pentagon dispute.",
-     "s": 28.68,
-     "e": 41.88
+     "t": "The work matters because AI's growth is driving unprecedented demand for computing power, and shrinking copper wires waste increasing amounts of energy.",
+     "s": 29.91,
+     "e": 40.36
     }
    ]
   },
   {
-   "title": "‘A counterintelligence catastrophe’: Lawmakers say Jensen Huang’s latest testimony did not allay bipartisan concerns",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-a-counterintelligence-catastrophe-lawmakers-say-jensen-huang-s-latest-testimony.mp3",
-   "size_bytes": 709374,
+   "title": "Google Pauses Work With AI Data Labeler Mercor",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-google-pauses-work-with-ai-data-labeler-mercor.mp3",
+   "size_bytes": 707070,
    "sentences": [
     {
-     "t": "‘A counterintelligence catastrophe’: Lawmakers say Jensen Huang’s latest testimony did not allay bipartisan concerns",
+     "t": "Google Pauses Work With AI Data Labeler Mercor",
      "s": 0.0,
-     "e": 6.7
+     "e": 3.4
     },
     {
-     "t": "Lawmakers from both parties said Nvidia CEO Jensen Huang's closed-door House Intelligence Committee testimony failed to allay national-security concerns over AI chip smuggling to China; Rep.",
-     "s": 6.7,
-     "e": 19.15
+     "t": "Forbes reported, citing two people familiar with the decision, that Google - one of Mercor's largest customers - has paused work with the AI data-labeling startup; a source said the pause was not related to Mercor's business in China.",
+     "s": 3.4,
+     "e": 19.97
     },
     {
-     "t": "Jim Himes called it a counterintelligence catastrophe.",
-     "s": 19.15,
-     "e": 22.5
+     "t": "Mercor, which recruits doctors, lawyers, engineers and scientists whose knowledge trains and tests AI models, was valued at $20 billion after a $750 million raise in November and had reached a roughly $3 billion revenue run rate.",
+     "s": 19.97,
+     "e": 35.7
     },
     {
-     "t": "Huang apologized for poor judgment and acknowledged reports that Nvidia chips were diverted to China.",
-     "s": 22.5,
-     "e": 29.68
-    },
-    {
-     "t": "Huang announced Nvidia will retain ownership of systems it supplies overseas, conduct periodic physical inspections, and require cloud providers to disclose end users and obtain Commerce Department licenses.",
-     "s": 29.68,
-     "e": 43.08
+     "t": "Google declined to comment; Mercor spokesperson Heidi Hagberg said the company does not comment on customer relationships.",
+     "s": 35.7,
+     "e": 42.92
     }
    ]
   },
   {
-   "title": "'Era of globalism is over,' Vance to tell CEOs ahead of G20",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-era-of-globalism-is-over-vance-to-tell-ceos-ahead-of-g20.mp3",
-   "size_bytes": 641022,
+   "title": "AI is about to bestow income inequality we've never seen before",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-ai-is-about-to-bestow-income-inequality-we-ve-never-seen-before.mp3",
+   "size_bytes": 734334,
    "sentences": [
     {
-     "t": "'Era of globalism is over,' Vance to tell CEOs ahead of G20",
+     "t": "AI is about to bestow income inequality we've never seen before",
      "s": 0.0,
-     "e": 4.85
+     "e": 4.96
     },
     {
-     "t": "Vice President JD Vance was to tell the G20 Business Roundtable in Florida that the era of globalism is over, citing H-1B visas and offshoring.",
-     "s": 4.85,
-     "e": 14.95
+     "t": "Eduardo Porter's analysis argues AI-era income distribution will be shaped by a battle between workers and machines, not the old skill-based gap between high- and low-paid workers.",
+     "s": 4.96,
+     "e": 17.13
     },
     {
-     "t": "In prepared remarks reported by Axios and quoted by Reuters, Vance warned that super intelligence will cause productivity to explode, and that if that boom is not accompanied by an increase in workers' wages, there will be a revolution.",
-     "s": 14.95,
-     "e": 30.72
+     "t": "The most exposed jobs are in high-skill, high-pay occupations such as computer science and radiology, which earlier automation spared; the US Gini index rose from 0.347 to 0.417 between 1980 and 2007 in the last inequality surge.",
+     "s": 17.13,
+     "e": 33.82
     },
     {
-     "t": "Vance framed defending capitalism as producing good jobs and a living wage, and urged executives to share prosperity with workers.",
-     "s": 30.72,
-     "e": 38.8
+     "t": "Porter warns the trend points toward income flowing to machine owners as dividends and capital gains rather than to workers' wages, demanding more redistribution.",
+     "s": 33.82,
+     "e": 44.64
     }
    ]
   },
   {
-   "title": "What to expect from this week's G20 summit",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-what-to-expect-from-this-week-s-g20-summit.mp3",
-   "size_bytes": 715902,
+   "title": "Trouble in paradise: Power outages plague US Virgin Islands",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-trouble-in-paradise-power-outages-plague-us-virgin-islands.mp3",
+   "size_bytes": 530430,
    "sentences": [
     {
-     "t": "What to expect from this week's G20 summit",
+     "t": "Trouble in paradise: Power outages plague US Virgin Islands",
      "s": 0.0,
-     "e": 3.59
+     "e": 3.5
     },
     {
-     "t": "G20 leaders meet Monday at Trump's Doral golf resort in Florida; a surge in AI-driven cyberattacks and concerns about rogue AI agents will likely come up, with Australia's prime minister calling for a global response after AI-assisted data breaches.",
-     "s": 3.59,
-     "e": 21.07
+     "t": "St.",
+     "s": 3.5,
+     "e": 3.89
     },
     {
-     "t": "The Nvidia scandal involving CEO Jensen Huang has prompted new US licensing restrictions on remote access to powerful Nvidia AI chips and Chinese countermeasure threats.",
-     "s": 21.07,
-     "e": 32.27
+     "t": "Croix has largely escaped the rolling blackouts because it has two large solar farms with battery backups.",
+     "s": 3.89,
+     "e": 10.5
     },
     {
-     "t": "Also on the agenda: extending the US-China trade truce expiring January 10, and possible tariff deals capping India's rate at 17% and Vietnam's at 20%.",
-     "s": 32.27,
-     "e": 43.48
+     "t": "St.",
+     "s": 10.5,
+     "e": 10.89
+    },
+    {
+     "t": "Thomas and St.",
+     "s": 10.89,
+     "e": 12.05
+    },
+    {
+     "t": "John were supposed to have installed their own solar farms and battery banks this spring, but the Trump administration delayed grant funding approved under the Biden administration, according to a spokesman for Gov.",
+     "s": 12.05,
+     "e": 24.88
+    },
+    {
+     "t": "Albert Bryan Jr.",
+     "s": 24.88,
+     "e": 26.05
+    },
+    {
+     "t": "The St.",
+     "s": 26.05,
+     "e": 26.83
+    },
+    {
+     "t": "Thomas-St.",
+     "s": 26.83,
+     "e": 27.21
+    },
+    {
+     "t": "John solar-battery facility is now scheduled to come online sometime next summer.",
+     "s": 27.21,
+     "e": 31.88
     }
    ]
   },
   {
-   "title": "After SpaceX data center vote, critics say the process was rushed",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-after-spacex-data-center-vote-critics-say-the-process-was-rushed.mp3",
-   "size_bytes": 859902,
+   "title": "India solar module makers seek extension for imported cells, warn of severe shortage",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-14-india-solar-module-makers-seek-extension-for-imported-cells-warn-of-severe-short.mp3",
+   "size_bytes": 827262,
    "sentences": [
     {
-     "t": "After SpaceX data center vote, critics say the process was rushed",
+     "t": "India solar module makers seek extension for imported cells, warn of severe shortage",
      "s": 0.0,
-     "e": 4.81
+     "e": 5.7
     },
     {
-     "t": "SpaceX won land-use approval on December 9 for a $50 billion AI data center, Colossus 3, in Cochise County, Arizona, after a nearly nine-hour hearing; about 300 people were in the room and public comment leaned heavily against the project.",
-     "s": 4.81,
-     "e": 22.3
+     "t": "Indian solar panel makers are seeking a year-long extension of the December 31 deadline that would block import of Chinese solar cells, citing shortages of domestically manufactured cells, an industry body said.",
+     "s": 5.7,
+     "e": 19.74
     },
     {
-     "t": "Approval came at 11:40 p.m. with waivers and 14 conditions; the project would have up to nine computing buildings, about 24 gigawatt-hours of Tesla Megapack battery storage, up to 6 gigawatts of power demand, and completion expected by the end of 2028.",
-     "s": 22.3,
-     "e": 40.67
+     "t": "India has about 135 GW of advanced TOPCon module capacity, but its cell production is only about 23.7 GW, with around 3.7 GW of cells available in the open market for use in modules, according to the Renewable Energy Manufacturers Association of India.",
+     "s": 19.74,
+     "e": 38.6
     },
     {
-     "t": "Attorney General Kris Mayes said the vote showed willful disregard of public concerns; the decision is final unless appealed within 15 days to the Board of Supervisors.",
-     "s": 40.67,
-     "e": 52.48
-    }
-   ]
-  },
-  {
-   "title": "Feeling Flat and Too Serious on Keto After 50",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-feeling-flat-and-too-serious-on-keto-after-50.mp3",
-   "size_bytes": 991230,
-   "sentences": [
-    {
-     "t": "Feeling Flat and Too Serious on Keto After 50",
-     "s": 0.0,
-     "e": 3.64
-    },
-    {
-     "t": "Feeling emotionally flat six to eight weeks into carnivore or strict keto is usually not the diet itself, the article says; the four common causes named are eating too little, too little salt, poor sleep, or a thyroid or hormone shift that arrived at the same time.",
-     "s": 3.64,
-     "e": 22.65
-    },
-    {
-     "t": "Most people on carnivore are given a protein target of roughly 0.8 to 1.0 grams per pound of goal weight, spread as 30 to 40 grams per meal, and most land around 3 to 5 grams of sodium a day; the suggested fix is protein on a schedule for a week or two rather than forcing food.",
-     "s": 22.65,
-     "e": 45.71
-    },
-    {
-     "t": "The article advises seeing a doctor promptly for low mood lasting two weeks or more, loss of interest, or any thoughts of self-harm, and notes low-carb eating can nudge thyroid lab values without that being thyroid disease.",
-     "s": 45.71,
-     "e": 60.68
-    }
-   ]
-  },
-  {
-   "title": "2 men face charges in connection with Buddy the elk's killing",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-2-men-face-charges-in-connection-with-buddy-the-elk-s-killing.mp3",
-   "size_bytes": 786942,
-   "sentences": [
-    {
-     "t": "2 men face charges in connection with Buddy the elk's killing",
-     "s": 0.0,
-     "e": 4.29
-    },
-    {
-     "t": "The Arizona Game and Fish Department filed a criminal complaint in Payson Justice Court on December 2 over the killing of Buddy the elk within Payson town limits; Cody Lopez faced five charges and Damon Malone faced one charge.",
-     "s": 4.29,
-     "e": 19.48
-    },
-    {
-     "t": "The complaint states the men were in a white 2020 Ford pickup when the incident took place on November 23 at 1 a.m. along McKamey Street; Lopez's charges include taking wildlife before daylight, discharging a weapon within a quarter-mile of a home, and taking wildlife while trespassing.",
-     "s": 19.48,
-     "e": 37.79
-    },
-    {
-     "t": "Both men are 31 and were expected in court on December 30; Buddy had roamed Payson neighborhoods and slept in front yards for nearly a decade.",
-     "s": 37.79,
-     "e": 47.92
-    }
-   ]
-  },
-  {
-   "title": "Council plans to borrow money to buy £26m solar farm",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-council-plans-to-borrow-money-to-buy-26m-solar-farm.mp3",
-   "size_bytes": 639102,
-   "sentences": [
-    {
-     "t": "Council plans to borrow money to buy £26m solar farm",
-     "s": 0.0,
-     "e": 4.35
-    },
-    {
-     "t": "West Suffolk Council will discuss buying an almost 71-acre (29-hectare) solar farm outside its boundaries, borrowing £26.1 million to do so.",
-     "s": 4.35,
-     "e": 13.47
-    },
-    {
-     "t": "Council papers say the farm could generate nearly 32 gigawatt-hours a year, has a grid connection, and construction is due to start next year ahead of switch-on in spring 2028.",
-     "s": 13.47,
-     "e": 26.51
-    },
-    {
-     "t": "Once running it is expected to run for 40 years and generate £600,000 a year after the council's borrowing bill; the opportunity was brought forward by Greenheath Ltd.",
-     "s": 26.51,
-     "e": 38.68
-    }
-   ]
-  },
-  {
-   "title": "Former Studley Grange landfill site could become solar farm",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-13-former-studley-grange-landfill-site-could-become-solar-farm.mp3",
-   "size_bytes": 719742,
-   "sentences": [
-    {
-     "t": "Former Studley Grange landfill site could become solar farm",
-     "s": 0.0,
-     "e": 3.86
-    },
-    {
-     "t": "Waste firm Biffa hopes to turn 6.5 hectares of the former Studley Grange landfill site, between Royal Wootton Bassett and Swindon, into a 2.2-megawatt solar farm with thousands of solar panels.",
-     "s": 3.86,
-     "e": 17.15
-    },
-    {
-     "t": "Planning officers said using previously developed landfill for renewable energy carries significant benefits, and the site already has a grid connection used for electricity from landfill gas.",
-     "s": 17.15,
-     "e": 28.72
-    },
-    {
-     "t": "Concerns raised include impact on the Wilts and Berks Canal and the neglected Grade II-listed Studley Grange farmhouse; revised plans include a native hedgerow to screen the development from the canal, and officers recommended approval.",
-     "s": 28.72,
-     "e": 43.72
+     "t": "The association, representing solar module manufacturers that do not make cells, sought an extension for using imported solar cells in Indian-made solar panels until December 31, 2027.",
+     "s": 38.6,
+     "e": 50.44
     }
    ]
   }
