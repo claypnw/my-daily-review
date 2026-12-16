@@ -8,8 +8,8 @@
 <title>My Daily Review</title>
 <style>
   * { box-sizing: border-box; }
-  body { margin:0; background:#f3efe4; color:#111; font-family: Georgia, 'Times New Roman', Times, serif; font-size:17px; line-height:1.5; }
-  .paper { max-width:1380px; margin:0 auto; background:#fffdf5; padding:28px 38px 40px; box-shadow:0 0 0 1px #d8d2c0, 0 4px 24px rgba(0,0,0,.08); }
+  body { margin:0; background:#f3efe4; color:#111; font-family: Arial, Helvetica, sans-serif; font-size:17px; line-height:1.5; }
+  .paper { max-width:none; margin:0 auto; background:#fffdf5; padding:28px 38px 40px; box-shadow:0 0 0 1px #d8d2c0, 0 4px 24px rgba(0,0,0,.08); }
   /* Masthead */
   .masthead { text-align:center; padding:10px 0 0; }
   .masthead .kicker { font-family: Arial, Helvetica, sans-serif; font-size:11px; letter-spacing:.28em; text-transform:uppercase; color:#444; margin:0 0 8px; }
@@ -25,7 +25,7 @@
   /* Sections */
   section { margin-top:26px; }
   .section-head { border-top:3px solid #111; border-bottom:1px solid #999; padding:8px 0 7px; margin-bottom:14px; display:flex; align-items:baseline; justify-content:space-between; gap:18px; }
-  h2 { font-size:30px; line-height:1.15; margin:0; font-weight:700; letter-spacing:.01em; }
+  h2 { font-family: Georgia, 'Times New Roman', Times, serif; font-size:30px; line-height:1.15; margin:0; font-weight:700; letter-spacing:.01em; }
   .subnote { font-family: Arial, Helvetica, sans-serif; font-size:12.5px; color:#555; margin:0; white-space:nowrap; }
   .subhead-wrap { border-top:1px solid #111; margin:18px 0 10px; padding-top:8px; }
   h3.subhead { font-size:22px; margin:0 0 2px; }
@@ -73,8 +73,7 @@
 </style><style>
   /* THE HELP TAB (the standing drawing): the one Band-Aid mark of
      help — tan plaster, brown edge, dotted, turned -20 degrees,
-     with the word help written on the bandage itself. The whole
-     bandage is the button: a tap anywhere on it opens help. */
+     pale pad, over the words in the dark chip. */
   .mh-help-tab{
     position:fixed;right:0;top:36%;width:44px;z-index:45;
     text-align:center;text-decoration:none;
@@ -87,15 +86,24 @@
     background-size:8px 8px;background-position:center;
     transform:rotate(-20deg);box-shadow:0 1px 3px rgba(0,0,0,.55);
   }
-  .mh-help-onband{
-    display:block;position:absolute;left:50%;top:50%;
-    transform:translate(-50%,-52%);
-    font-size:10px;font-weight:bold;letter-spacing:.3px;line-height:1;
-    color:#4a2a0e;white-space:nowrap;
+  .mh-help-pad{
+    display:block;position:absolute;left:50%;top:50%;width:13px;height:10px;
+    margin:-5px 0 0 -7px;background:#f0d7ae;border-radius:2px;
+  }
+  .mh-help-words{
+    display:block;margin-top:7px;padding:3px 1px;font-size:12.5px;line-height:1.25;
+    color:#ffe9b0;background:#2e2013;border:1px solid #6b5320;border-radius:7px;
+  }
+  .mh-help-footlink{display:none}
+  @media (max-width:784px){
+    .mh-help-tab{display:none}
+    .mh-help-footlink{
+      display:block;text-align:center;font-size:16px;color:#ffe9b0;margin:12px 0 2px;
+    }
   }
 </style>
 </head><body>
-  <a class="mh-help-tab" href="help-dailyreview.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
+  <a class="mh-help-tab" href="help-dailyreview.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-pad"></span></span><span class="mh-help-words">help</span></a>
 
 <a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
 <div class="paper">
@@ -475,4 +483,5 @@ window.__startPlayer = function () {
 })();
 </script>
 
+  <a class="mh-help-footlink" href="help-dailyreview.html">help</a>
 </body></html>
