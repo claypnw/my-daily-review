@@ -1,67 +1,80 @@
 {
- "date_iso": "2026-12-15",
- "date_long": "Tuesday, December 15, 2026",
- "window": "December 12 – December 15, 2026",
- "dateline": "Tuesday, December 15, 2026 — the day's news on the subjects on Clay's list. Stories are from December 12 to December 15, 2026, from the named source list, and each story is carried once across the four days.",
- "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Tuesday, December 15, 2026, for the four days December 12 – December 15, 2026, with each story carried once across those days.",
+ "date_iso": "2026-12-16",
+ "date_long": "Wednesday, December 16, 2026",
+ "window": "December 13 – December 16, 2026",
+ "dateline": "Wednesday, December 16, 2026 — the day's news on the subjects on Clay's list. Stories are from December 13 to December 16, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Wednesday, December 16, 2026, for the four days December 13 – December 16, 2026, with each story carried once across those days.",
  "sections": [
   {
    "name": "New breakthroughs in AI and its uses",
-   "note": "Up to 5 stories. 4 found today.",
+   "note": "Up to 5 stories. 5 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 12 – December 15, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
    "stories": [
     {
-     "headline": "Cyberattacks are ravaging the world. And AI is just getting started",
-     "url": "https://www.cnn.com/2026/12/13/tech/global-cyberattacks-ai-intl-hnk?cid=external-feeds_iluminar_meta",
-     "source": "CNN",
-     "date": "December 13, 2026",
+     "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+     "url": "https://h8sr.leapzone.top/news/articles/cq1436k00yvlo",
+     "source": "BBC News",
+     "date": "December 15, 2026",
      "bullets": [
-      "A surge in cyberattacks has disrupted government services and major companies worldwide, prompting calls for a new global body to fight a threat supercharged by AI.",
-      "Analysts say AI lowers the barrier to launching attacks and lets malicious actors find and exploit security weaknesses faster, with Canada's prime minister calling it a constant, escalating battle accelerated by AI.",
-      "In the US, a suspected AI-involved hack took at least nine states' unemployment insurance systems offline, and Australia's largest supermarket chain halted online shopping after hacks exposed 14 million customer records."
+      "Anthropic co-founder Jack Clark told a London conference the singularity \"basically think started this summer,\" citing recent AI-enabled mathematical breakthroughs as evidence.",
+      "Clark pointed to a mathematician's claimed use of Claude to solve the Riemann hypothesis, unsolved for 170 years, and said similar discoveries would sweep through the sciences.",
+      "Experts were sceptical: Gina Neff called the term science fiction and Stephanie Hare said AI is far from surpassing humans in all tasks; recursive self-improvement has not yet happened."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-cyberattacks-are-ravaging-the-world-and-ai-is-just-getting-started.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-point-at-which-humans-can-no-longer-keep-pace-with-ai-has-begun-anthropic-says.mp3",
      "num": 1
     },
     {
-     "headline": "AI giants urged to deliver cyber-attacks 'solution' as world leaders arrive for G20",
-     "url": "https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks",
-     "source": "The Guardian",
-     "date": "December 14, 2026",
+     "headline": "AI could help prevent rheumatoid arthritis before the pain begins",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
+     "source": "ScienceDaily",
+     "date": "December 15, 2026",
      "bullets": [
-      "Leaders of Australia, Canada, Germany and Mexico met the chief executives of OpenAI, Anthropic and Google in Miami and called on them to help governments resist cyber-attacks supercharged by frontier AI models.",
-      "Australian Prime Minister Anthony Albanese, whose country faced at least 20 cyber-attacks on major businesses and a government department in the past week, told the companies they must be a solution, not an accelerant.",
-      "Albanese said humans must remain in control of artificial intelligence, while summit host Donald Trump has repeatedly rejected calls to impose regulations or guardrails on AI development."
+      "University of Colorado Anschutz researchers say rheumatoid arthritis develops biologically years before joint pain, leaving hidden immune-system clues.",
+      "AI and machine learning could combine genetics, blood proteins, immune cells, microbiome and environmental data to predict who is most likely to develop the disease.",
+      "There is no reliable prevention yet, but earlier identification could let doctors intervene before permanent joint damage."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-ai-giants-urged-to-deliver-cyber-attacks-solution-as-world-leaders-arrive-for-g2.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-could-help-prevent-rheumatoid-arthritis-before-the-pain-begins.mp3",
      "num": 2
     },
     {
-     "headline": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be 'challenge'",
-     "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
-     "source": "The Guardian",
-     "date": "December 14, 2026",
+     "headline": "Scientists give robots glowing skin that lights up with every move",
+     "url": "https://sciencedaily.com/releases/2026/12/261211205618.htm",
+     "source": "ScienceDaily",
+     "date": "December 15, 2026",
      "bullets": [
-      "British Prime Minister Andy Burnham began a push at the G20 summit in Miami to convince world leaders to sign up to global AI safety standards, admitting it will be a challenge to get the US and China to agree.",
-      "Burnham hopes to finalise a deal, nicknamed the Manchester Compact, when the UK hosts the G20 next year, with principles including keeping AI under human control, preventing its use by bad actors and reporting breaches at once.",
-      "Burnham warned the world could be months, possibly weeks, away from a dangerous AI incident, and said a loss of public trust from a catastrophic event could risk the gains AI can make for humanity."
+      "DGIST researchers built tubular mechanoluminescent fibers — zinc sulfide particles in flexible polymer inside a silicone tube — that glow green when stretched, bent or pressed.",
+      "The fibers stretched to over 200% of their length and kept emitting light after more than 1,000 stretch cycles; meshed over a soft robot, they showed its movement with no battery or separate sensors.",
+      "The team aims to extend the work to wearable devices and artificial skin for human-robot interaction."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-burnham-begins-push-for-g20-deal-on-ai-but-says-getting-us-and-china-onboard-wil.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-scientists-give-robots-glowing-skin-that-lights-up-with-every-move.mp3",
      "num": 3
     },
     {
-     "headline": "IKEA, Kodiak AI launch driverless trucking service",
-     "url": "https://www.usatoday.com/story/money/2026/12/14/self-driving-trucks-hit-the-road-in-texas/93228227007/",
+     "headline": "Apple delays AI watch listening features indefinitely",
+     "url": "https://www.usatoday.com/story/tech/news/2026/12/14/apple-watch-ai-features-delayed/93234335007/",
      "source": "USA Today",
      "date": "December 14, 2026",
      "bullets": [
-      "IKEA has partnered with Kodiak AI to roll out commercial driverless highway trucking, with the first route completed on December 5 hauling furniture from Dallas to Houston on Interstate 45.",
-      "Five trucks are on the road so far, moving in one direction between the two Texas cities, and Kodiak aims to expand by early next year; its trucks are trained on an in-house neural network called GigaFusionNet using camera, light-detection and radar data.",
-      "Kodiak founder Don Burnette said driverless trucks could lower shipping costs and improve road safety, while Teamsters unions have raised concerns about job displacement and safety standards."
+      "Apple delayed Siri Recap (listens during the day and creates AI summaries of conversations) and Live Rewind, due in the watchOS 27.3 update released Monday, Dec. 14, saying it needs to refine them and address feedback.",
+      "Bloomberg reported the delay amid privacy controversy, with legal experts saying the listening features could test eavesdropping laws.",
+      "Both features remain in developer and public betas for Apple Watch Series 12 / Ultra 4; rival AI listening wearables from Amazon and Meta are already on the market."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-ikea-kodiak-ai-launch-driverless-trucking-service.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-apple-delays-ai-watch-listening-features-indefinitely.mp3",
      "num": 4
+    },
+    {
+     "headline": "ChatGPT will suspend teen accounts if violence mentioned",
+     "url": "https://www.usatoday.com/story/tech/tips/2026/12/14/chatgpt-violent-conversations-warnings-account-suspensions/93229673007/",
+     "source": "USA Today",
+     "date": "December 14, 2026",
+     "bullets": [
+      "Under new safeguards, ChatGPT shows in-chat warnings when users appear fixated on violence and may suspend accounts for 24 hours if the behaviour continues; parents with linked teen accounts are notified.",
+      "OpenAI said specialised classifiers flag violent conversations, and estimated 60% of accounts previously sent for expert review would have drawn a warning or pause under the new rules.",
+      "The change comes amid wrongful-death lawsuits over teen chatbot use; Pew data cited says 68% of 15- to 17-year-olds used AI chatbots as of December 2025."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-chatgpt-will-suspend-teen-accounts-if-violence-mentioned.mp3",
+     "num": 5
     }
    ],
    "subsections": []
@@ -70,696 +83,616 @@
    "name": "What impact AI is having on the economy",
    "note": "Up to 5 stories. 4 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 12 – December 15, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
    "stories": [
     {
-     "headline": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-     "url": "https://www.reuters.com/world/china/nvidia-halts-china-shipments-ai-chips-that-comply-with-us-export-rules-sources-2026-12-15/",
+     "headline": "New York Times signs expanded AI content deal with Google",
+     "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/",
      "source": "Reuters",
      "date": "December 15, 2026",
      "bullets": [
-      "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, a major reversal of its long-held strategy of maximising sales to China, two people familiar with the matter said.",
-      "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, and Nvidia also cancelled planned December small-scale shipments of its newly developed RTX Pro 5500.",
-      "Revenue from customers headquartered in China and Hong Kong rose to $11.05 billion in the quarter ended October 25, 2026, from $2.97 billion a year earlier, according to Nvidia's financial results."
+      "The New York Times said Tuesday it would allow Google to use its content in Google's AI products and services under an expanded licensing agreement.",
+      "The Times called the deal consistent with its strategy of partnerships that \"recognize the value of our journalism\"; Google said it had partnered with 400+ publishers, including CNN and Axios, for its News AI pilot.",
+      "The deal comes as publishers step up legal efforts over unauthorised AI training use — the Times recently sued SpaceX subsidiary SpaceXSI over alleged misuse of its articles to train Grok."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-source.mp3",
-     "num": 5
-    },
-    {
-     "headline": "Global investors stay bullish in December despite AI fears, BofA survey shows",
-     "url": "https://www.reuters.com/business/global-investors-stay-bullish-december-despite-ai-fears-bofa-survey-shows-2026-12-15/",
-     "source": "Reuters",
-     "date": "December 15, 2026",
-     "bullets": [
-      "Global investors stayed bullish in December, with expectations of a soft economic landing rising to 59% and equity allocations increasing despite concerns about an AI bubble and credit risks linked to AI hyperscalers, Bank of America's fund manager survey showed.",
-      "The two biggest tail risks investors named were both AI-related: an AI bubble forming, cited by 35%, and an AI hyperscaler credit event, cited by 34%.",
-      "The survey of 161 participants with $464 billion in assets under management, conducted December 4-10, found cash holdings fell to 3.5% and just 14% said companies should increase capital spending, the lowest since April 2020."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-global-investors-stay-bullish-in-december-despite-ai-fears-bofa-survey-shows.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-new-york-times-signs-expanded-ai-content-deal-with-google.mp3",
      "num": 6
     },
     {
-     "headline": "US economy faces 'a new kind of fragility' as cyber risks grow, Fed official warns",
-     "url": "https://www.cnn.com/2026/12/15/economy/cyber-threat-economy-fed-warning?cid=external-feeds_iluminar_meta",
-     "source": "CNN",
+     "headline": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+     "url": "https://apprise.news/article/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady-dd6fee093f3d",
+     "source": "Associated Press",
      "date": "December 15, 2026",
      "bullets": [
-      "Richmond Fed President Tom Barkin told CNN that technological dependence creates a new kind of fragility for the US economy, after weeks of tech outages, AI-powered cyberattacks and encryption fears.",
-      "Barkin said AI is undeniably having an inflationary impact in the short term, as huge demand for investment overwhelms the supply of materials, with prices for computers and peripherals up 10.5% from a year earlier in November.",
-      "He said the data center boom is crowding out other construction, drawing materials and labor such as electricians and welders, while in the medium term AI could bring deflationary forces that lower the cost of living."
+      "Stocks added to recent losses Tuesday amid worries about AI profits, inflation and interest rates: S&P 500 fell 1.3% (91.12 points to 6,893.46), Dow fell 1.6%, Nasdaq fell 0.9% and is now in the red for the year.",
+      "Nvidia fell 3.6% and has lost half its market value since its October high, while Oracle surged 9.9% on earnings and Cloudflare jumped on an $8.6 billion AI deal.",
+      "AP said markets are trying to judge whether future AI profits can justify high valuations and costly AI infrastructure investment, against an economy squeezed by still-hot inflation."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-us-economy-faces-a-new-kind-of-fragility-as-cyber-risks-grow-fed-official-warns.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady.mp3",
      "num": 7
     },
     {
-     "headline": "AI Bust Threat Gets Xi's Attention as China Faces Off Against US",
-     "url": "https://www.bloomberg.com/news/articles/2026-12-13/ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us",
-     "source": "Bloomberg",
-     "date": "December 13, 2026",
+     "headline": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+     "url": "https://www.wsj.com/business/earnings/oracle-reports-surging-cloud-growth-completes-texas-data-center-87684998",
+     "source": "The Wall Street Journal",
+     "date": "December 15, 2026",
      "bullets": [
-      "China's leadership has sounded a string of warnings about an AI investment bust, driven by worry that a sharp pullback in American spending could hurt Chinese exports and markets, Bloomberg reported.",
-      "Bloomberg said $1.7 trillion in market value was wiped out between June and November for companies listed on three Chinese tech-focused indexes, and that idle data centre capacity is concentrated in centres built by local government financing platforms with lower-end chips.",
-      "Bloomberg Intelligence estimates China's leading internet firms are on track to spend more than $343 billion on AI infrastructure through 2030, against a Goldman Sachs forecast of $1.2 trillion of spending by large US cloud companies next year alone."
+      "Oracle's cloud revenue rose 80% to $14.33 billion, lifting total revenue 38% to $22.09 billion, beating the $21.32 billion analysts expected; adjusted EPS was $2.04 vs. $1.89 expected.",
+      "Oracle completed its gigawatt-scale Abilene, Texas data center ahead of schedule, said its investment plans through fiscal 2030 are fully funded, and reported remaining performance obligations of $638 billion.",
+      "Quarterly free cash flow was negative $24.4 billion on accelerated AI data-center spending, and Oracle raised $20 billion in debt and equity during the quarter."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oracle-reports-surging-cloud-growth-completes-texas-data-center.mp3",
      "num": 8
-    }
-   ],
-   "subsections": []
-  },
-  {
-   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
-   "note": "Up to 5 stories.",
-   "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 12 – December 15, 2026.",
-   "stories": [],
-   "subsections": []
-  },
-  {
-   "name": "Carnivore",
-   "note": "Up to 5 stories. 1 found today.",
-   "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 12 – December 15, 2026.",
-   "stories": [
+    },
     {
-     "headline": "The Last 10 Pounds on Carnivore After 50",
-     "url": "https://carnivoreweekly.com/blog/2026-12-14-last-10-pounds-carnivore-after-50.html",
-     "source": "Carnivore Weekly",
-     "date": "December 14, 2026",
+     "headline": "US stock futures rise as AI trade recovers; data on tap",
+     "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+     "source": "Reuters",
+     "date": "December 16, 2026",
      "bullets": [
-      "The last 10 pounds after 50 moves slowest because a smaller body burns less every day, Carnivore Weekly says: every 10 pounds lost drops daily burn by about 60 calories for a lightly active woman, so the same plate sits much closer to maintenance.",
-      "Protein stays at 0.8 to 1.0 grams per pound of goal weight, split into 30 to 40 gram servings; fat is the lever to trim first, starting with added butter, tallow and cream, and protein should never be cut to fix a stall.",
-      "The stall protocol runs in order: confirm 3 to 4 weeks with no scale or tape movement, check sleep, stress and salt (3 to 5 grams of sodium a day), run a 7-day food audit, recalculate at current weight, then try a 2-week dairy break or a maintenance break, expecting 0.5 to 1 pound a week."
+      "U.S. stock futures rose Wednesday as AI stocks drew investors back after Tuesday's pullback: at 05:20 ET, S&P 500 E-minis +0.55%, Nasdaq 100 E-minis +0.96%, Dow E-minis +0.15%.",
+      "Chips bounced back — Nvidia +1.6%, Intel +2.5%, Micron +3.1% — though Nvidia had on Tuesday lost half its gains since its October record close, amid broader concerns over AI financing and returns.",
+      "AI financing concerns resurfaced after Nvidia-backed Nscale paused construction of a data center meant to supply Anthropic, citing a funding crunch; markets awaited retail sales and Fed-path data."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-the-last-10-pounds-on-carnivore-after-50.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-us-stock-futures-rise-as-ai-trade-recovers-data-on-tap.mp3",
      "num": 9
     }
    ],
    "subsections": []
   },
   {
-   "name": "Keto",
-   "note": "Up to 5 stories. 4 found today.",
+   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
+   "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 12 – December 15, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
    "stories": [
     {
-     "headline": "Keto diet quiets immune cells thought to fuel age-related inflammation",
-     "url": "https://medicalxpress.com/news/2026-12-keto-diet-quiets-immune-cells.html",
-     "source": "Medical Xpress",
-     "date": "December 14, 2026",
-     "bullets": [
-      "A UC Davis-led study published in the Journal of Neuroinflammation found a ketogenic diet turned down gene activity in blood myeloid cells that drive age-related inflammation, with a similar pattern in 20 healthy adults and in mice fed keto for eight weeks or less.",
-      "The diet also lowered activity of two genes linked to Alzheimer's and Parkinson's diseases, which corresponding author Gino Cortopassi called the first diet shown to lower both in the blood.",
-      "The findings are early: the team measured changes in gene activity, not inflammation itself, and Cortopassi said human data are not strong enough to say keto diets slow aging or cut age-related disease risk without much larger clinical trials."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-keto-diet-quiets-immune-cells-thought-to-fuel-age-related-inflammation.mp3",
-     "num": 10
-    },
-    {
-     "headline": "Sheet pan kebab with tahini sauce",
-     "url": "https://www.dietdoctor.com/recipes/sheet-pan-kebab-with-tahini-sauce",
-     "source": "Diet Doctor",
-     "date": "December 14, 2026",
-     "bullets": [
-      "Diet Doctor's low carb sheet pan kebab presses warmly spiced ground beef or lamb onto a baking sheet instead of shaping individual skewers, baking it at 425°F (220°C) for 15 to 20 minutes to at least 160°F (71°C).",
-      "The kebab is served with a silky lemony tahini sauce whisked from tahini, lemon juice, garlic and cold water, plus a refreshing cucumber, tomato and red onion salad.",
-      "The meat mixture and tahini sauce can both be made up to 24 hours ahead; cooked kebab keeps 3 to 4 days in the refrigerator and freezes for up to 3 months."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-sheet-pan-kebab-with-tahini-sauce.mp3",
-     "num": 11
-    },
-    {
-     "headline": "Keto Alabama chicken with white BBQ sauce",
-     "url": "https://www.dietdoctor.com/recipes/keto-alabama-chicken",
-     "source": "Diet Doctor",
-     "date": "December 14, 2026",
-     "bullets": [
-      "Juicy oven-roasted chicken legs with crispy skin, smoked paprika and garlic are served with a creamy, tangy Alabama white BBQ sauce made from mayonnaise, vinegar, Dijon mustard and horseradish instead of a tomato-based sauce.",
-      "The chicken roasts at 400°F (200°C) for 40 to 50 minutes until the skin is crispy and the thickest part reaches at least 165°F (74°C), then rests 5 to 10 minutes.",
-      "A fresh lettuce, cherry tomato and cucumber salad completes the keto meal for four; the sauce can be made a day ahead and leftovers keep 3 to 4 days in the refrigerator."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-keto-alabama-chicken-with-white-bbq-sauce.mp3",
-     "num": 12
-    },
-    {
-     "headline": "Air fryer sardines with garlic-dill sauce",
-     "url": "https://www.dietdoctor.com/recipes/air-fryer-sardines-with-garlic-dill-sauce",
-     "source": "Diet Doctor",
+     "headline": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
+     "url": "https://www.energyconnects.com/news/utilities/2026/december/ai-data-center-tax-pushed-by-progressive-moderate-democrats/",
+     "source": "Bloomberg",
      "date": "December 15, 2026",
      "bullets": [
-      "Crispy sardines seasoned with garlic and paprika are served with a creamy garlic-dill sauce, peppery arugula and fresh lemon in this Mediterranean-inspired keto meal, rich in protein and omega-3 fatty acids, Diet Doctor says.",
-      "For extra crispy skin, pat the fish thoroughly dry and arrange it in a single layer with space for hot air to circulate; canned sardines in olive oil can be used instead, air fried at 400°F (200°C) for 3 to 5 minutes.",
-      "Leftovers are best eaten fresh while the skin is crispy, keep up to 2 days in the refrigerator, and reheat in the air fryer at 350°F (175°C); the garlic-dill sauce can also be made with sour cream or crème fraîche."
+      "Democratic Senators Elizabeth Warren and Lisa Blunt Rochester and Rep. Brad Schneider introduced legislation Tuesday to tax large AI data centers at $0.10/kWh at ≥20 MW peak use and $0.20/kWh above 500 MW, with sub-20 MW and university/government/tribal centers exempt.",
+      "The Yale Budget Lab estimates the tax would raise more than $440 billion over 10 years; sponsors say it addresses layoffs, rising electricity bills, and inequality driven by data centers — costs that fall on states hosting them.",
+      "Warren (Senate Finance) and Schneider (House Ways & Means / New Democrat Coalition chair) give the bill a path in the incoming Democratic Congress, though a Trump veto is possible."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-air-fryer-sardines-with-garlic-dill-sauce.mp3",
-     "num": 13
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-data-center-tax-pushed-by-progressive-moderate-democrats.mp3",
+     "num": 10
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Carnivore",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
+   "stories": [
+    {
+     "headline": "Steak with blue cheese sauce and roasted cabbage",
+     "url": "https://www.dietdoctor.com/recipes/steak-with-blue-cheese-sauce",
+     "source": "Diet Doctor",
+     "date": "December 14, 2026",
+     "bullets": [
+      "Juicy, pan-seared steak bites topped with a rich, creamy blue cheese sauce, served with oven-roasted cabbage wedges — described by Diet Doctor as a satisfying low-carb dinner with classic steakhouse flavors.",
+      "Steak (ribeye and sirloin recommended) is seared 2–4 minutes per side, rested 5–10 minutes, and sliced against the grain; the sauce is butter, garlic, heavy cream, and melted blue cheese simmered gently without boiling.",
+      "Cabbage wedges are roasted at 425°F (220°C) for 25–30 minutes; leftovers keep 3–4 days refrigerated, stored separately."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-steak-with-blue-cheese-sauce-and-roasted-cabbage.mp3",
+     "num": 11
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Keto",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
+   "stories": [
+    {
+     "headline": "Salmon medallions with creamy broccoli purée",
+     "url": "https://www.dietdoctor.com/recipes/salmon-medallions-with-broccoli-puree",
+     "source": "Diet Doctor",
+     "date": "December 14, 2026",
+     "bullets": [
+      "Tender, pan-seared salmon medallions basted with fragrant garlic butter, served with a silky broccoli purée — described by Diet Doctor as an elegant low-carb dinner.",
+      "Skin helps the medallions hold their shape; preferred internal temperature is 125–130°F (52–54°C) for moist texture, with the USDA recommendation of 145°F (63°C) noted.",
+      "The purée blends very tender, well-drained broccoli with butter and cream cheese; it can be made up to 3 days ahead, and cauliflower is offered as an alternative."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-salmon-medallions-with-creamy-broccoli-pur-e.mp3",
+     "num": 12
     }
    ],
    "subsections": []
   },
   {
    "name": "Payson, AZ",
-   "note": "Up to 5 stories.",
+   "note": "Up to 5 stories. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 12 – December 15, 2026.",
-   "stories": [],
+   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
+   "stories": [
+    {
+     "headline": "Payson schools will launch system to track students on buses",
+     "url": "https://mountainbearhomes.com/news/payson-schools-will-launch-system-to-track-students-on-buses/",
+     "source": "Payson Roundup",
+     "date": "December 13, 2026",
+     "bullets": [
+      "The Payson Unified School District will spend $80,000 on a new system to track students as they board and exit school buses.",
+      "The system is intended as an added layer of security and to help administrators better manage bus routes."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-payson-schools-will-launch-system-to-track-students-on-buses.mp3",
+     "num": 13
+    },
+    {
+     "headline": "Arizona boys high school basketball rankings, 6A through 1A, Dec. 14",
+     "url": "https://www.azcentral.com/story/sports/high-school/2026/12/14/arizona-hs-boys-basketball-rankings-dec-14-2026/93235243007/",
+     "source": "The Arizona Republic",
+     "date": "December 14, 2026",
+     "bullets": [
+      "The Arizona Republic's updated AIA boys basketball rankings as of Dec. 14, 2026, based on AIA365.com records, list Payson at No. 10 in the 3A Conference.",
+      "Payson's record in the 3A list is 5-3; Chinle (8-0) is No. 1 in 3A."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-arizona-boys-high-school-basketball-rankings-6a-through-1a-dec-14.mp3",
+     "num": 14
+    }
+   ],
    "subsections": []
   },
   {
    "name": "Solar",
-   "note": "Up to 5 stories, with subsections Panels and Battery. 4 found today.",
+   "note": "Up to 5 stories, with subsections Panels and Battery. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 12 – December 15, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
    "stories": [
     {
-     "headline": "EU solar installations plateau in 2026 after decade of expansion, group says",
-     "url": "https://www.reuters.com/business/energy/eu-solar-installations-plateau-2026-after-decade-expansion-group-says-2026-12-15/",
-     "source": "Reuters",
+     "headline": "Oxfordshire solar farm could power 12,000 homes after approval",
+     "url": "https://www.everywherenews.net/news/articles/cwn703gzy7ygo",
+     "source": "BBC News",
      "date": "December 15, 2026",
      "bullets": [
-      "Solar installations in the European Union plateaued at nearly 70 gigawatts in 2026 after a decade of rapid expansion, industry association SolarPower Europe said on Tuesday, Reuters reported.",
-      "A record 69.2 GW of solar capacity was installed in the EU in 2026, just 0.1% more than the previous year, and solar accounted for 15% of the EU's electricity generation, the group noted.",
-      "SolarPower Europe projects total EU solar capacity will miss the bloc's 2030 target of 750 GW by 5% and sees annual installations falling to around 60 GW in 2027; its CEO said Europe's power system needs more storage, more flexibility and faster electrification to make full use of solar."
+      "Plans to build Witney Solar Farm, between Curbridge and Brize Norton, have been approved; developers say it could provide about 30MW of power, enough for about 12,000 homes, once operational.",
+      "Approval came after a delay: nearby wedding venue Caswell House feared \"catastrophic\" contamination of its sole drinking-water spring, in part from a planned battery energy storage system near the spring.",
+      "In updated plans, developer AMPYR Solar Europe removed the battery storage system and added a 50m (164ft) buffer between the solar panels and the spring; planning officers cited renewable-energy, energy-security and net-zero benefits."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-eu-solar-installations-plateau-in-2026-after-decade-of-expansion-group-says.mp3",
-     "num": 14
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oxfordshire-solar-farm-could-power-12-000-homes-after-approval.mp3",
+     "num": 15
     }
    ],
    "subsections": [
     {
      "name": "Panels",
-     "note": "Up to 5 stories. 2 found today.",
-     "nonews": "No real news found for this subsection in the named sources for December 12 – December 15, 2026.",
-     "stories": [
-      {
-       "headline": "Solar farm campaigner to carry panel in protest",
-       "url": "https://now.solar/2026/12/15/solar-farm-campaigner-to-carry-panel-in-protest-bbc/",
-       "source": "BBC News",
-       "date": "December 15, 2026",
-       "bullets": [
-        "A solar farm campaigner is set to carry a four stone (25kg) solar panel 15 miles in January in opposition to the Whitestone Net Zero development planned near Conisbrough, South Yorkshire, BBC News reported.",
-        "The panels are expected to cover 1,707 acres (691 hectares) across three sites between Doncaster and Rotherham, and the firm previously said the farm could produce up to 750MW, enough to power up to 250,000 homes; the scheme was cut by 37% after consultation from an original 3,500 acres.",
-        "Jonathan Holdsworth, 49, who trains and breeds working dogs in the countryside, fears the development could destroy his business; Whitestone said existing public rights of way will be kept, 14.5km of new paths created, and the project would provide 538 local jobs."
-       ],
-       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-solar-farm-campaigner-to-carry-panel-in-protest.mp3",
-       "num": 15
-      },
-      {
-       "headline": "County Durham solar farm 'could impact archaeological remains'",
-       "url": "https://now.solar/2026/12/14/county-durham-solar-farm-could-impact-archaeological-remains-bbc/",
-       "source": "BBC News",
-       "date": "December 13, 2026",
-       "bullets": [
-        "A proposed solar farm covering 33.6 hectares of farmland near Kelloe, County Durham, could prevent future quarrying as well as damage possible archaeological remains, BBC News reported.",
-        "Durham County Council planning officers recommended the ABEI Energy scheme be refused because of its potential impact on Raisby Quarry, fearing it could stop limestone extraction and affect prehistoric remains buried in the rock; councillors were set to decide on Thursday.",
-        "ABEI Energy argues the farm will produce clean energy for 40 years and provide extra income for the landowner; the application drew 30 objections over loss of countryside, wildlife impacts and traffic on narrow rural roads."
-       ],
-       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-county-durham-solar-farm-could-impact-archaeological-remains.mp3",
-       "num": 16
-      }
-     ]
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 13 – December 16, 2026.",
+     "stories": []
     },
     {
      "name": "Battery",
-     "note": "Up to 5 stories. 1 found today.",
-     "nonews": "No real news found for this subsection in the named sources for December 12 – December 15, 2026.",
-     "stories": [
-      {
-       "headline": "Charting the US battery storage build-out",
-       "url": "https://www.reuters.com/commentary/reuters-open-interest/charting-us-battery-storage-build-out-2026-12-15/",
-       "source": "Reuters",
-       "date": "December 15, 2026",
-       "bullets": [
-        "US battery energy storage capacity grew from about 3.2 GW in 2020 to 56.6 GW in 2025, a more than 17-fold increase that made batteries the fastest-growing segment of US energy networks this decade, Reuters reported, citing the Energy Institute.",
-        "Nearly 400 GW of battery storage capacity is in the planning stages across the country, according to Cleanview, with annual additions slated to average close to 100 GW a year for the next three years; Texas alone accounts for about 180 GW of planned projects and California about 80 GW.",
-        "The next wave is focused on system reliability, demand management, congestion relief and support for growing electricity use from AI data centers and electrification, with developers including NextEra Energy, Engie, RWE and EDF committing substantial capital."
-       ],
-       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-charting-the-us-battery-storage-build-out.mp3",
-       "num": 17
-      }
-     ]
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 13 – December 16, 2026.",
+     "stories": []
     }
    ]
   }
  ],
  "tracks": [
   {
-   "title": "Cyberattacks are ravaging the world. And AI is just getting started",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-cyberattacks-are-ravaging-the-world-and-ai-is-just-getting-started.mp3",
-   "size_bytes": 729188,
+   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-point-at-which-humans-can-no-longer-keep-pace-with-ai-has-begun-anthropic-says.mp3",
+   "size_bytes": 709988,
    "sentences": [
     {
-     "t": "Cyberattacks are ravaging the world. And AI is just getting started",
+     "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
      "s": 0.0,
-     "e": 4.87
+     "e": 6.94
     },
     {
-     "t": "A surge in cyberattacks has disrupted government services and major companies worldwide, prompting calls for a new global body to fight a threat supercharged by AI.",
-     "s": 4.87,
-     "e": 16.37
+     "t": "Anthropic co-founder Jack Clark told a London conference the singularity \"basically think started this summer,\" citing recent AI-enabled mathematical breakthroughs as evidence.",
+     "s": 6.94,
+     "e": 17.12
     },
     {
-     "t": "Analysts say AI lowers the barrier to launching attacks and lets malicious actors find and exploit security weaknesses faster, with Canada's prime minister calling it a constant, escalating battle accelerated by AI.",
-     "s": 16.37,
-     "e": 30.53
+     "t": "Clark pointed to a mathematician's claimed use of Claude to solve the Riemann hypothesis, unsolved for 170 years, and said similar discoveries would sweep through the sciences.",
+     "s": 17.12,
+     "e": 29.62
     },
     {
-     "t": "In the US, a suspected AI-involved hack took at least nine states' unemployment insurance systems offline, and Australia's largest supermarket chain halted online shopping after hacks exposed 14 million customer records.",
-     "s": 30.53,
-     "e": 44.24
+     "t": "Experts were sceptical: Gina Neff called the term science fiction and Stephanie Hare said AI is far from surpassing humans in all tasks; recursive self-improvement has not yet happened.",
+     "s": 29.62,
+     "e": 43.04
     }
    ]
   },
   {
-   "title": "AI giants urged to deliver cyber-attacks 'solution' as world leaders arrive for G20",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-ai-giants-urged-to-deliver-cyber-attacks-solution-as-world-leaders-arrive-for-g2.mp3",
-   "size_bytes": 764900,
+   "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-could-help-prevent-rheumatoid-arthritis-before-the-pain-begins.mp3",
+   "size_bytes": 570212,
    "sentences": [
     {
-     "t": "AI giants urged to deliver cyber-attacks 'solution' as world leaders arrive for G20",
+     "t": "AI could help prevent rheumatoid arthritis before the pain begins",
      "s": 0.0,
-     "e": 5.7
+     "e": 4.9
     },
     {
-     "t": "Leaders of Australia, Canada, Germany and Mexico met the chief executives of OpenAI, Anthropic and Google in Miami and called on them to help governments resist cyber-attacks supercharged by frontier AI models.",
-     "s": 5.7,
-     "e": 19.73
+     "t": "University of Colorado Anschutz researchers say rheumatoid arthritis develops biologically years before joint pain, leaving hidden immune-system clues.",
+     "s": 4.9,
+     "e": 13.73
     },
     {
-     "t": "Australian Prime Minister Anthony Albanese, whose country faced at least 20 cyber-attacks on major businesses and a government department in the past week, told the companies they must be a solution, not an accelerant.",
-     "s": 19.73,
-     "e": 34.64
+     "t": "AI and machine learning could combine genetics, blood proteins, immune cells, microbiome and environmental data to predict who is most likely to develop the disease.",
+     "s": 13.73,
+     "e": 25.99
     },
     {
-     "t": "Albanese said humans must remain in control of artificial intelligence, while summit host Donald Trump has repeatedly rejected calls to impose regulations or guardrails on AI development.",
-     "s": 34.64,
-     "e": 46.48
+     "t": "There is no reliable prevention yet, but earlier identification could let doctors intervene before permanent joint damage.",
+     "s": 25.99,
+     "e": 34.32
     }
    ]
   },
   {
-   "title": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be 'challenge'",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-burnham-begins-push-for-g20-deal-on-ai-but-says-getting-us-and-china-onboard-wil.mp3",
-   "size_bytes": 815972,
+   "title": "Scientists give robots glowing skin that lights up with every move",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-scientists-give-robots-glowing-skin-that-lights-up-with-every-move.mp3",
+   "size_bytes": 588260,
    "sentences": [
     {
-     "t": "Burnham begins push for G20 deal on AI but says getting US and China onboard will be 'challenge'",
+     "t": "Scientists give robots glowing skin that lights up with every move",
      "s": 0.0,
-     "e": 6.88
+     "e": 4.48
     },
     {
-     "t": "British Prime Minister Andy Burnham began a push at the G20 summit in Miami to convince world leaders to sign up to global AI safety standards, admitting it will be a challenge to get the US and China to agree.",
-     "s": 6.88,
-     "e": 22.16
+     "t": "DGIST researchers built tubular mechanoluminescent fibers — zinc sulfide particles in flexible polymer inside a silicone tube — that glow green when stretched, bent or pressed.",
+     "s": 4.48,
+     "e": 15.07
     },
     {
-     "t": "Burnham hopes to finalise a deal, nicknamed the Manchester Compact, when the UK hosts the G20 next year, with principles including keeping AI under human control, preventing its use by bad actors and reporting breaches at once.",
-     "s": 22.16,
-     "e": 36.3
+     "t": "The fibers stretched to over 200% of their length and kept emitting light after more than 1,000 stretch cycles; meshed over a soft robot, they showed its movement with no battery or separate sensors.",
+     "s": 15.07,
+     "e": 28.92
     },
     {
-     "t": "Burnham warned the world could be months, possibly weeks, away from a dangerous AI incident, and said a loss of public trust from a catastrophic event could risk the gains AI can make for humanity.",
-     "s": 36.3,
-     "e": 49.68
+     "t": "The team aims to extend the work to wearable devices and artificial skin for human-robot interaction.",
+     "s": 28.92,
+     "e": 35.44
     }
    ]
   },
   {
-   "title": "IKEA, Kodiak AI launch driverless trucking service",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-ikea-kodiak-ai-launch-driverless-trucking-service.mp3",
-   "size_bytes": 782948,
+   "title": "Apple delays AI watch listening features indefinitely",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-apple-delays-ai-watch-listening-features-indefinitely.mp3",
+   "size_bytes": 658148,
    "sentences": [
     {
-     "t": "IKEA, Kodiak AI launch driverless trucking service",
+     "t": "Apple delays AI watch listening features indefinitely",
      "s": 0.0,
-     "e": 3.11
+     "e": 3.1
     },
     {
-     "t": "IKEA has partnered with Kodiak AI to roll out commercial driverless highway trucking, with the first route completed on December 5 hauling furniture from Dallas to Houston on Interstate 45.",
-     "s": 3.11,
-     "e": 16.46
+     "t": "Apple delayed Siri Recap (listens during the day and creates AI summaries of conversations) and Live Rewind, due in the watchOS 27.3 update released Monday, Dec.",
+     "s": 3.1,
+     "e": 14.59
     },
     {
-     "t": "Five trucks are on the road so far, moving in one direction between the two Texas cities, and Kodiak aims to expand by early next year; its trucks are trained on an in-house neural network called GigaFusionNet using camera, light-detection and radar data.",
-     "s": 16.46,
-     "e": 35.59
+     "t": "14, saying it needs to refine them and address feedback.",
+     "s": 14.59,
+     "e": 19.02
     },
     {
-     "t": "Kodiak founder Don Burnette said driverless trucks could lower shipping costs and improve road safety, while Teamsters unions have raised concerns about job displacement and safety standards.",
-     "s": 35.59,
-     "e": 47.6
+     "t": "Bloomberg reported the delay amid privacy controversy, with legal experts saying the listening features could test eavesdropping laws.",
+     "s": 19.02,
+     "e": 26.98
+    },
+    {
+     "t": "Both features remain in developer and public betas for Apple Watch Series 12 / Ultra 4; rival AI listening wearables from Amazon and Meta are already on the market.",
+     "s": 26.98,
+     "e": 39.8
     }
    ]
   },
   {
-   "title": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-source.mp3",
-   "size_bytes": 858980,
+   "title": "ChatGPT will suspend teen accounts if violence mentioned",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-chatgpt-will-suspend-teen-accounts-if-violence-mentioned.mp3",
+   "size_bytes": 719588,
    "sentences": [
     {
-     "t": "Nvidia halts China shipments of AI chips that comply with US export rules, sources say",
+     "t": "ChatGPT will suspend teen accounts if violence mentioned",
      "s": 0.0,
-     "e": 6.89
+     "e": 3.75
     },
     {
-     "t": "Nvidia has told Chinese customers it is suspending shipments of several AI chips that comply with US export controls, a major reversal of its long-held strategy of maximising sales to China, two people familiar with the matter said.",
-     "s": 6.89,
-     "e": 24.34
+     "t": "Under new safeguards, ChatGPT shows in-chat warnings when users appear fixated on violence and may suspend accounts for 24 hours if the behaviour continues; parents with linked teen accounts are notified.",
+     "s": 3.75,
+     "e": 18.3
     },
     {
-     "t": "The suspension covers four products, including the L20, RTX Pro 5000 and RTX Pro 6000D, and Nvidia also cancelled planned December small-scale shipments of its newly developed RTX Pro 5500.",
-     "s": 24.34,
-     "e": 38.12
+     "t": "OpenAI said specialised classifiers flag violent conversations, and estimated 60% of accounts previously sent for expert review would have drawn a warning or pause under the new rules.",
+     "s": 18.3,
+     "e": 31.44
     },
     {
-     "t": "Revenue from customers headquartered in China and Hong Kong rose to $11.05 billion in the quarter ended October 25, 2026, from $2.97 billion a year earlier, according to Nvidia's financial results.",
-     "s": 38.12,
-     "e": 52.36
+     "t": "The change comes amid wrongful-death lawsuits over teen chatbot use; Pew data cited says 68% of 15- to 17-year-olds used AI chatbots as of December 2025.",
+     "s": 31.44,
+     "e": 43.64
     }
    ]
   },
   {
-   "title": "Global investors stay bullish in December despite AI fears, BofA survey shows",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-global-investors-stay-bullish-in-december-despite-ai-fears-bofa-survey-shows.mp3",
-   "size_bytes": 915812,
+   "title": "New York Times signs expanded AI content deal with Google",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-new-york-times-signs-expanded-ai-content-deal-with-google.mp3",
+   "size_bytes": 655460,
    "sentences": [
     {
-     "t": "Global investors stay bullish in December despite AI fears, BofA survey shows",
+     "t": "New York Times signs expanded AI content deal with Google",
      "s": 0.0,
-     "e": 5.94
+     "e": 3.92
     },
     {
-     "t": "Global investors stayed bullish in December, with expectations of a soft economic landing rising to 59% and equity allocations increasing despite concerns about an AI bubble and credit risks linked to AI hyperscalers, Bank of America's fund manager survey showed.",
-     "s": 5.94,
-     "e": 25.73
+     "t": "The New York Times said Tuesday it would allow Google to use its content in Google's AI products and services under an expanded licensing agreement.",
+     "s": 3.92,
+     "e": 13.74
     },
     {
-     "t": "The two biggest tail risks investors named were both AI-related: an AI bubble forming, cited by 35%, and an AI hyperscaler credit event, cited by 34%.",
-     "s": 25.73,
-     "e": 38.6
+     "t": "The Times called the deal consistent with its strategy of partnerships that \"recognize the value of our journalism\"; Google said it had partnered with 400+ publishers, including CNN and Axios, for its News AI pilot.",
+     "s": 13.74,
+     "e": 27.47
     },
     {
-     "t": "The survey of 161 participants with $464 billion in assets under management, conducted December 4-10, found cash holdings fell to 3.5% and just 14% said companies should increase capital spending, the lowest since April 2020.",
-     "s": 38.6,
-     "e": 55.92
+     "t": "The deal comes as publishers step up legal efforts over unauthorised AI training use — the Times recently sued SpaceX subsidiary SpaceXSI over alleged misuse of its articles to train Grok.",
+     "s": 27.47,
+     "e": 39.64
     }
    ]
   },
   {
-   "title": "US economy faces 'a new kind of fragility' as cyber risks grow, Fed official warns",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-us-economy-faces-a-new-kind-of-fragility-as-cyber-risks-grow-fed-official-warns.mp3",
-   "size_bytes": 830180,
+   "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady.mp3",
+   "size_bytes": 819428,
    "sentences": [
     {
-     "t": "US economy faces 'a new kind of fragility' as cyber risks grow, Fed official warns",
+     "t": "Stocks fall again on Wall Street as Big Tech remains unsteady",
      "s": 0.0,
-     "e": 6.43
+     "e": 5.23
     },
     {
-     "t": "Richmond Fed President Tom Barkin told CNN that technological dependence creates a new kind of fragility for the US economy, after weeks of tech outages, AI-powered cyberattacks and encryption fears.",
-     "s": 6.43,
-     "e": 19.28
+     "t": "Stocks added to recent losses Tuesday amid worries about AI profits, inflation and interest rates: S&P 500 fell 1.3% (91.12 points to 6,893.46), Dow fell 1.6%, Nasdaq fell 0.9% and is now in the red for the year.",
+     "s": 5.23,
+     "e": 23.28
     },
     {
-     "t": "Barkin said AI is undeniably having an inflationary impact in the short term, as huge demand for investment overwhelms the supply of materials, with prices for computers and peripherals up 10.5% from a year earlier in November.",
-     "s": 19.28,
-     "e": 35.13
+     "t": "Nvidia fell 3.6% and has lost half its market value since its October high, while Oracle surged 9.9% on earnings and Cloudflare jumped on an $8.6 billion AI deal.",
+     "s": 23.28,
+     "e": 37.05
     },
     {
-     "t": "He said the data center boom is crowding out other construction, drawing materials and labor such as electricians and welders, while in the medium term AI could bring deflationary forces that lower the cost of living.",
-     "s": 35.13,
-     "e": 50.56
+     "t": "AP said markets are trying to judge whether future AI profits can justify high valuations and costly AI infrastructure investment, against an economy squeezed by still-hot inflation.",
+     "s": 37.05,
+     "e": 49.88
     }
    ]
   },
   {
-   "title": "AI Bust Threat Gets Xi's Attention as China Faces Off Against US",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-ai-bust-threat-gets-xi-s-attention-as-china-faces-off-against-us.mp3",
-   "size_bytes": 911588,
+   "title": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oracle-reports-surging-cloud-growth-completes-texas-data-center.mp3",
+   "size_bytes": 798692,
    "sentences": [
     {
-     "t": "AI Bust Threat Gets Xi's Attention as China Faces Off Against US",
+     "t": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
      "s": 0.0,
-     "e": 5.43
+     "e": 4.81
     },
     {
-     "t": "China's leadership has sounded a string of warnings about an AI investment bust, driven by worry that a sharp pullback in American spending could hurt Chinese exports and markets, Bloomberg reported.",
-     "s": 5.43,
-     "e": 19.45
+     "t": "Oracle's cloud revenue rose 80% to $14.33 billion, lifting total revenue 38% to $22.09 billion, beating the $21.32 billion analysts expected; adjusted EPS was $2.04 vs. $1.89 expected.",
+     "s": 4.81,
+     "e": 19.76
     },
     {
-     "t": "Bloomberg said $1.7 trillion in market value was wiped out between June and November for companies listed on three Chinese tech-focused indexes, and that idle data centre capacity is concentrated in centres built by local government financing platforms with lower-end chips.",
-     "s": 19.45,
-     "e": 38.0
+     "t": "Oracle completed its gigawatt-scale Abilene, Texas data center ahead of schedule, said its investment plans through fiscal 2030 are fully funded, and reported remaining performance obligations of $638 billion.",
+     "s": 19.76,
+     "e": 35.25
     },
     {
-     "t": "Bloomberg Intelligence estimates China's leading internet firms are on track to spend more than $343 billion on AI infrastructure through 2030, against a Goldman Sachs forecast of $1.2 trillion of spending by large US cloud companies next year alone.",
-     "s": 38.0,
-     "e": 55.64
+     "t": "Quarterly free cash flow was negative $24.4 billion on accelerated AI data-center spending, and Oracle raised $20 billion in debt and equity during the quarter.",
+     "s": 35.25,
+     "e": 48.6
     }
    ]
   },
   {
-   "title": "The Last 10 Pounds on Carnivore After 50",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-the-last-10-pounds-on-carnivore-after-50.mp3",
-   "size_bytes": 959588,
+   "title": "US stock futures rise as AI trade recovers; data on tap",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-us-stock-futures-rise-as-ai-trade-recovers-data-on-tap.mp3",
+   "size_bytes": 855908,
    "sentences": [
     {
-     "t": "The Last 10 Pounds on Carnivore After 50",
+     "t": "US stock futures rise as AI trade recovers; data on tap",
      "s": 0.0,
-     "e": 3.11
+     "e": 5.74
     },
     {
-     "t": "The last 10 pounds after 50 moves slowest because a smaller body burns less every day, Carnivore Weekly says: every 10 pounds lost drops daily burn by about 60 calories for a lightly active woman, so the same plate sits much closer to maintenance.",
-     "s": 3.11,
-     "e": 20.19
+     "t": "U.S. stock futures rose Wednesday as AI stocks drew investors back after Tuesday's pullback: at 05:20 ET, S&P 500 E-minis +0.55%, Nasdaq 100 E-minis +0.96%, Dow E-minis +0.15%.",
+     "s": 5.74,
+     "e": 20.34
     },
     {
-     "t": "Protein stays at 0.8 to 1.0 grams per pound of goal weight, split into 30 to 40 gram servings; fat is the lever to trim first, starting with added butter, tallow and cream, and protein should never be cut to fix a stall.",
-     "s": 20.19,
-     "e": 36.89
+     "t": "Chips bounced back — Nvidia +1.6%, Intel +2.5%, Micron +3.1% — though Nvidia had on Tuesday lost half its gains since its October record close, amid broader concerns over AI financing and returns.",
+     "s": 20.34,
+     "e": 37.56
     },
     {
-     "t": "The stall protocol runs in order: confirm 3 to 4 weeks with no scale or tape movement, check sleep, stress and salt (3 to 5 grams of sodium a day), run a 7-day food audit, recalculate at current weight, then try a 2-week dairy break or a maintenance break, expecting 0.5 to 1 pound a week.",
-     "s": 36.89,
-     "e": 58.64
+     "t": "AI financing concerns resurfaced after Nvidia-backed Nscale paused construction of a data center meant to supply Anthropic, citing a funding crunch; markets awaited retail sales and Fed-path data.",
+     "s": 37.56,
+     "e": 52.16
     }
    ]
   },
   {
-   "title": "Keto diet quiets immune cells thought to fuel age-related inflammation",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-keto-diet-quiets-immune-cells-thought-to-fuel-age-related-inflammation.mp3",
-   "size_bytes": 871652,
+   "title": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-data-center-tax-pushed-by-progressive-moderate-democrats.mp3",
+   "size_bytes": 917348,
    "sentences": [
     {
-     "t": "Keto diet quiets immune cells thought to fuel age-related inflammation",
+     "t": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
      "s": 0.0,
-     "e": 4.32
+     "e": 4.31
     },
     {
-     "t": "A UC Davis-led study published in the Journal of Neuroinflammation found a ketogenic diet turned down gene activity in blood myeloid cells that drive age-related inflammation, with a similar pattern in 20 healthy adults and in mice fed keto for eight weeks or less.",
-     "s": 4.32,
-     "e": 23.34
+     "t": "Democratic Senators Elizabeth Warren and Lisa Blunt Rochester and Rep.",
+     "s": 4.31,
+     "e": 9.09
     },
     {
-     "t": "The diet also lowered activity of two genes linked to Alzheimer's and Parkinson's diseases, which corresponding author Gino Cortopassi called the first diet shown to lower both in the blood.",
-     "s": 23.34,
-     "e": 36.3
+     "t": "Brad Schneider introduced legislation Tuesday to tax large AI data centers at $0.10/kWh at ≥20 MW peak use and $0.20/kWh above 500 MW, with sub-20 MW and university/government/tribal centers exempt.",
+     "s": 9.09,
+     "e": 23.45
     },
     {
-     "t": "The findings are early: the team measured changes in gene activity, not inflammation itself, and Cortopassi said human data are not strong enough to say keto diets slow aging or cut age-related disease risk without much larger clinical trials.",
-     "s": 36.3,
-     "e": 53.16
+     "t": "The Yale Budget Lab estimates the tax would raise more than $440 billion over 10 years; sponsors say it addresses layoffs, rising electricity bills, and inequality driven by data centers — costs that fall on states hosting them.",
+     "s": 23.45,
+     "e": 41.64
+    },
+    {
+     "t": "Warren (Senate Finance) and Schneider (House Ways & Means / New Democrat Coalition chair) give the bill a path in the incoming Democratic Congress, though a Trump veto is possible.",
+     "s": 41.64,
+     "e": 56.0
     }
    ]
   },
   {
-   "title": "Sheet pan kebab with tahini sauce",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-sheet-pan-kebab-with-tahini-sauce.mp3",
-   "size_bytes": 708452,
+   "title": "Steak with blue cheese sauce and roasted cabbage",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-steak-with-blue-cheese-sauce-and-roasted-cabbage.mp3",
+   "size_bytes": 693092,
    "sentences": [
     {
-     "t": "Sheet pan kebab with tahini sauce",
+     "t": "Steak with blue cheese sauce and roasted cabbage",
      "s": 0.0,
-     "e": 2.48
+     "e": 3.73
     },
     {
-     "t": "Diet Doctor's low carb sheet pan kebab presses warmly spiced ground beef or lamb onto a baking sheet instead of shaping individual skewers, baking it at 425°F (220°C) for 15 to 20 minutes to at least 160°F (71°C).",
-     "s": 2.48,
-     "e": 18.18
+     "t": "Juicy, pan-seared steak bites topped with a rich, creamy blue cheese sauce, served with oven-roasted cabbage wedges — described by Diet Doctor as a satisfying low-carb dinner with classic steakhouse flavors.",
+     "s": 3.73,
+     "e": 18.2
     },
     {
-     "t": "The kebab is served with a silky lemony tahini sauce whisked from tahini, lemon juice, garlic and cold water, plus a refreshing cucumber, tomato and red onion salad.",
-     "s": 18.18,
-     "e": 29.74
+     "t": "Steak (ribeye and sirloin recommended) is seared 2–4 minutes per side, rested 5–10 minutes, and sliced against the grain; the sauce is butter, garlic, heavy cream, and melted blue cheese simmered gently without boiling.",
+     "s": 18.2,
+     "e": 34.07
     },
     {
-     "t": "The meat mixture and tahini sauce can both be made up to 24 hours ahead; cooked kebab keeps 3 to 4 days in the refrigerator and freezes for up to 3 months.",
-     "s": 29.74,
-     "e": 42.96
+     "t": "Cabbage wedges are roasted at 425°F (220°C) for 25–30 minutes; leftovers keep 3–4 days refrigerated, stored separately.",
+     "s": 34.07,
+     "e": 42.0
     }
    ]
   },
   {
-   "title": "Keto Alabama chicken with white BBQ sauce",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-keto-alabama-chicken-with-white-bbq-sauce.mp3",
-   "size_bytes": 735332,
+   "title": "Salmon medallions with creamy broccoli purée",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-salmon-medallions-with-creamy-broccoli-pur-e.mp3",
+   "size_bytes": 658148,
    "sentences": [
     {
-     "t": "Keto Alabama chicken with white BBQ sauce",
+     "t": "Salmon medallions with creamy broccoli purée",
      "s": 0.0,
-     "e": 3.0
+     "e": 2.88
     },
     {
-     "t": "Juicy oven-roasted chicken legs with crispy skin, smoked paprika and garlic are served with a creamy, tangy Alabama white BBQ sauce made from mayonnaise, vinegar, Dijon mustard and horseradish instead of a tomato-based sauce.",
-     "s": 3.0,
-     "e": 17.6
+     "t": "Tender, pan-seared salmon medallions basted with fragrant garlic butter, served with a silky broccoli purée — described by Diet Doctor as an elegant low-carb dinner.",
+     "s": 2.88,
+     "e": 14.87
     },
     {
-     "t": "The chicken roasts at 400°F (200°C) for 40 to 50 minutes until the skin is crispy and the thickest part reaches at least 165°F (74°C), then rests 5 to 10 minutes.",
-     "s": 17.6,
-     "e": 30.9
+     "t": "Skin helps the medallions hold their shape; preferred internal temperature is 125–130°F (52–54°C) for moist texture, with the USDA recommendation of 145°F (63°C) noted.",
+     "s": 14.87,
+     "e": 26.37
     },
     {
-     "t": "A fresh lettuce, cherry tomato and cucumber salad completes the keto meal for four; the sauce can be made a day ahead and leftovers keep 3 to 4 days in the refrigerator.",
-     "s": 30.9,
-     "e": 44.64
+     "t": "The purée blends very tender, well-drained broccoli with butter and cream cheese; it can be made up to 3 days ahead, and cauliflower is offered as an alternative.",
+     "s": 26.37,
+     "e": 39.8
     }
    ]
   },
   {
-   "title": "Air fryer sardines with garlic-dill sauce",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-air-fryer-sardines-with-garlic-dill-sauce.mp3",
-   "size_bytes": 839012,
+   "title": "Payson schools will launch system to track students on buses",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-payson-schools-will-launch-system-to-track-students-on-buses.mp3",
+   "size_bytes": 314468,
    "sentences": [
     {
-     "t": "Air fryer sardines with garlic-dill sauce",
+     "t": "Payson schools will launch system to track students on buses",
      "s": 0.0,
-     "e": 2.51
+     "e": 3.66
     },
     {
-     "t": "Crispy sardines seasoned with garlic and paprika are served with a creamy garlic-dill sauce, peppery arugula and fresh lemon in this Mediterranean-inspired keto meal, rich in protein and omega-3 fatty acids, Diet Doctor says.",
-     "s": 2.51,
-     "e": 16.76
+     "t": "The Payson Unified School District will spend $80,000 on a new system to track students as they board and exit school buses.",
+     "s": 3.66,
+     "e": 11.72
     },
     {
-     "t": "For extra crispy skin, pat the fish thoroughly dry and arrange it in a single layer with space for hot air to circulate; canned sardines in olive oil can be used instead, air fried at 400°F (200°C) for 3 to 5 minutes.",
-     "s": 16.76,
-     "e": 34.36
-    },
-    {
-     "t": "Leftovers are best eaten fresh while the skin is crispy, keep up to 2 days in the refrigerator, and reheat in the air fryer at 350°F (175°C); the garlic-dill sauce can also be made with sour cream or crème fraîche.",
-     "s": 34.36,
-     "e": 51.12
+     "t": "The system is intended as an added layer of security and to help administrators better manage bus routes.",
+     "s": 11.72,
+     "e": 18.32
     }
    ]
   },
   {
-   "title": "EU solar installations plateau in 2026 after decade of expansion, group says",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-eu-solar-installations-plateau-in-2026-after-decade-of-expansion-group-says.mp3",
-   "size_bytes": 989540,
+   "title": "Arizona boys high school basketball rankings, 6A through 1A, Dec. 14",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-arizona-boys-high-school-basketball-rankings-6a-through-1a-dec-14.mp3",
+   "size_bytes": 430052,
    "sentences": [
     {
-     "t": "EU solar installations plateau in 2026 after decade of expansion, group says",
+     "t": "Arizona boys high school basketball rankings, 6A through 1A, Dec. 14",
      "s": 0.0,
-     "e": 5.9
+     "e": 5.41
     },
     {
-     "t": "Solar installations in the European Union plateaued at nearly 70 gigawatts in 2026 after a decade of rapid expansion, industry association SolarPower Europe said on Tuesday, Reuters reported.",
-     "s": 5.9,
-     "e": 19.68
+     "t": "The Arizona Republic's updated AIA boys basketball rankings as of Dec.",
+     "s": 5.41,
+     "e": 10.81
     },
     {
-     "t": "A record 69.2 GW of solar capacity was installed in the EU in 2026, just 0.1% more than the previous year, and solar accounted for 15% of the EU's electricity generation, the group noted.",
-     "s": 19.68,
-     "e": 36.41
+     "t": "14, 2026, based on AIA365.com records, list Payson at No.",
+     "s": 10.81,
+     "e": 15.73
     },
     {
-     "t": "SolarPower Europe projects total EU solar capacity will miss the bloc's 2030 target of 750 GW by 5% and sees annual installations falling to around 60 GW in 2027; its CEO said Europe's power system needs more storage, more flexibility and faster electrification to make full use of solar.",
-     "s": 36.41,
-     "e": 60.52
+     "t": "10 in the 3A Conference.",
+     "s": 15.73,
+     "e": 18.19
+    },
+    {
+     "t": "Payson's record in the 3A list is 5-3; Chinle (8-0) is No.",
+     "s": 18.19,
+     "e": 24.09
+    },
+    {
+     "t": "1 in 3A.",
+     "s": 24.09,
+     "e": 25.56
     }
    ]
   },
   {
-   "title": "Solar farm campaigner to carry panel in protest",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-solar-farm-campaigner-to-carry-panel-in-protest.mp3",
-   "size_bytes": 957668,
+   "title": "Oxfordshire solar farm could power 12,000 homes after approval",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oxfordshire-solar-farm-could-power-12-000-homes-after-approval.mp3",
+   "size_bytes": 798308,
    "sentences": [
     {
-     "t": "Solar farm campaigner to carry panel in protest",
+     "t": "Oxfordshire solar farm could power 12,000 homes after approval",
      "s": 0.0,
-     "e": 3.52
+     "e": 4.28
     },
     {
-     "t": "A solar farm campaigner is set to carry a four stone (25kg) solar panel 15 miles in January in opposition to the Whitestone Net Zero development planned near Conisbrough, South Yorkshire, BBC News reported.",
-     "s": 3.52,
-     "e": 18.48
+     "t": "Plans to build Witney Solar Farm, between Curbridge and Brize Norton, have been approved; developers say it could provide about 30MW of power, enough for about 12,000 homes, once operational.",
+     "s": 4.28,
+     "e": 18.57
     },
     {
-     "t": "The panels are expected to cover 1,707 acres (691 hectares) across three sites between Doncaster and Rotherham, and the firm previously said the farm could produce up to 750MW, enough to power up to 250,000 homes; the scheme was cut by 37% after consultation from an original 3,500 acres.",
-     "s": 18.48,
-     "e": 40.04
+     "t": "Approval came after a delay: nearby wedding venue Caswell House feared \"catastrophic\" contamination of its sole drinking-water spring, in part from a planned battery energy storage system near the spring.",
+     "s": 18.57,
+     "e": 32.85
     },
     {
-     "t": "Jonathan Holdsworth, 49, who trains and breeds working dogs in the countryside, fears the development could destroy his business; Whitestone said existing public rights of way will be kept, 14.5km of new paths created, and the project would provide 538 local jobs.",
-     "s": 40.04,
-     "e": 58.52
-    }
-   ]
-  },
-  {
-   "title": "County Durham solar farm 'could impact archaeological remains'",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-county-durham-solar-farm-could-impact-archaeological-remains.mp3",
-   "size_bytes": 837092,
-   "sentences": [
-    {
-     "t": "County Durham solar farm 'could impact archaeological remains'",
-     "s": 0.0,
-     "e": 3.64
-    },
-    {
-     "t": "A proposed solar farm covering 33.6 hectares of farmland near Kelloe, County Durham, could prevent future quarrying as well as damage possible archaeological remains, BBC News reported.",
-     "s": 3.64,
-     "e": 15.94
-    },
-    {
-     "t": "Durham County Council planning officers recommended the ABEI Energy scheme be refused because of its potential impact on Raisby Quarry, fearing it could stop limestone extraction and affect prehistoric remains buried in the rock; councillors were set to decide on Thursday.",
-     "s": 15.94,
-     "e": 34.61
-    },
-    {
-     "t": "ABEI Energy argues the farm will produce clean energy for 40 years and provide extra income for the landowner; the application drew 30 objections over loss of countryside, wildlife impacts and traffic on narrow rural roads.",
-     "s": 34.61,
-     "e": 51.0
-    }
-   ]
-  },
-  {
-   "title": "Charting the US battery storage build-out",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-15-charting-the-us-battery-storage-build-out.mp3",
-   "size_bytes": 1030628,
-   "sentences": [
-    {
-     "t": "Charting the US battery storage build-out",
-     "s": 0.0,
-     "e": 2.87
-    },
-    {
-     "t": "US battery energy storage capacity grew from about 3.2 GW in 2020 to 56.6 GW in 2025, a more than 17-fold increase that made batteries the fastest-growing segment of US energy networks this decade, Reuters reported, citing the Energy Institute.",
-     "s": 2.87,
-     "e": 21.98
-    },
-    {
-     "t": "Nearly 400 GW of battery storage capacity is in the planning stages across the country, according to Cleanview, with annual additions slated to average close to 100 GW a year for the next three years; Texas alone accounts for about 180 GW of planned projects and California about 80 GW.",
-     "s": 21.98,
-     "e": 45.88
-    },
-    {
-     "t": "The next wave is focused on system reliability, demand management, congestion relief and support for growing electricity use from AI data centers and electrification, with developers including NextEra Energy, Engie, RWE and EDF committing substantial capital.",
-     "s": 45.88,
-     "e": 63.08
+     "t": "In updated plans, developer AMPYR Solar Europe removed the battery storage system and added a 50m (164ft) buffer between the solar panels and the spring; planning officers cited renewable-energy, energy-security and net-zero benefits.",
+     "s": 32.85,
+     "e": 48.56
     }
    ]
   }

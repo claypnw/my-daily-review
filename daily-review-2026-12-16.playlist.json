@@ -1,0 +1,422 @@
+[
+  {
+    "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-point-at-which-humans-can-no-longer-keep-pace-with-ai-has-begun-anthropic-says.mp3",
+    "size_bytes": 709988,
+    "sentences": [
+      {
+        "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+        "s": 0.0,
+        "e": 6.94
+      },
+      {
+        "t": "Anthropic co-founder Jack Clark told a London conference the singularity \"basically think started this summer,\" citing recent AI-enabled mathematical breakthroughs as evidence.",
+        "s": 6.94,
+        "e": 17.12
+      },
+      {
+        "t": "Clark pointed to a mathematician's claimed use of Claude to solve the Riemann hypothesis, unsolved for 170 years, and said similar discoveries would sweep through the sciences.",
+        "s": 17.12,
+        "e": 29.62
+      },
+      {
+        "t": "Experts were sceptical: Gina Neff called the term science fiction and Stephanie Hare said AI is far from surpassing humans in all tasks; recursive self-improvement has not yet happened.",
+        "s": 29.62,
+        "e": 43.04
+      }
+    ]
+  },
+  {
+    "title": "AI could help prevent rheumatoid arthritis before the pain begins",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-could-help-prevent-rheumatoid-arthritis-before-the-pain-begins.mp3",
+    "size_bytes": 570212,
+    "sentences": [
+      {
+        "t": "AI could help prevent rheumatoid arthritis before the pain begins",
+        "s": 0.0,
+        "e": 4.9
+      },
+      {
+        "t": "University of Colorado Anschutz researchers say rheumatoid arthritis develops biologically years before joint pain, leaving hidden immune-system clues.",
+        "s": 4.9,
+        "e": 13.73
+      },
+      {
+        "t": "AI and machine learning could combine genetics, blood proteins, immune cells, microbiome and environmental data to predict who is most likely to develop the disease.",
+        "s": 13.73,
+        "e": 25.99
+      },
+      {
+        "t": "There is no reliable prevention yet, but earlier identification could let doctors intervene before permanent joint damage.",
+        "s": 25.99,
+        "e": 34.32
+      }
+    ]
+  },
+  {
+    "title": "Scientists give robots glowing skin that lights up with every move",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-scientists-give-robots-glowing-skin-that-lights-up-with-every-move.mp3",
+    "size_bytes": 588260,
+    "sentences": [
+      {
+        "t": "Scientists give robots glowing skin that lights up with every move",
+        "s": 0.0,
+        "e": 4.48
+      },
+      {
+        "t": "DGIST researchers built tubular mechanoluminescent fibers \u2014 zinc sulfide particles in flexible polymer inside a silicone tube \u2014 that glow green when stretched, bent or pressed.",
+        "s": 4.48,
+        "e": 15.07
+      },
+      {
+        "t": "The fibers stretched to over 200% of their length and kept emitting light after more than 1,000 stretch cycles; meshed over a soft robot, they showed its movement with no battery or separate sensors.",
+        "s": 15.07,
+        "e": 28.92
+      },
+      {
+        "t": "The team aims to extend the work to wearable devices and artificial skin for human-robot interaction.",
+        "s": 28.92,
+        "e": 35.44
+      }
+    ]
+  },
+  {
+    "title": "Apple delays AI watch listening features indefinitely",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-apple-delays-ai-watch-listening-features-indefinitely.mp3",
+    "size_bytes": 658148,
+    "sentences": [
+      {
+        "t": "Apple delays AI watch listening features indefinitely",
+        "s": 0.0,
+        "e": 3.1
+      },
+      {
+        "t": "Apple delayed Siri Recap (listens during the day and creates AI summaries of conversations) and Live Rewind, due in the watchOS 27.3 update released Monday, Dec.",
+        "s": 3.1,
+        "e": 14.59
+      },
+      {
+        "t": "14, saying it needs to refine them and address feedback.",
+        "s": 14.59,
+        "e": 19.02
+      },
+      {
+        "t": "Bloomberg reported the delay amid privacy controversy, with legal experts saying the listening features could test eavesdropping laws.",
+        "s": 19.02,
+        "e": 26.98
+      },
+      {
+        "t": "Both features remain in developer and public betas for Apple Watch Series 12 / Ultra 4; rival AI listening wearables from Amazon and Meta are already on the market.",
+        "s": 26.98,
+        "e": 39.8
+      }
+    ]
+  },
+  {
+    "title": "ChatGPT will suspend teen accounts if violence mentioned",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-chatgpt-will-suspend-teen-accounts-if-violence-mentioned.mp3",
+    "size_bytes": 719588,
+    "sentences": [
+      {
+        "t": "ChatGPT will suspend teen accounts if violence mentioned",
+        "s": 0.0,
+        "e": 3.75
+      },
+      {
+        "t": "Under new safeguards, ChatGPT shows in-chat warnings when users appear fixated on violence and may suspend accounts for 24 hours if the behaviour continues; parents with linked teen accounts are notified.",
+        "s": 3.75,
+        "e": 18.3
+      },
+      {
+        "t": "OpenAI said specialised classifiers flag violent conversations, and estimated 60% of accounts previously sent for expert review would have drawn a warning or pause under the new rules.",
+        "s": 18.3,
+        "e": 31.44
+      },
+      {
+        "t": "The change comes amid wrongful-death lawsuits over teen chatbot use; Pew data cited says 68% of 15- to 17-year-olds used AI chatbots as of December 2025.",
+        "s": 31.44,
+        "e": 43.64
+      }
+    ]
+  },
+  {
+    "title": "New York Times signs expanded AI content deal with Google",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-new-york-times-signs-expanded-ai-content-deal-with-google.mp3",
+    "size_bytes": 655460,
+    "sentences": [
+      {
+        "t": "New York Times signs expanded AI content deal with Google",
+        "s": 0.0,
+        "e": 3.92
+      },
+      {
+        "t": "The New York Times said Tuesday it would allow Google to use its content in Google's AI products and services under an expanded licensing agreement.",
+        "s": 3.92,
+        "e": 13.74
+      },
+      {
+        "t": "The Times called the deal consistent with its strategy of partnerships that \"recognize the value of our journalism\"; Google said it had partnered with 400+ publishers, including CNN and Axios, for its News AI pilot.",
+        "s": 13.74,
+        "e": 27.47
+      },
+      {
+        "t": "The deal comes as publishers step up legal efforts over unauthorised AI training use \u2014 the Times recently sued SpaceX subsidiary SpaceXSI over alleged misuse of its articles to train Grok.",
+        "s": 27.47,
+        "e": 39.64
+      }
+    ]
+  },
+  {
+    "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady.mp3",
+    "size_bytes": 819428,
+    "sentences": [
+      {
+        "t": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+        "s": 0.0,
+        "e": 5.23
+      },
+      {
+        "t": "Stocks added to recent losses Tuesday amid worries about AI profits, inflation and interest rates: S&P 500 fell 1.3% (91.12 points to 6,893.46), Dow fell 1.6%, Nasdaq fell 0.9% and is now in the red for the year.",
+        "s": 5.23,
+        "e": 23.28
+      },
+      {
+        "t": "Nvidia fell 3.6% and has lost half its market value since its October high, while Oracle surged 9.9% on earnings and Cloudflare jumped on an $8.6 billion AI deal.",
+        "s": 23.28,
+        "e": 37.05
+      },
+      {
+        "t": "AP said markets are trying to judge whether future AI profits can justify high valuations and costly AI infrastructure investment, against an economy squeezed by still-hot inflation.",
+        "s": 37.05,
+        "e": 49.88
+      }
+    ]
+  },
+  {
+    "title": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oracle-reports-surging-cloud-growth-completes-texas-data-center.mp3",
+    "size_bytes": 798692,
+    "sentences": [
+      {
+        "t": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+        "s": 0.0,
+        "e": 4.81
+      },
+      {
+        "t": "Oracle's cloud revenue rose 80% to $14.33 billion, lifting total revenue 38% to $22.09 billion, beating the $21.32 billion analysts expected; adjusted EPS was $2.04 vs. $1.89 expected.",
+        "s": 4.81,
+        "e": 19.76
+      },
+      {
+        "t": "Oracle completed its gigawatt-scale Abilene, Texas data center ahead of schedule, said its investment plans through fiscal 2030 are fully funded, and reported remaining performance obligations of $638 billion.",
+        "s": 19.76,
+        "e": 35.25
+      },
+      {
+        "t": "Quarterly free cash flow was negative $24.4 billion on accelerated AI data-center spending, and Oracle raised $20 billion in debt and equity during the quarter.",
+        "s": 35.25,
+        "e": 48.6
+      }
+    ]
+  },
+  {
+    "title": "US stock futures rise as AI trade recovers; data on tap",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-us-stock-futures-rise-as-ai-trade-recovers-data-on-tap.mp3",
+    "size_bytes": 855908,
+    "sentences": [
+      {
+        "t": "US stock futures rise as AI trade recovers; data on tap",
+        "s": 0.0,
+        "e": 5.74
+      },
+      {
+        "t": "U.S. stock futures rose Wednesday as AI stocks drew investors back after Tuesday's pullback: at 05:20 ET, S&P 500 E-minis +0.55%, Nasdaq 100 E-minis +0.96%, Dow E-minis +0.15%.",
+        "s": 5.74,
+        "e": 20.34
+      },
+      {
+        "t": "Chips bounced back \u2014 Nvidia +1.6%, Intel +2.5%, Micron +3.1% \u2014 though Nvidia had on Tuesday lost half its gains since its October record close, amid broader concerns over AI financing and returns.",
+        "s": 20.34,
+        "e": 37.56
+      },
+      {
+        "t": "AI financing concerns resurfaced after Nvidia-backed Nscale paused construction of a data center meant to supply Anthropic, citing a funding crunch; markets awaited retail sales and Fed-path data.",
+        "s": 37.56,
+        "e": 52.16
+      }
+    ]
+  },
+  {
+    "title": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-data-center-tax-pushed-by-progressive-moderate-democrats.mp3",
+    "size_bytes": 917348,
+    "sentences": [
+      {
+        "t": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
+        "s": 0.0,
+        "e": 4.31
+      },
+      {
+        "t": "Democratic Senators Elizabeth Warren and Lisa Blunt Rochester and Rep.",
+        "s": 4.31,
+        "e": 9.09
+      },
+      {
+        "t": "Brad Schneider introduced legislation Tuesday to tax large AI data centers at $0.10/kWh at \u226520 MW peak use and $0.20/kWh above 500 MW, with sub-20 MW and university/government/tribal centers exempt.",
+        "s": 9.09,
+        "e": 23.45
+      },
+      {
+        "t": "The Yale Budget Lab estimates the tax would raise more than $440 billion over 10 years; sponsors say it addresses layoffs, rising electricity bills, and inequality driven by data centers \u2014 costs that fall on states hosting them.",
+        "s": 23.45,
+        "e": 41.64
+      },
+      {
+        "t": "Warren (Senate Finance) and Schneider (House Ways & Means / New Democrat Coalition chair) give the bill a path in the incoming Democratic Congress, though a Trump veto is possible.",
+        "s": 41.64,
+        "e": 56.0
+      }
+    ]
+  },
+  {
+    "title": "Steak with blue cheese sauce and roasted cabbage",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-steak-with-blue-cheese-sauce-and-roasted-cabbage.mp3",
+    "size_bytes": 693092,
+    "sentences": [
+      {
+        "t": "Steak with blue cheese sauce and roasted cabbage",
+        "s": 0.0,
+        "e": 3.73
+      },
+      {
+        "t": "Juicy, pan-seared steak bites topped with a rich, creamy blue cheese sauce, served with oven-roasted cabbage wedges \u2014 described by Diet Doctor as a satisfying low-carb dinner with classic steakhouse flavors.",
+        "s": 3.73,
+        "e": 18.2
+      },
+      {
+        "t": "Steak (ribeye and sirloin recommended) is seared 2\u20134 minutes per side, rested 5\u201310 minutes, and sliced against the grain; the sauce is butter, garlic, heavy cream, and melted blue cheese simmered gently without boiling.",
+        "s": 18.2,
+        "e": 34.07
+      },
+      {
+        "t": "Cabbage wedges are roasted at 425\u00b0F (220\u00b0C) for 25\u201330 minutes; leftovers keep 3\u20134 days refrigerated, stored separately.",
+        "s": 34.07,
+        "e": 42.0
+      }
+    ]
+  },
+  {
+    "title": "Salmon medallions with creamy broccoli pur\u00e9e",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-salmon-medallions-with-creamy-broccoli-pur-e.mp3",
+    "size_bytes": 658148,
+    "sentences": [
+      {
+        "t": "Salmon medallions with creamy broccoli pur\u00e9e",
+        "s": 0.0,
+        "e": 2.88
+      },
+      {
+        "t": "Tender, pan-seared salmon medallions basted with fragrant garlic butter, served with a silky broccoli pur\u00e9e \u2014 described by Diet Doctor as an elegant low-carb dinner.",
+        "s": 2.88,
+        "e": 14.87
+      },
+      {
+        "t": "Skin helps the medallions hold their shape; preferred internal temperature is 125\u2013130\u00b0F (52\u201354\u00b0C) for moist texture, with the USDA recommendation of 145\u00b0F (63\u00b0C) noted.",
+        "s": 14.87,
+        "e": 26.37
+      },
+      {
+        "t": "The pur\u00e9e blends very tender, well-drained broccoli with butter and cream cheese; it can be made up to 3 days ahead, and cauliflower is offered as an alternative.",
+        "s": 26.37,
+        "e": 39.8
+      }
+    ]
+  },
+  {
+    "title": "Payson schools will launch system to track students on buses",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-payson-schools-will-launch-system-to-track-students-on-buses.mp3",
+    "size_bytes": 314468,
+    "sentences": [
+      {
+        "t": "Payson schools will launch system to track students on buses",
+        "s": 0.0,
+        "e": 3.66
+      },
+      {
+        "t": "The Payson Unified School District will spend $80,000 on a new system to track students as they board and exit school buses.",
+        "s": 3.66,
+        "e": 11.72
+      },
+      {
+        "t": "The system is intended as an added layer of security and to help administrators better manage bus routes.",
+        "s": 11.72,
+        "e": 18.32
+      }
+    ]
+  },
+  {
+    "title": "Arizona boys high school basketball rankings, 6A through 1A, Dec. 14",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-arizona-boys-high-school-basketball-rankings-6a-through-1a-dec-14.mp3",
+    "size_bytes": 430052,
+    "sentences": [
+      {
+        "t": "Arizona boys high school basketball rankings, 6A through 1A, Dec. 14",
+        "s": 0.0,
+        "e": 5.41
+      },
+      {
+        "t": "The Arizona Republic's updated AIA boys basketball rankings as of Dec.",
+        "s": 5.41,
+        "e": 10.81
+      },
+      {
+        "t": "14, 2026, based on AIA365.com records, list Payson at No.",
+        "s": 10.81,
+        "e": 15.73
+      },
+      {
+        "t": "10 in the 3A Conference.",
+        "s": 15.73,
+        "e": 18.19
+      },
+      {
+        "t": "Payson's record in the 3A list is 5-3; Chinle (8-0) is No.",
+        "s": 18.19,
+        "e": 24.09
+      },
+      {
+        "t": "1 in 3A.",
+        "s": 24.09,
+        "e": 25.56
+      }
+    ]
+  },
+  {
+    "title": "Oxfordshire solar farm could power 12,000 homes after approval",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oxfordshire-solar-farm-could-power-12-000-homes-after-approval.mp3",
+    "size_bytes": 798308,
+    "sentences": [
+      {
+        "t": "Oxfordshire solar farm could power 12,000 homes after approval",
+        "s": 0.0,
+        "e": 4.28
+      },
+      {
+        "t": "Plans to build Witney Solar Farm, between Curbridge and Brize Norton, have been approved; developers say it could provide about 30MW of power, enough for about 12,000 homes, once operational.",
+        "s": 4.28,
+        "e": 18.57
+      },
+      {
+        "t": "Approval came after a delay: nearby wedding venue Caswell House feared \"catastrophic\" contamination of its sole drinking-water spring, in part from a planned battery energy storage system near the spring.",
+        "s": 18.57,
+        "e": 32.85
+      },
+      {
+        "t": "In updated plans, developer AMPYR Solar Europe removed the battery storage system and added a 50m (164ft) buffer between the solar panels and the spring; planning officers cited renewable-energy, energy-security and net-zero benefits.",
+        "s": 32.85,
+        "e": 48.56
+      }
+    ]
+  }
+]
