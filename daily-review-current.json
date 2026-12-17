@@ -1,80 +1,67 @@
 {
- "date_iso": "2026-12-16",
- "date_long": "Wednesday, December 16, 2026",
- "window": "December 13 – December 16, 2026",
- "dateline": "Wednesday, December 16, 2026 — the day's news on the subjects on Clay's list. Stories are from December 13 to December 16, 2026, from the named source list, and each story is carried once across the four days.",
- "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Wednesday, December 16, 2026, for the four days December 13 – December 16, 2026, with each story carried once across those days.",
+ "date_iso": "2026-12-17",
+ "date_long": "Thursday, December 17, 2026",
+ "window": "December 14 – December 17, 2026",
+ "dateline": "Thursday, December 17, 2026 — the day's news on the subjects on Clay's list. Stories are from December 14 to December 17, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Thursday, December 17, 2026, for the four days December 14 – December 17, 2026, with each story carried once across those days.",
  "sections": [
   {
    "name": "New breakthroughs in AI and its uses",
-   "note": "Up to 5 stories. 5 found today.",
+   "note": "Up to 5 stories. 4 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 14 – December 17, 2026.",
    "stories": [
     {
-     "headline": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-     "url": "https://h8sr.leapzone.top/news/articles/cq1436k00yvlo",
-     "source": "BBC News",
-     "date": "December 15, 2026",
+     "headline": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
+     "url": "https://www.reuters.com/technology/physical-intelligence-launches-new-model-after-raising-15-billion-new-round-2026-12-16/",
+     "source": "Reuters",
+     "date": "December 16, 2026",
      "bullets": [
-      "Anthropic co-founder Jack Clark told a London conference the singularity \"basically think started this summer,\" citing recent AI-enabled mathematical breakthroughs as evidence.",
-      "Clark pointed to a mathematician's claimed use of Claude to solve the Riemann hypothesis, unsolved for 170 years, and said similar discoveries would sweep through the sciences.",
-      "Experts were sceptical: Gina Neff called the term science fiction and Stephanie Hare said AI is far from surpassing humans in all tasks; recursive self-improvement has not yet happened."
+      "Physical Intelligence unveiled Pi 1, a model that lets robots carry out lengthy, multi-step tasks requiring planning, reasoning and precise physical movements, combining language, visual information, video and robotic movements.",
+      "The company said Pi 1 achieved a task horizon of nearly seven minutes, compared with 39 seconds for a model developed eight months earlier, and was tested on more than 300 instructions across over 10,000 trials.",
+      "In demonstrations robots powered by the model unpacked groceries, prepared meals, put away laundry and assembled electrical components; the model is being made available to partners through an API beta program."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-point-at-which-humans-can-no-longer-keep-pace-with-ai-has-begun-anthropic-says.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round.mp3",
      "num": 1
     },
     {
-     "headline": "AI could help prevent rheumatoid arthritis before the pain begins",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213004652.htm",
-     "source": "ScienceDaily",
-     "date": "December 15, 2026",
+     "headline": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
+     "url": "https://www.reuters.com/business/airlines-turn-ai-boost-ticket-revenue-raising-fears-over-fares-privacy-2026-12-17/",
+     "source": "Reuters",
+     "date": "December 17, 2026",
      "bullets": [
-      "University of Colorado Anschutz researchers say rheumatoid arthritis develops biologically years before joint pain, leaving hidden immune-system clues.",
-      "AI and machine learning could combine genetics, blood proteins, immune cells, microbiome and environmental data to predict who is most likely to develop the disease.",
-      "There is no reliable prevention yet, but earlier identification could let doctors intervene before permanent joint damage."
+      "Airlines worldwide are increasingly using AI to adjust ticket prices, sometimes overturning longstanding practices such as offering cheaper fares to passengers who book early, with some carriers letting the technology make pricing decisions with limited human intervention.",
+      "Fetcherr, which supplies technology to Azul and Virgin Atlantic, said nine airline partners achieved an average 7% revenue increase relative to flying capacity after adopting its pricing system.",
+      "The shift has drawn scrutiny from US regulators and consumer groups, and proposed class-action lawsuits allege airlines used personal data to set individualized fares — allegations Delta and Fetcherr denied."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-could-help-prevent-rheumatoid-arthritis-before-the-pain-begins.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-airlines-turn-to-ai-to-boost-ticket-revenue-raising-fears-over-fares-and-privacy.mp3",
      "num": 2
     },
     {
-     "headline": "Scientists give robots glowing skin that lights up with every move",
-     "url": "https://sciencedaily.com/releases/2026/12/261211205618.htm",
-     "source": "ScienceDaily",
-     "date": "December 15, 2026",
+     "headline": "Anthropic's game-changing math results verified by independent mathematician",
+     "url": "https://www.scientificamerican.com/article/anthropics-game-changing-math-results-verified-by-independent-mathematician/",
+     "source": "Scientific American",
+     "date": "December 14, 2026",
      "bullets": [
-      "DGIST researchers built tubular mechanoluminescent fibers — zinc sulfide particles in flexible polymer inside a silicone tube — that glow green when stretched, bent or pressed.",
-      "The fibers stretched to over 200% of their length and kept emitting light after more than 1,000 stretch cycles; meshed over a soft robot, they showed its movement with no battery or separate sensors.",
-      "The team aims to extend the work to wearable devices and artificial skin for human-robot interaction."
+      "Anthropic employee Levent Alpöge found 41 new math proofs using an internal version of Claude, with help from another anonymous human researcher.",
+      "MIT mathematician Andrew Sutherland said he verified all 41 Lean proofs, which resolve many important problems in number theory; Sutherland also posted a more readable reconstruction of the proofs.",
+      "The results sparked a public clash with rival OpenAI, whose employee announced overlapping results on December 12 before Alpöge released his proofs."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-scientists-give-robots-glowing-skin-that-lights-up-with-every-move.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-anthropic-s-game-changing-math-results-verified-by-independent-mathematician.mp3",
      "num": 3
     },
     {
-     "headline": "Apple delays AI watch listening features indefinitely",
-     "url": "https://www.usatoday.com/story/tech/news/2026/12/14/apple-watch-ai-features-delayed/93234335007/",
-     "source": "USA Today",
-     "date": "December 14, 2026",
+     "headline": "This famous number is irrational, according to AI. Mathematicians have deeper questions",
+     "url": "https://www.scientificamerican.com/article/this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-questions/",
+     "source": "Scientific American",
+     "date": "December 15, 2026",
      "bullets": [
-      "Apple delayed Siri Recap (listens during the day and creates AI summaries of conversations) and Live Rewind, due in the watchOS 27.3 update released Monday, Dec. 14, saying it needs to refine them and address feedback.",
-      "Bloomberg reported the delay amid privacy controversy, with legal experts saying the listening features could test eavesdropping laws.",
-      "Both features remain in developer and public betas for Apple Watch Series 12 / Ultra 4; rival AI listening wearables from Amazon and Meta are already on the market."
+      "OpenAI released more than 700 claimed mathematical proofs produced by its internal AI model on October 6; among them is a claimed proof that Catalan's constant (approximately 0.916) is irrational.",
+      "Mathematicians are still evaluating whether the claimed proof is correct; Oxford's Francis Brown called its style alien to human writing, and Winnipeg's Payman Eskandari called it borderline unreadable and said human work is needed to verify it.",
+      "Brown said the AI proofs used a novel optimization method for difficult irrationality proofs that he and a few other mathematicians had been developing, calling it a proof of principle for the technique."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-apple-delays-ai-watch-listening-features-indefinitely.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-ques.mp3",
      "num": 4
-    },
-    {
-     "headline": "ChatGPT will suspend teen accounts if violence mentioned",
-     "url": "https://www.usatoday.com/story/tech/tips/2026/12/14/chatgpt-violent-conversations-warnings-account-suspensions/93229673007/",
-     "source": "USA Today",
-     "date": "December 14, 2026",
-     "bullets": [
-      "Under new safeguards, ChatGPT shows in-chat warnings when users appear fixated on violence and may suspend accounts for 24 hours if the behaviour continues; parents with linked teen accounts are notified.",
-      "OpenAI said specialised classifiers flag violent conversations, and estimated 60% of accounts previously sent for expert review would have drawn a warning or pause under the new rules.",
-      "The change comes amid wrongful-death lawsuits over teen chatbot use; Pew data cited says 68% of 15- to 17-year-olds used AI chatbots as of December 2025."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-chatgpt-will-suspend-teen-accounts-if-violence-mentioned.mp3",
-     "num": 5
     }
    ],
    "subsections": []
@@ -83,80 +70,93 @@
    "name": "What impact AI is having on the economy",
    "note": "Up to 5 stories. 4 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 14 – December 17, 2026.",
    "stories": [
     {
-     "headline": "New York Times signs expanded AI content deal with Google",
-     "url": "https://www.reuters.com/legal/litigation/new-york-times-signs-expanded-ai-content-deal-with-google-2026-12-15/",
-     "source": "Reuters",
-     "date": "December 15, 2026",
-     "bullets": [
-      "The New York Times said Tuesday it would allow Google to use its content in Google's AI products and services under an expanded licensing agreement.",
-      "The Times called the deal consistent with its strategy of partnerships that \"recognize the value of our journalism\"; Google said it had partnered with 400+ publishers, including CNN and Axios, for its News AI pilot.",
-      "The deal comes as publishers step up legal efforts over unauthorised AI training use — the Times recently sued SpaceX subsidiary SpaceXSI over alleged misuse of its articles to train Grok."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-new-york-times-signs-expanded-ai-content-deal-with-google.mp3",
-     "num": 6
-    },
-    {
-     "headline": "Stocks fall again on Wall Street as Big Tech remains unsteady",
-     "url": "https://apprise.news/article/stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady-dd6fee093f3d",
+     "headline": "The Trump administration says AI so far is changing jobs, not eliminating them",
+     "url": "https://www.tmj4.com/politics/the-president/the-trump-administration-says-ai-so-far-is-changing-jobs-not-eliminating-them",
      "source": "Associated Press",
-     "date": "December 15, 2026",
+     "date": "December 16, 2026",
      "bullets": [
-      "Stocks added to recent losses Tuesday amid worries about AI profits, inflation and interest rates: S&P 500 fell 1.3% (91.12 points to 6,893.46), Dow fell 1.6%, Nasdaq fell 0.9% and is now in the red for the year.",
-      "Nvidia fell 3.6% and has lost half its market value since its October high, while Oracle surged 9.9% on earnings and Cloudflare jumped on an $8.6 billion AI deal.",
-      "AP said markets are trying to judge whether future AI profits can justify high valuations and costly AI infrastructure investment, against an economy squeezed by still-hot inflation."
+      "The Trump administration launched the SI Workforce Hub, a Labor Department and White House initiative to monitor how AI is reshaping the US economy, combining government data with insights from more than 40 private-sector partners including Anthropic, Google, Microsoft, Nvidia, OpenAI and Walmart.",
+      "Its initial analysis says AI appears to be transforming jobs instead of eliminating them, identifying about 3.7 million job openings since 2023 tied to AI infrastructure such as data centers and chip factories, and a record number of applications to start businesses.",
+      "The report includes Microsoft data showing no statistical link between an occupation's exposure to AI and its employment levels, and notes more job postings require AI skills and offer higher salaries."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady.mp3",
-     "num": 7
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-the-trump-administration-says-ai-so-far-is-changing-jobs-not-eliminating-them.mp3",
+     "num": 5
     },
     {
-     "headline": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
-     "url": "https://www.wsj.com/business/earnings/oracle-reports-surging-cloud-growth-completes-texas-data-center-87684998",
-     "source": "The Wall Street Journal",
-     "date": "December 15, 2026",
-     "bullets": [
-      "Oracle's cloud revenue rose 80% to $14.33 billion, lifting total revenue 38% to $22.09 billion, beating the $21.32 billion analysts expected; adjusted EPS was $2.04 vs. $1.89 expected.",
-      "Oracle completed its gigawatt-scale Abilene, Texas data center ahead of schedule, said its investment plans through fiscal 2030 are fully funded, and reported remaining performance obligations of $638 billion.",
-      "Quarterly free cash flow was negative $24.4 billion on accelerated AI data-center spending, and Oracle raised $20 billion in debt and equity during the quarter."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oracle-reports-surging-cloud-growth-completes-texas-data-center.mp3",
-     "num": 8
-    },
-    {
-     "headline": "US stock futures rise as AI trade recovers; data on tap",
-     "url": "https://www.reuters.com/business/us-stock-futures-rise-ai-trade-recovers-data-tap-2026-12-16/",
+     "headline": "OpenAI faces resistance from banks in bid for additional credit, sources say",
+     "url": "https://www.reuters.com/world/openai-faces-resistance-banks-bid-additional-credit-sources-say-2026-12-16/",
      "source": "Reuters",
      "date": "December 16, 2026",
      "bullets": [
-      "U.S. stock futures rose Wednesday as AI stocks drew investors back after Tuesday's pullback: at 05:20 ET, S&P 500 E-minis +0.55%, Nasdaq 100 E-minis +0.96%, Dow E-minis +0.15%.",
-      "Chips bounced back — Nvidia +1.6%, Intel +2.5%, Micron +3.1% — though Nvidia had on Tuesday lost half its gains since its October record close, amid broader concerns over AI financing and returns.",
-      "AI financing concerns resurfaced after Nvidia-backed Nscale paused construction of a data center meant to supply Anthropic, citing a funding crunch; markets awaited retail sales and Fed-path data."
+      "OpenAI has approached banks about expanding its multibillion-dollar revolving credit facility (about $5.2 billion as of July) ahead of a planned IPO, but some banks are wary of increasing exposure as investors grow cautious about its prolonged path to profitability.",
+      "The ChatGPT maker is expected to burn through $45 billion in cash in 2026, up from an earlier projection of $25 billion, and another $40 billion in 2027, according to The Information as cited by Reuters.",
+      "Concerns about AI profitability, cash flows and debt sustainability have hammered AI stocks and bonds through the autumn, wiping out all of the Nasdaq's 2026 gains."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-us-stock-futures-rise-as-ai-trade-recovers-data-on-tap.mp3",
-     "num": 9
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-openai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say.mp3",
+     "num": 6
+    },
+    {
+     "headline": "Databricks Hits $236 Billion Valuation With New Investment",
+     "url": "https://www.wsj.com/cio-journal/databricks-hits-236-billion-valuation-with-new-investment-9e4978c1",
+     "source": "The Wall Street Journal",
+     "date": "December 16, 2026",
+     "bullets": [
+      "Databricks is raising $4 billion in a strategic funding round valuing the data-analytics and AI software company at $236 billion, a 24% increase from its August valuation; the round is led by TPG and co-led by Clearlake, J.P. Morgan Asset Management and T. Rowe Price.",
+      "The company crossed an $8 billion annual revenue run rate in its third quarter ended in October, up from $7 billion over the summer, with less than 10% of that revenue from reselling AI tokens.",
+      "Databricks also announced Unity Ontology, an institutional knowledge layer connecting enterprise data with AI and agents, to be open-sourced."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-databricks-hits-236-billion-valuation-with-new-investment.mp3",
+     "num": 7
+    },
+    {
+     "headline": "AI stocks are sinking. You may own more than you know",
+     "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/17/do-american-investors-own-too-much-ai-stock/93259468007/",
+     "source": "USA Today",
+     "date": "December 17, 2026",
+     "bullets": [
+      "AI companies make up 42% of the average investor's stock portfolio, according to a JPMorganChase Institute analysis of 450,000 self-directed investors' holdings in 42 AI-related stocks in September 2026.",
+      "AI stocks have foundered in recent weeks: the Nasdaq was down more than 5% over the past month as of Dec. 16, and more than 12% over six months.",
+      "Vanguard found the average Vanguard investor's AI exposure rose from 28% in December 2024 to 35% in November 2026, and that AI stocks now make up 37% of the US stock market as a whole."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-ai-stocks-are-sinking-you-may-own-more-than-you-know.mp3",
+     "num": 8
     }
    ],
    "subsections": []
   },
   {
    "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 14 – December 17, 2026.",
    "stories": [
     {
-     "headline": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
-     "url": "https://www.energyconnects.com/news/utilities/2026/december/ai-data-center-tax-pushed-by-progressive-moderate-democrats/",
-     "source": "Bloomberg",
-     "date": "December 15, 2026",
+     "headline": "States sue OpenAI, Google, Meta to stop high risk AI models",
+     "url": "https://www.usatoday.com/story/tech/2026/12/16/attorneys-general-sue-ai-companies/93259977007/",
+     "source": "USA Today",
+     "date": "December 16, 2026",
      "bullets": [
-      "Democratic Senators Elizabeth Warren and Lisa Blunt Rochester and Rep. Brad Schneider introduced legislation Tuesday to tax large AI data centers at $0.10/kWh at ≥20 MW peak use and $0.20/kWh above 500 MW, with sub-20 MW and university/government/tribal centers exempt.",
-      "The Yale Budget Lab estimates the tax would raise more than $440 billion over 10 years; sponsors say it addresses layoffs, rising electricity bills, and inequality driven by data centers — costs that fall on states hosting them.",
-      "Warren (Senate Finance) and Schneider (House Ways & Means / New Democrat Coalition chair) give the bill a path in the incoming Democratic Congress, though a Trump veto is possible."
+      "Attorneys general from four states sued OpenAI, Google, Meta and other AI companies, seeking to stop high risk AI models.",
+      "The states seek independent safety oversight rather than monetary damages, alleging the models pose a public danger.",
+      "A Reuters report on the same suit, filed December 16, described a bipartisan coalition seeking an injunction halting development and release of high-risk models until independent monitors verify they are reasonably safe."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-data-center-tax-pushed-by-progressive-moderate-democrats.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-states-sue-openai-google-meta-to-stop-high-risk-ai-models.mp3",
+     "num": 9
+    },
+    {
+     "headline": "Make SpaceX pay for oversight of its Arizona data center | Opinion",
+     "url": "https://www.azcentral.com/story/opinion/op-ed/2026/12/16/spacex-data-center-cochise-arizona/93245186007/",
+     "source": "The Arizona Republic",
+     "date": "December 16, 2026",
+     "bullets": [
+      "The writer attended the Dec. 9 Cochise County hearing where commissioners voted 7-2 to approve land use for SpaceX's Colossus 3, a $50 billion AI data center near Willcox, sending it to the Board of Supervisors.",
+      "It argues a rural county lacks the institutional capacity to monitor and enforce conditions on a corporation of SpaceX's scale over the project's lifetime.",
+      "It urges that, before a final development agreement, SpaceX finance dedicated oversight personnel and independent regulatory, scientific, engineering and legal expertise."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-make-spacex-pay-for-oversight-of-its-arizona-data-center-opinion.mp3",
      "num": 10
     }
    ],
@@ -164,535 +164,728 @@
   },
   {
    "name": "Carnivore",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 14 – December 17, 2026.",
    "stories": [
     {
-     "headline": "Steak with blue cheese sauce and roasted cabbage",
-     "url": "https://www.dietdoctor.com/recipes/steak-with-blue-cheese-sauce",
-     "source": "Diet Doctor",
-     "date": "December 14, 2026",
+     "headline": "Leaving Weight Watchers for Carnivore After 55",
+     "url": "https://carnivoreweekly.com/blog/2026-12-16-leaving-weight-watchers-for-carnivore.html",
+     "source": "Carnivore Weekly",
+     "date": "December 16, 2026",
      "bullets": [
-      "Juicy, pan-seared steak bites topped with a rich, creamy blue cheese sauce, served with oven-roasted cabbage wedges — described by Diet Doctor as a satisfying low-carb dinner with classic steakhouse flavors.",
-      "Steak (ribeye and sirloin recommended) is seared 2–4 minutes per side, rested 5–10 minutes, and sliced against the grain; the sauce is butter, garlic, heavy cream, and melted blue cheese simmered gently without boiling.",
-      "Cabbage wedges are roasted at 425°F (220°C) for 25–30 minutes; leftovers keep 3–4 days refrigerated, stored separately."
+      "Stop counting points, but keep the weekly weigh-in and planning-ahead habits, and let go of fear of fat.",
+      "For the first 8 weeks most people count nothing, eating meat, eggs and fat until full; protein anchor 0.8-1.0 g per pound of goal weight, fat as the dial, salt around 3-5 g sodium per day.",
+      "First-week drop of 3-7 lb is mostly water, then about 0.5-1 lb per week after 50."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-steak-with-blue-cheese-sauce-and-roasted-cabbage.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-leaving-weight-watchers-for-carnivore-after-55.mp3",
      "num": 11
-    }
-   ],
-   "subsections": []
-  },
-  {
-   "name": "Keto",
-   "note": "Up to 5 stories. 1 found today.",
-   "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
-   "stories": [
+    },
     {
-     "headline": "Salmon medallions with creamy broccoli purée",
-     "url": "https://www.dietdoctor.com/recipes/salmon-medallions-with-broccoli-puree",
-     "source": "Diet Doctor",
-     "date": "December 14, 2026",
+     "headline": "Taking Omeprazole and Starting Carnivore After 50",
+     "url": "https://carnivoreweekly.com/blog/2026-12-15-omeprazole-and-carnivore-after-50.html",
+     "source": "Carnivore Weekly",
+     "date": "December 15, 2026",
      "bullets": [
-      "Tender, pan-seared salmon medallions basted with fragrant garlic butter, served with a silky broccoli purée — described by Diet Doctor as an elegant low-carb dinner.",
-      "Skin helps the medallions hold their shape; preferred internal temperature is 125–130°F (52–54°C) for moist texture, with the USDA recommendation of 145°F (63°C) noted.",
-      "The purée blends very tender, well-drained broccoli with butter and cream cheese; it can be made up to 3 days ahead, and cauliflower is offered as an alternative."
+      "You can start carnivore while taking omeprazole — change the food first, keep taking the pill exactly as prescribed, and let the prescriber decide any change.",
+      "Stopping suddenly can cause rebound acid worse than the original heartburn.",
+      "Track heartburn days, timing, food, and pills in a notebook for 8-12 weeks to bring to the doctor."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-salmon-medallions-with-creamy-broccoli-pur-e.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-taking-omeprazole-and-starting-carnivore-after-50.mp3",
      "num": 12
     }
    ],
    "subsections": []
   },
   {
-   "name": "Payson, AZ",
-   "note": "Up to 5 stories. 2 found today.",
+   "name": "Keto",
+   "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 14 – December 17, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Payson, AZ",
+   "note": "Up to 5 stories. 4 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 14 – December 17, 2026.",
    "stories": [
     {
-     "headline": "Payson schools will launch system to track students on buses",
-     "url": "https://mountainbearhomes.com/news/payson-schools-will-launch-system-to-track-students-on-buses/",
+     "headline": "Payson pulls out girls hoops OT thriller at Fountain Hills",
+     "url": "https://localpulsenews.com/article/25979-payson-pulls-out-girls-hoops-ot-thriller",
      "source": "Payson Roundup",
-     "date": "December 13, 2026",
+     "date": "December 16, 2026",
      "bullets": [
-      "The Payson Unified School District will spend $80,000 on a new system to track students as they board and exit school buses.",
-      "The system is intended as an added layer of security and to help administrators better manage bus routes."
+      "Payson pulled out a 43-42 girls basketball overtime thriller at Fountain Hills on Dec. 15.",
+      "Bebhinn Wile scored 14 points and Lydia Burnett scored 13 points for Payson."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-payson-schools-will-launch-system-to-track-students-on-buses.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-payson-pulls-out-girls-hoops-ot-thriller-at-fountain-hills.mp3",
      "num": 13
     },
     {
-     "headline": "Arizona boys high school basketball rankings, 6A through 1A, Dec. 14",
-     "url": "https://www.azcentral.com/story/sports/high-school/2026/12/14/arizona-hs-boys-basketball-rankings-dec-14-2026/93235243007/",
-     "source": "The Arizona Republic",
-     "date": "December 14, 2026",
+     "headline": "Sias' late shot helps Payson snap 24-game skid vs. Fountain Hills",
+     "url": "https://localpulsenews.com/article/25978-sias-late-shot-helps-payson-snap-24",
+     "source": "Payson Roundup",
+     "date": "December 16, 2026",
      "bullets": [
-      "The Arizona Republic's updated AIA boys basketball rankings as of Dec. 14, 2026, based on AIA365.com records, list Payson at No. 10 in the 3A Conference.",
-      "Payson's record in the 3A list is 5-3; Chinle (8-0) is No. 1 in 3A."
+      "Manny Sias sank a three-point field goal with 7 seconds remaining to lift Payson to a 35-34 boys basketball win at Fountain Hills on Dec. 15.",
+      "The win snapped Payson's 24-game skid against Fountain Hills."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-arizona-boys-high-school-basketball-rankings-6a-through-1a-dec-14.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-sias-late-shot-helps-payson-snap-24-game-skid-vs-fountain-hills.mp3",
      "num": 14
+    },
+    {
+     "headline": "Winter Wonderland fills Main Street with festive fun",
+     "url": "https://mountainbearhomes.com/news/winter-wonderland-fills-main-street-with-festive-fun/",
+     "source": "Payson Roundup",
+     "date": "December 16, 2026",
+     "bullets": [
+      "Payson's historic downtown was decked out with more lights than ever before for its annual Christmas festivities last weekend.",
+      "The Winter Wonderland festivities were held on Payson's Main Street."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-winter-wonderland-fills-main-street-with-festive-fun.mp3",
+     "num": 15
+    },
+    {
+     "headline": "Payson seats new council members with tears, laughs and plea for cooperation",
+     "url": "https://mountainbearhomes.com/news/payson-seats-new-council-members-with-tears-laughs-and-plea-for-cooperation/",
+     "source": "Payson Roundup",
+     "date": "December 15, 2026",
+     "bullets": [
+      "The guard changed on the Payson Town Council last week, with new council members seated.",
+      "The seating included tears, laughs and a plea for cooperation."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-payson-seats-new-council-members-with-tears-laughs-and-plea-for-cooperation.mp3",
+     "num": 16
     }
    ],
    "subsections": []
   },
   {
    "name": "Solar",
-   "note": "Up to 5 stories, with subsections Panels and Battery. 1 found today.",
+   "note": "Up to 5 stories, with subsections Panels and Battery. 4 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 13 – December 16, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 14 – December 17, 2026.",
    "stories": [
     {
-     "headline": "Oxfordshire solar farm could power 12,000 homes after approval",
-     "url": "https://www.everywherenews.net/news/articles/cwn703gzy7ygo",
-     "source": "BBC News",
-     "date": "December 15, 2026",
+     "headline": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says",
+     "url": "https://www.reuters.com/business/energy/societe-generale-expects-renewable-energy-dealmaking-boom-extending-into-2027-2026-12-16/",
+     "source": "Reuters",
+     "date": "December 16, 2026",
      "bullets": [
-      "Plans to build Witney Solar Farm, between Curbridge and Brize Norton, have been approved; developers say it could provide about 30MW of power, enough for about 12,000 homes, once operational.",
-      "Approval came after a delay: nearby wedding venue Caswell House feared \"catastrophic\" contamination of its sole drinking-water spring, in part from a planned battery energy storage system near the spring.",
-      "In updated plans, developer AMPYR Solar Europe removed the battery storage system and added a 50m (164ft) buffer between the solar panels and the spring; planning officers cited renewable-energy, energy-security and net-zero benefits."
+      "SocGen's renewable energy financing jumped 38% to $7.3 billion in 2026, from $5.3 billion a year earlier, across 58 transactions.",
+      "Global renewable financing rose 4% to $176 billion, and SocGen's work included a 400 MW solar portfolio in Texas.",
+      "Financing for solar, wind, battery storage and carbon capture is expected to keep growing in 2027 despite political uncertainty in Europe."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oxfordshire-solar-farm-could-power-12-000-homes-after-approval.mp3",
-     "num": 15
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-societe-generale-expects-renewable-energy-dealmaking-boom-extending-into-2027-so.mp3",
+     "num": 17
+    },
+    {
+     "headline": "China's carbon emissions set for first fall in decade as early peak looks likelier",
+     "url": "https://www.reuters.com/sustainability/cop/chinas-carbon-emissions-set-first-fall-decade-early-peak-looks-likelier-2026-12-17/",
+     "source": "Reuters",
+     "date": "December 17, 2026",
+     "bullets": [
+      "China's fossil-fuel CO2 is forecast to fall 0.9% to 12.3 billion metric tons in 2026, its first annual fall in a decade, with experts' most-cited peak year now 2028.",
+      "The power sector has installed roughly 1,600 GW of wind and solar since the turn of the decade — more than the entire US electricity fleet — and coal produced less than half of China's power in the first six months of 2026.",
+      "Risk remains from a pipeline of newly permitted coal plants."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-china-s-carbon-emissions-set-for-first-fall-in-decade-as-early-peak-looks-likeli.mp3",
+     "num": 18
+    },
+    {
+     "headline": "Plans for solar farm for 18,000 homes rejected",
+     "url": "https://bbcresume.pages.dev/news/articles/ck987z2zr5q1o",
+     "source": "BBC News",
+     "date": "December 17, 2026",
+     "bullets": [
+      "Yardley Road Solar Farm would have put photovoltaic panels on about 220 acres (89 hectares) between Potterspury and Yardley Gobion, Northamptonshire.",
+      "Developers said it could have powered more than 18,000 homes and operated for 40 years.",
+      "Seven councillors voted to refuse, four against refusal, three abstained, over farmland and countryside impact; the developer has six months to appeal."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-plans-for-solar-farm-for-18-000-homes-rejected.mp3",
+     "num": 19
     }
    ],
    "subsections": [
     {
      "name": "Panels",
      "note": "Up to 5 stories.",
-     "nonews": "No real news found for this subsection in the named sources for December 13 – December 16, 2026.",
+     "nonews": "No real news found for this subsection in the named sources for December 14 – December 17, 2026.",
      "stories": []
     },
     {
      "name": "Battery",
-     "note": "Up to 5 stories.",
-     "nonews": "No real news found for this subsection in the named sources for December 13 – December 16, 2026.",
-     "stories": []
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 14 – December 17, 2026.",
+     "stories": [
+      {
+       "headline": "Plans for solar farm near primary school rejected",
+       "url": "https://bbcresume.pages.dev/news/articles/cm9w9enw7kvdo",
+       "source": "BBC News",
+       "date": "December 17, 2026",
+       "bullets": [
+        "Boom Power proposed a 236-acre, 49.9-megawatt solar farm and battery energy storage system at Lawrence House Farm between Scotton, Lingerfield and Brearton, near Knaresborough, close to Scotton Lingerfield Primary School and a nursery; the scheme would have powered about 13,450 homes a year.",
+        "North Yorkshire Council's strategic planning committee refused permission despite planning officers recommending approval; the application drew 246 objections over fire safety, loss of high-quality agricultural land, countryside impact, and construction traffic.",
+        "The battery compound had already been moved more than 350m from the school in amended plans, but a councillor with a fire-service background said the potential consequences of a battery fire remained unacceptable; officers had concluded fire safety measures were suitable."
+       ],
+       "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-plans-for-solar-farm-near-primary-school-rejected.mp3",
+       "num": 20
+      }
+     ]
     }
    ]
   }
  ],
  "tracks": [
   {
-   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-point-at-which-humans-can-no-longer-keep-pace-with-ai-has-begun-anthropic-says.mp3",
-   "size_bytes": 709988,
+   "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round.mp3",
+   "size_bytes": 815972,
    "sentences": [
     {
-     "t": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+     "t": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
      "s": 0.0,
-     "e": 6.94
+     "e": 6.27
     },
     {
-     "t": "Anthropic co-founder Jack Clark told a London conference the singularity \"basically think started this summer,\" citing recent AI-enabled mathematical breakthroughs as evidence.",
-     "s": 6.94,
-     "e": 17.12
+     "t": "Physical Intelligence unveiled Pi 1, a model that lets robots carry out lengthy, multi-step tasks requiring planning, reasoning and precise physical movements, combining language, visual information, video and robotic movements.",
+     "s": 6.27,
+     "e": 19.69
     },
     {
-     "t": "Clark pointed to a mathematician's claimed use of Claude to solve the Riemann hypothesis, unsolved for 170 years, and said similar discoveries would sweep through the sciences.",
-     "s": 17.12,
-     "e": 29.62
+     "t": "The company said Pi 1 achieved a task horizon of nearly seven minutes, compared with 39 seconds for a model developed eight months earlier, and was tested on more than 300 instructions across over 10,000 trials.",
+     "s": 19.69,
+     "e": 35.81
     },
     {
-     "t": "Experts were sceptical: Gina Neff called the term science fiction and Stephanie Hare said AI is far from surpassing humans in all tasks; recursive self-improvement has not yet happened.",
-     "s": 29.62,
-     "e": 43.04
+     "t": "In demonstrations robots powered by the model unpacked groceries, prepared meals, put away laundry and assembled electrical components; the model is being made available to partners through an API beta program.",
+     "s": 35.81,
+     "e": 49.68
     }
    ]
   },
   {
-   "title": "AI could help prevent rheumatoid arthritis before the pain begins",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-could-help-prevent-rheumatoid-arthritis-before-the-pain-begins.mp3",
-   "size_bytes": 570212,
+   "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-airlines-turn-to-ai-to-boost-ticket-revenue-raising-fears-over-fares-and-privacy.mp3",
+   "size_bytes": 817892,
    "sentences": [
     {
-     "t": "AI could help prevent rheumatoid arthritis before the pain begins",
+     "t": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
      "s": 0.0,
-     "e": 4.9
+     "e": 6.4
     },
     {
-     "t": "University of Colorado Anschutz researchers say rheumatoid arthritis develops biologically years before joint pain, leaving hidden immune-system clues.",
-     "s": 4.9,
-     "e": 13.73
+     "t": "Airlines worldwide are increasingly using AI to adjust ticket prices, sometimes overturning longstanding practices such as offering cheaper fares to passengers who book early, with some carriers letting the technology make pricing decisions with limited human intervention.",
+     "s": 6.4,
+     "e": 23.3
     },
     {
-     "t": "AI and machine learning could combine genetics, blood proteins, immune cells, microbiome and environmental data to predict who is most likely to develop the disease.",
-     "s": 13.73,
-     "e": 25.99
+     "t": "Fetcherr, which supplies technology to Azul and Virgin Atlantic, said nine airline partners achieved an average 7% revenue increase relative to flying capacity after adopting its pricing system.",
+     "s": 23.3,
+     "e": 36.09
     },
     {
-     "t": "There is no reliable prevention yet, but earlier identification could let doctors intervene before permanent joint damage.",
-     "s": 25.99,
-     "e": 34.32
+     "t": "The shift has drawn scrutiny from US regulators and consumer groups, and proposed class-action lawsuits allege airlines used personal data to set individualized fares — allegations Delta and Fetcherr denied.",
+     "s": 36.09,
+     "e": 49.8
     }
    ]
   },
   {
-   "title": "Scientists give robots glowing skin that lights up with every move",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-scientists-give-robots-glowing-skin-that-lights-up-with-every-move.mp3",
-   "size_bytes": 588260,
+   "title": "Anthropic's game-changing math results verified by independent mathematician",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-anthropic-s-game-changing-math-results-verified-by-independent-mathematician.mp3",
+   "size_bytes": 651620,
    "sentences": [
     {
-     "t": "Scientists give robots glowing skin that lights up with every move",
+     "t": "Anthropic's game-changing math results verified by independent mathematician",
      "s": 0.0,
-     "e": 4.48
+     "e": 3.89
     },
     {
-     "t": "DGIST researchers built tubular mechanoluminescent fibers — zinc sulfide particles in flexible polymer inside a silicone tube — that glow green when stretched, bent or pressed.",
-     "s": 4.48,
-     "e": 15.07
-    },
-    {
-     "t": "The fibers stretched to over 200% of their length and kept emitting light after more than 1,000 stretch cycles; meshed over a soft robot, they showed its movement with no battery or separate sensors.",
-     "s": 15.07,
-     "e": 28.92
-    },
-    {
-     "t": "The team aims to extend the work to wearable devices and artificial skin for human-robot interaction.",
-     "s": 28.92,
-     "e": 35.44
-    }
-   ]
-  },
-  {
-   "title": "Apple delays AI watch listening features indefinitely",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-apple-delays-ai-watch-listening-features-indefinitely.mp3",
-   "size_bytes": 658148,
-   "sentences": [
-    {
-     "t": "Apple delays AI watch listening features indefinitely",
-     "s": 0.0,
-     "e": 3.1
-    },
-    {
-     "t": "Apple delayed Siri Recap (listens during the day and creates AI summaries of conversations) and Live Rewind, due in the watchOS 27.3 update released Monday, Dec.",
-     "s": 3.1,
+     "t": "Anthropic employee Levent Alpöge found 41 new math proofs using an internal version of Claude, with help from another anonymous human researcher.",
+     "s": 3.89,
      "e": 14.59
     },
     {
-     "t": "14, saying it needs to refine them and address feedback.",
+     "t": "MIT mathematician Andrew Sutherland said he verified all 41 Lean proofs, which resolve many important problems in number theory; Sutherland also posted a more readable reconstruction of the proofs.",
      "s": 14.59,
-     "e": 19.02
+     "e": 28.7
     },
     {
-     "t": "Bloomberg reported the delay amid privacy controversy, with legal experts saying the listening features could test eavesdropping laws.",
-     "s": 19.02,
-     "e": 26.98
-    },
-    {
-     "t": "Both features remain in developer and public betas for Apple Watch Series 12 / Ultra 4; rival AI listening wearables from Amazon and Meta are already on the market.",
-     "s": 26.98,
-     "e": 39.8
+     "t": "The results sparked a public clash with rival OpenAI, whose employee announced overlapping results on December 12 before Alpöge released his proofs.",
+     "s": 28.7,
+     "e": 39.4
     }
    ]
   },
   {
-   "title": "ChatGPT will suspend teen accounts if violence mentioned",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-chatgpt-will-suspend-teen-accounts-if-violence-mentioned.mp3",
-   "size_bytes": 719588,
+   "title": "This famous number is irrational, according to AI. Mathematicians have deeper questions",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-ques.mp3",
+   "size_bytes": 829028,
    "sentences": [
     {
-     "t": "ChatGPT will suspend teen accounts if violence mentioned",
+     "t": "This famous number is irrational, according to AI. Mathematicians have deeper questions",
      "s": 0.0,
-     "e": 3.75
+     "e": 5.41
     },
     {
-     "t": "Under new safeguards, ChatGPT shows in-chat warnings when users appear fixated on violence and may suspend accounts for 24 hours if the behaviour continues; parents with linked teen accounts are notified.",
-     "s": 3.75,
-     "e": 18.3
+     "t": "OpenAI released more than 700 claimed mathematical proofs produced by its internal AI model on October 6; among them is a claimed proof that Catalan's constant (approximately 0.916) is irrational.",
+     "s": 5.41,
+     "e": 18.93
     },
     {
-     "t": "OpenAI said specialised classifiers flag violent conversations, and estimated 60% of accounts previously sent for expert review would have drawn a warning or pause under the new rules.",
-     "s": 18.3,
-     "e": 31.44
+     "t": "Mathematicians are still evaluating whether the claimed proof is correct; Oxford's Francis Brown called its style alien to human writing, and Winnipeg's Payman Eskandari called it borderline unreadable and said human work is needed to verify it.",
+     "s": 18.93,
+     "e": 35.61
     },
     {
-     "t": "The change comes amid wrongful-death lawsuits over teen chatbot use; Pew data cited says 68% of 15- to 17-year-olds used AI chatbots as of December 2025.",
-     "s": 31.44,
-     "e": 43.64
+     "t": "Brown said the AI proofs used a novel optimization method for difficult irrationality proofs that he and a few other mathematicians had been developing, calling it a proof of principle for the technique.",
+     "s": 35.61,
+     "e": 50.48
     }
    ]
   },
   {
-   "title": "New York Times signs expanded AI content deal with Google",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-new-york-times-signs-expanded-ai-content-deal-with-google.mp3",
+   "title": "The Trump administration says AI so far is changing jobs, not eliminating them",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-the-trump-administration-says-ai-so-far-is-changing-jobs-not-eliminating-them.mp3",
+   "size_bytes": 960740,
+   "sentences": [
+    {
+     "t": "The Trump administration says AI so far is changing jobs, not eliminating them",
+     "s": 0.0,
+     "e": 5.92
+    },
+    {
+     "t": "The Trump administration launched the SI Workforce Hub, a Labor Department and White House initiative to monitor how AI is reshaping the US economy, combining government data with insights from more than 40 private-sector partners including Anthropic, Google, Microsoft, Nvidia, OpenAI and Walmart.",
+     "s": 5.92,
+     "e": 25.49
+    },
+    {
+     "t": "Its initial analysis says AI appears to be transforming jobs instead of eliminating them, identifying about 3.7 million job openings since 2023 tied to AI infrastructure such as data centers and chip factories, and a record number of applications to start businesses.",
+     "s": 25.49,
+     "e": 44.61
+    },
+    {
+     "t": "The report includes Microsoft data showing no statistical link between an occupation's exposure to AI and its employment levels, and notes more job postings require AI skills and offer higher salaries.",
+     "s": 44.61,
+     "e": 58.72
+    }
+   ]
+  },
+  {
+   "title": "OpenAI faces resistance from banks in bid for additional credit, sources say",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-openai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say.mp3",
+   "size_bytes": 863972,
+   "sentences": [
+    {
+     "t": "OpenAI faces resistance from banks in bid for additional credit, sources say",
+     "s": 0.0,
+     "e": 5.55
+    },
+    {
+     "t": "OpenAI has approached banks about expanding its multibillion-dollar revolving credit facility (about $5.2 billion as of July) ahead of a planned IPO, but some banks are wary of increasing exposure as investors grow cautious about its prolonged path to profitability.",
+     "s": 5.55,
+     "e": 24.03
+    },
+    {
+     "t": "The ChatGPT maker is expected to burn through $45 billion in cash in 2026, up from an earlier projection of $25 billion, and another $40 billion in 2027, according to The Information as cited by Reuters.",
+     "s": 24.03,
+     "e": 40.67
+    },
+    {
+     "t": "Concerns about AI profitability, cash flows and debt sustainability have hammered AI stocks and bonds through the autumn, wiping out all of the Nasdaq's 2026 gains.",
+     "s": 40.67,
+     "e": 52.68
+    }
+   ]
+  },
+  {
+   "title": "Databricks Hits $236 Billion Valuation With New Investment",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-databricks-hits-236-billion-valuation-with-new-investment.mp3",
+   "size_bytes": 766820,
+   "sentences": [
+    {
+     "t": "Databricks Hits $236 Billion Valuation With New Investment",
+     "s": 0.0,
+     "e": 3.48
+    },
+    {
+     "t": "Databricks is raising $4 billion in a strategic funding round valuing the data-analytics and AI software company at $236 billion, a 24% increase from its August valuation; the round is led by TPG and co-led by Clearlake, J.P.",
+     "s": 3.48,
+     "e": 20.03
+    },
+    {
+     "t": "Morgan Asset Management and T.",
+     "s": 20.03,
+     "e": 22.21
+    },
+    {
+     "t": "Rowe Price.",
+     "s": 22.21,
+     "e": 23.08
+    },
+    {
+     "t": "The company crossed an $8 billion annual revenue run rate in its third quarter ended in October, up from $7 billion over the summer, with less than 10% of that revenue from reselling AI tokens.",
+     "s": 23.08,
+     "e": 38.33
+    },
+    {
+     "t": "Databricks also announced Unity Ontology, an institutional knowledge layer connecting enterprise data with AI and agents, to be open-sourced.",
+     "s": 38.33,
+     "e": 46.6
+    }
+   ]
+  },
+  {
+   "title": "AI stocks are sinking. You may own more than you know",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-ai-stocks-are-sinking-you-may-own-more-than-you-know.mp3",
+   "size_bytes": 757988,
+   "sentences": [
+    {
+     "t": "AI stocks are sinking. You may own more than you know",
+     "s": 0.0,
+     "e": 4.87
+    },
+    {
+     "t": "AI companies make up 42% of the average investor's stock portfolio, according to a JPMorganChase Institute analysis of 450,000 self-directed investors' holdings in 42 AI-related stocks in September 2026.",
+     "s": 4.87,
+     "e": 17.71
+    },
+    {
+     "t": "AI stocks have foundered in recent weeks: the Nasdaq was down more than 5% over the past month as of Dec.",
+     "s": 17.71,
+     "e": 27.0
+    },
+    {
+     "t": "16, and more than 12% over six months.",
+     "s": 27.0,
+     "e": 30.55
+    },
+    {
+     "t": "Vanguard found the average Vanguard investor's AI exposure rose from 28% in December 2024 to 35% in November 2026, and that AI stocks now make up 37% of the US stock market as a whole.",
+     "s": 30.55,
+     "e": 46.04
+    }
+   ]
+  },
+  {
+   "title": "States sue OpenAI, Google, Meta to stop high risk AI models",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-states-sue-openai-google-meta-to-stop-high-risk-ai-models.mp3",
+   "size_bytes": 607460,
+   "sentences": [
+    {
+     "t": "States sue OpenAI, Google, Meta to stop high risk AI models",
+     "s": 0.0,
+     "e": 5.04
+    },
+    {
+     "t": "Attorneys general from four states sued OpenAI, Google, Meta and other AI companies, seeking to stop high risk AI models.",
+     "s": 5.04,
+     "e": 14.2
+    },
+    {
+     "t": "The states seek independent safety oversight rather than monetary damages, alleging the models pose a public danger.",
+     "s": 14.2,
+     "e": 21.98
+    },
+    {
+     "t": "A Reuters report on the same suit, filed December 16, described a bipartisan coalition seeking an injunction halting development and release of high-risk models until independent monitors verify they are reasonably safe.",
+     "s": 21.98,
+     "e": 36.64
+    }
+   ]
+  },
+  {
+   "title": "Make SpaceX pay for oversight of its Arizona data center | Opinion",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-make-spacex-pay-for-oversight-of-its-arizona-data-center-opinion.mp3",
+   "size_bytes": 704612,
+   "sentences": [
+    {
+     "t": "Make SpaceX pay for oversight of its Arizona data center | Opinion",
+     "s": 0.0,
+     "e": 5.51
+    },
+    {
+     "t": "The writer attended the Dec.",
+     "s": 5.51,
+     "e": 7.81
+    },
+    {
+     "t": "9 Cochise County hearing where commissioners voted 7-2 to approve land use for SpaceX's Colossus 3, a $50 billion AI data center near Willcox, sending it to the Board of Supervisors.",
+     "s": 7.81,
+     "e": 22.05
+    },
+    {
+     "t": "It argues a rural county lacks the institutional capacity to monitor and enforce conditions on a corporation of SpaceX's scale over the project's lifetime.",
+     "s": 22.05,
+     "e": 33.07
+    },
+    {
+     "t": "It urges that, before a final development agreement, SpaceX finance dedicated oversight personnel and independent regulatory, scientific, engineering and legal expertise.",
+     "s": 33.07,
+     "e": 42.72
+    }
+   ]
+  },
+  {
+   "title": "Leaving Weight Watchers for Carnivore After 55",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-leaving-weight-watchers-for-carnivore-after-55.mp3",
+   "size_bytes": 533732,
+   "sentences": [
+    {
+     "t": "Leaving Weight Watchers for Carnivore After 55",
+     "s": 0.0,
+     "e": 2.91
+    },
+    {
+     "t": "Stop counting points, but keep the weekly weigh-in and planning-ahead habits, and let go of fear of fat.",
+     "s": 2.91,
+     "e": 10.4
+    },
+    {
+     "t": "For the first 8 weeks most people count nothing, eating meat, eggs and fat until full; protein anchor 0.8-1.0 g per pound of goal weight, fat as the dial, salt around 3-5 g sodium per day.",
+     "s": 10.4,
+     "e": 25.38
+    },
+    {
+     "t": "First-week drop of 3-7 lb is mostly water, then about 0.5-1 lb per week after 50.",
+     "s": 25.38,
+     "e": 32.04
+    }
+   ]
+  },
+  {
+   "title": "Taking Omeprazole and Starting Carnivore After 50",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-taking-omeprazole-and-starting-carnivore-after-50.mp3",
+   "size_bytes": 425060,
+   "sentences": [
+    {
+     "t": "Taking Omeprazole and Starting Carnivore After 50",
+     "s": 0.0,
+     "e": 2.85
+    },
+    {
+     "t": "You can start carnivore while taking omeprazole — change the food first, keep taking the pill exactly as prescribed, and let the prescriber decide any change.",
+     "s": 2.85,
+     "e": 13.43
+    },
+    {
+     "t": "Stopping suddenly can cause rebound acid worse than the original heartburn.",
+     "s": 13.43,
+     "e": 17.91
+    },
+    {
+     "t": "Track heartburn days, timing, food, and pills in a notebook for 8-12 weeks to bring to the doctor.",
+     "s": 17.91,
+     "e": 25.24
+    }
+   ]
+  },
+  {
+   "title": "Payson pulls out girls hoops OT thriller at Fountain Hills",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-payson-pulls-out-girls-hoops-ot-thriller-at-fountain-hills.mp3",
+   "size_bytes": 278372,
+   "sentences": [
+    {
+     "t": "Payson pulls out girls hoops OT thriller at Fountain Hills",
+     "s": 0.0,
+     "e": 4.23
+    },
+    {
+     "t": "Payson pulled out a 43-42 girls basketball overtime thriller at Fountain Hills on Dec.",
+     "s": 4.23,
+     "e": 10.16
+    },
+    {
+     "t": "15.",
+     "s": 10.16,
+     "e": 10.58
+    },
+    {
+     "t": "Bebhinn Wile scored 14 points and Lydia Burnett scored 13 points for Payson.",
+     "s": 10.58,
+     "e": 16.08
+    }
+   ]
+  },
+  {
+   "title": "Sias' late shot helps Payson snap 24-game skid vs. Fountain Hills",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-sias-late-shot-helps-payson-snap-24-game-skid-vs-fountain-hills.mp3",
+   "size_bytes": 339812,
+   "sentences": [
+    {
+     "t": "Sias' late shot helps Payson snap 24-game skid vs. Fountain Hills",
+     "s": 0.0,
+     "e": 4.76
+    },
+    {
+     "t": "Manny Sias sank a three-point field goal with 7 seconds remaining to lift Payson to a 35-34 boys basketball win at Fountain Hills on Dec.",
+     "s": 4.76,
+     "e": 15.59
+    },
+    {
+     "t": "15.",
+     "s": 15.59,
+     "e": 16.02
+    },
+    {
+     "t": "The win snapped Payson's 24-game skid against Fountain Hills.",
+     "s": 16.02,
+     "e": 19.92
+    }
+   ]
+  },
+  {
+   "title": "Winter Wonderland fills Main Street with festive fun",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-winter-wonderland-fills-main-street-with-festive-fun.mp3",
+   "size_bytes": 262628,
+   "sentences": [
+    {
+     "t": "Winter Wonderland fills Main Street with festive fun",
+     "s": 0.0,
+     "e": 3.26
+    },
+    {
+     "t": "Payson's historic downtown was decked out with more lights than ever before for its annual Christmas festivities last weekend.",
+     "s": 3.26,
+     "e": 11.0
+    },
+    {
+     "t": "The Winter Wonderland festivities were held on Payson's Main Street.",
+     "s": 11.0,
+     "e": 15.08
+    }
+   ]
+  },
+  {
+   "title": "Payson seats new council members with tears, laughs and plea for cooperation",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-payson-seats-new-council-members-with-tears-laughs-and-plea-for-cooperation.mp3",
+   "size_bytes": 246500,
+   "sentences": [
+    {
+     "t": "Payson seats new council members with tears, laughs and plea for cooperation",
+     "s": 0.0,
+     "e": 4.57
+    },
+    {
+     "t": "The guard changed on the Payson Town Council last week, with new council members seated.",
+     "s": 4.57,
+     "e": 10.27
+    },
+    {
+     "t": "The seating included tears, laughs and a plea for cooperation.",
+     "s": 10.27,
+     "e": 14.08
+    }
+   ]
+  },
+  {
+   "title": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-societe-generale-expects-renewable-energy-dealmaking-boom-extending-into-2027-so.mp3",
+   "size_bytes": 648548,
+   "sentences": [
+    {
+     "t": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says",
+     "s": 0.0,
+     "e": 6.53
+    },
+    {
+     "t": "SocGen's renewable energy financing jumped 38% to $7.3 billion in 2026, from $5.3 billion a year earlier, across 58 transactions.",
+     "s": 6.53,
+     "e": 17.42
+    },
+    {
+     "t": "Global renewable financing rose 4% to $176 billion, and SocGen's work included a 400 MW solar portfolio in Texas.",
+     "s": 17.42,
+     "e": 27.77
+    },
+    {
+     "t": "Financing for solar, wind, battery storage and carbon capture is expected to keep growing in 2027 despite political uncertainty in Europe.",
+     "s": 27.77,
+     "e": 39.2
+    }
+   ]
+  },
+  {
+   "title": "China's carbon emissions set for first fall in decade as early peak looks likelier",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-china-s-carbon-emissions-set-for-first-fall-in-decade-as-early-peak-looks-likeli.mp3",
    "size_bytes": 655460,
    "sentences": [
     {
-     "t": "New York Times signs expanded AI content deal with Google",
+     "t": "China's carbon emissions set for first fall in decade as early peak looks likelier",
      "s": 0.0,
-     "e": 3.92
+     "e": 5.78
     },
     {
-     "t": "The New York Times said Tuesday it would allow Google to use its content in Google's AI products and services under an expanded licensing agreement.",
-     "s": 3.92,
-     "e": 13.74
+     "t": "China's fossil-fuel CO2 is forecast to fall 0.9% to 12.3 billion metric tons in 2026, its first annual fall in a decade, with experts' most-cited peak year now 2028.",
+     "s": 5.78,
+     "e": 17.76
     },
     {
-     "t": "The Times called the deal consistent with its strategy of partnerships that \"recognize the value of our journalism\"; Google said it had partnered with 400+ publishers, including CNN and Axios, for its News AI pilot.",
-     "s": 13.74,
-     "e": 27.47
+     "t": "The power sector has installed roughly 1,600 GW of wind and solar since the turn of the decade — more than the entire US electricity fleet — and coal produced less than half of China's power in the first six months of 2026.",
+     "s": 17.76,
+     "e": 35.51
     },
     {
-     "t": "The deal comes as publishers step up legal efforts over unauthorised AI training use — the Times recently sued SpaceX subsidiary SpaceXSI over alleged misuse of its articles to train Grok.",
-     "s": 27.47,
+     "t": "Risk remains from a pipeline of newly permitted coal plants.",
+     "s": 35.51,
      "e": 39.64
     }
    ]
   },
   {
-   "title": "Stocks fall again on Wall Street as Big Tech remains unsteady",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-stocks-fall-again-on-wall-street-as-big-tech-remains-unsteady.mp3",
-   "size_bytes": 819428,
+   "title": "Plans for solar farm for 18,000 homes rejected",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-plans-for-solar-farm-for-18-000-homes-rejected.mp3",
+   "size_bytes": 506852,
    "sentences": [
     {
-     "t": "Stocks fall again on Wall Street as Big Tech remains unsteady",
+     "t": "Plans for solar farm for 18,000 homes rejected",
      "s": 0.0,
-     "e": 5.23
+     "e": 3.68
     },
     {
-     "t": "Stocks added to recent losses Tuesday amid worries about AI profits, inflation and interest rates: S&P 500 fell 1.3% (91.12 points to 6,893.46), Dow fell 1.6%, Nasdaq fell 0.9% and is now in the red for the year.",
-     "s": 5.23,
-     "e": 23.28
+     "t": "Yardley Road Solar Farm would have put photovoltaic panels on about 220 acres (89 hectares) between Potterspury and Yardley Gobion, Northamptonshire.",
+     "s": 3.68,
+     "e": 13.34
     },
     {
-     "t": "Nvidia fell 3.6% and has lost half its market value since its October high, while Oracle surged 9.9% on earnings and Cloudflare jumped on an $8.6 billion AI deal.",
-     "s": 23.28,
-     "e": 37.05
+     "t": "Developers said it could have powered more than 18,000 homes and operated for 40 years.",
+     "s": 13.34,
+     "e": 20.24
     },
     {
-     "t": "AP said markets are trying to judge whether future AI profits can justify high valuations and costly AI infrastructure investment, against an economy squeezed by still-hot inflation.",
-     "s": 37.05,
-     "e": 49.88
+     "t": "Seven councillors voted to refuse, four against refusal, three abstained, over farmland and countryside impact; the developer has six months to appeal.",
+     "s": 20.24,
+     "e": 30.36
     }
    ]
   },
   {
-   "title": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oracle-reports-surging-cloud-growth-completes-texas-data-center.mp3",
-   "size_bytes": 798692,
+   "title": "Plans for solar farm near primary school rejected",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-plans-for-solar-farm-near-primary-school-rejected.mp3",
+   "size_bytes": 928868,
    "sentences": [
     {
-     "t": "Oracle Reports Surging Cloud Growth, Completes Texas Data Center",
+     "t": "Plans for solar farm near primary school rejected",
      "s": 0.0,
-     "e": 4.81
+     "e": 3.69
     },
     {
-     "t": "Oracle's cloud revenue rose 80% to $14.33 billion, lifting total revenue 38% to $22.09 billion, beating the $21.32 billion analysts expected; adjusted EPS was $2.04 vs. $1.89 expected.",
-     "s": 4.81,
-     "e": 19.76
+     "t": "Boom Power proposed a 236-acre, 49.9-megawatt solar farm and battery energy storage system at Lawrence House Farm between Scotton, Lingerfield and Brearton, near Knaresborough, close to Scotton Lingerfield Primary School and a nursery; the scheme would have powered about 13,450 homes a year.",
+     "s": 3.69,
+     "e": 23.52
     },
     {
-     "t": "Oracle completed its gigawatt-scale Abilene, Texas data center ahead of schedule, said its investment plans through fiscal 2030 are fully funded, and reported remaining performance obligations of $638 billion.",
-     "s": 19.76,
-     "e": 35.25
+     "t": "North Yorkshire Council's strategic planning committee refused permission despite planning officers recommending approval; the application drew 246 objections over fire safety, loss of high-quality agricultural land, countryside impact, and construction traffic.",
+     "s": 23.52,
+     "e": 37.81
     },
     {
-     "t": "Quarterly free cash flow was negative $24.4 billion on accelerated AI data-center spending, and Oracle raised $20 billion in debt and equity during the quarter.",
-     "s": 35.25,
-     "e": 48.6
-    }
-   ]
-  },
-  {
-   "title": "US stock futures rise as AI trade recovers; data on tap",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-us-stock-futures-rise-as-ai-trade-recovers-data-on-tap.mp3",
-   "size_bytes": 855908,
-   "sentences": [
-    {
-     "t": "US stock futures rise as AI trade recovers; data on tap",
-     "s": 0.0,
-     "e": 5.74
-    },
-    {
-     "t": "U.S. stock futures rose Wednesday as AI stocks drew investors back after Tuesday's pullback: at 05:20 ET, S&P 500 E-minis +0.55%, Nasdaq 100 E-minis +0.96%, Dow E-minis +0.15%.",
-     "s": 5.74,
-     "e": 20.34
-    },
-    {
-     "t": "Chips bounced back — Nvidia +1.6%, Intel +2.5%, Micron +3.1% — though Nvidia had on Tuesday lost half its gains since its October record close, amid broader concerns over AI financing and returns.",
-     "s": 20.34,
-     "e": 37.56
-    },
-    {
-     "t": "AI financing concerns resurfaced after Nvidia-backed Nscale paused construction of a data center meant to supply Anthropic, citing a funding crunch; markets awaited retail sales and Fed-path data.",
-     "s": 37.56,
-     "e": 52.16
-    }
-   ]
-  },
-  {
-   "title": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-ai-data-center-tax-pushed-by-progressive-moderate-democrats.mp3",
-   "size_bytes": 917348,
-   "sentences": [
-    {
-     "t": "AI Data Center Tax Pushed by Progressive, Moderate Democrats",
-     "s": 0.0,
-     "e": 4.31
-    },
-    {
-     "t": "Democratic Senators Elizabeth Warren and Lisa Blunt Rochester and Rep.",
-     "s": 4.31,
-     "e": 9.09
-    },
-    {
-     "t": "Brad Schneider introduced legislation Tuesday to tax large AI data centers at $0.10/kWh at ≥20 MW peak use and $0.20/kWh above 500 MW, with sub-20 MW and university/government/tribal centers exempt.",
-     "s": 9.09,
-     "e": 23.45
-    },
-    {
-     "t": "The Yale Budget Lab estimates the tax would raise more than $440 billion over 10 years; sponsors say it addresses layoffs, rising electricity bills, and inequality driven by data centers — costs that fall on states hosting them.",
-     "s": 23.45,
-     "e": 41.64
-    },
-    {
-     "t": "Warren (Senate Finance) and Schneider (House Ways & Means / New Democrat Coalition chair) give the bill a path in the incoming Democratic Congress, though a Trump veto is possible.",
-     "s": 41.64,
-     "e": 56.0
-    }
-   ]
-  },
-  {
-   "title": "Steak with blue cheese sauce and roasted cabbage",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-steak-with-blue-cheese-sauce-and-roasted-cabbage.mp3",
-   "size_bytes": 693092,
-   "sentences": [
-    {
-     "t": "Steak with blue cheese sauce and roasted cabbage",
-     "s": 0.0,
-     "e": 3.73
-    },
-    {
-     "t": "Juicy, pan-seared steak bites topped with a rich, creamy blue cheese sauce, served with oven-roasted cabbage wedges — described by Diet Doctor as a satisfying low-carb dinner with classic steakhouse flavors.",
-     "s": 3.73,
-     "e": 18.2
-    },
-    {
-     "t": "Steak (ribeye and sirloin recommended) is seared 2–4 minutes per side, rested 5–10 minutes, and sliced against the grain; the sauce is butter, garlic, heavy cream, and melted blue cheese simmered gently without boiling.",
-     "s": 18.2,
-     "e": 34.07
-    },
-    {
-     "t": "Cabbage wedges are roasted at 425°F (220°C) for 25–30 minutes; leftovers keep 3–4 days refrigerated, stored separately.",
-     "s": 34.07,
-     "e": 42.0
-    }
-   ]
-  },
-  {
-   "title": "Salmon medallions with creamy broccoli purée",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-salmon-medallions-with-creamy-broccoli-pur-e.mp3",
-   "size_bytes": 658148,
-   "sentences": [
-    {
-     "t": "Salmon medallions with creamy broccoli purée",
-     "s": 0.0,
-     "e": 2.88
-    },
-    {
-     "t": "Tender, pan-seared salmon medallions basted with fragrant garlic butter, served with a silky broccoli purée — described by Diet Doctor as an elegant low-carb dinner.",
-     "s": 2.88,
-     "e": 14.87
-    },
-    {
-     "t": "Skin helps the medallions hold their shape; preferred internal temperature is 125–130°F (52–54°C) for moist texture, with the USDA recommendation of 145°F (63°C) noted.",
-     "s": 14.87,
-     "e": 26.37
-    },
-    {
-     "t": "The purée blends very tender, well-drained broccoli with butter and cream cheese; it can be made up to 3 days ahead, and cauliflower is offered as an alternative.",
-     "s": 26.37,
-     "e": 39.8
-    }
-   ]
-  },
-  {
-   "title": "Payson schools will launch system to track students on buses",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-payson-schools-will-launch-system-to-track-students-on-buses.mp3",
-   "size_bytes": 314468,
-   "sentences": [
-    {
-     "t": "Payson schools will launch system to track students on buses",
-     "s": 0.0,
-     "e": 3.66
-    },
-    {
-     "t": "The Payson Unified School District will spend $80,000 on a new system to track students as they board and exit school buses.",
-     "s": 3.66,
-     "e": 11.72
-    },
-    {
-     "t": "The system is intended as an added layer of security and to help administrators better manage bus routes.",
-     "s": 11.72,
-     "e": 18.32
-    }
-   ]
-  },
-  {
-   "title": "Arizona boys high school basketball rankings, 6A through 1A, Dec. 14",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-arizona-boys-high-school-basketball-rankings-6a-through-1a-dec-14.mp3",
-   "size_bytes": 430052,
-   "sentences": [
-    {
-     "t": "Arizona boys high school basketball rankings, 6A through 1A, Dec. 14",
-     "s": 0.0,
-     "e": 5.41
-    },
-    {
-     "t": "The Arizona Republic's updated AIA boys basketball rankings as of Dec.",
-     "s": 5.41,
-     "e": 10.81
-    },
-    {
-     "t": "14, 2026, based on AIA365.com records, list Payson at No.",
-     "s": 10.81,
-     "e": 15.73
-    },
-    {
-     "t": "10 in the 3A Conference.",
-     "s": 15.73,
-     "e": 18.19
-    },
-    {
-     "t": "Payson's record in the 3A list is 5-3; Chinle (8-0) is No.",
-     "s": 18.19,
-     "e": 24.09
-    },
-    {
-     "t": "1 in 3A.",
-     "s": 24.09,
-     "e": 25.56
-    }
-   ]
-  },
-  {
-   "title": "Oxfordshire solar farm could power 12,000 homes after approval",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-16-oxfordshire-solar-farm-could-power-12-000-homes-after-approval.mp3",
-   "size_bytes": 798308,
-   "sentences": [
-    {
-     "t": "Oxfordshire solar farm could power 12,000 homes after approval",
-     "s": 0.0,
-     "e": 4.28
-    },
-    {
-     "t": "Plans to build Witney Solar Farm, between Curbridge and Brize Norton, have been approved; developers say it could provide about 30MW of power, enough for about 12,000 homes, once operational.",
-     "s": 4.28,
-     "e": 18.57
-    },
-    {
-     "t": "Approval came after a delay: nearby wedding venue Caswell House feared \"catastrophic\" contamination of its sole drinking-water spring, in part from a planned battery energy storage system near the spring.",
-     "s": 18.57,
-     "e": 32.85
-    },
-    {
-     "t": "In updated plans, developer AMPYR Solar Europe removed the battery storage system and added a 50m (164ft) buffer between the solar panels and the spring; planning officers cited renewable-energy, energy-security and net-zero benefits.",
-     "s": 32.85,
-     "e": 48.56
+     "t": "The battery compound had already been moved more than 350m from the school in amended plans, but a councillor with a fire-service background said the potential consequences of a battery fire remained unacceptable; officers had concluded fire safety measures were suitable.",
+     "s": 37.81,
+     "e": 56.72
     }
    ]
   }

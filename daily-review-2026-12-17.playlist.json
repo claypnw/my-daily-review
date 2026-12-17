@@ -1,0 +1,552 @@
+[
+  {
+    "title": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-physical-intelligence-launches-new-model-after-raising-1-5-billion-in-new-round.mp3",
+    "size_bytes": 815972,
+    "sentences": [
+      {
+        "t": "Physical Intelligence launches new model after raising $1.5 billion in new round, source says",
+        "s": 0.0,
+        "e": 6.27
+      },
+      {
+        "t": "Physical Intelligence unveiled Pi 1, a model that lets robots carry out lengthy, multi-step tasks requiring planning, reasoning and precise physical movements, combining language, visual information, video and robotic movements.",
+        "s": 6.27,
+        "e": 19.69
+      },
+      {
+        "t": "The company said Pi 1 achieved a task horizon of nearly seven minutes, compared with 39 seconds for a model developed eight months earlier, and was tested on more than 300 instructions across over 10,000 trials.",
+        "s": 19.69,
+        "e": 35.81
+      },
+      {
+        "t": "In demonstrations robots powered by the model unpacked groceries, prepared meals, put away laundry and assembled electrical components; the model is being made available to partners through an API beta program.",
+        "s": 35.81,
+        "e": 49.68
+      }
+    ]
+  },
+  {
+    "title": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-airlines-turn-to-ai-to-boost-ticket-revenue-raising-fears-over-fares-and-privacy.mp3",
+    "size_bytes": 817892,
+    "sentences": [
+      {
+        "t": "Airlines turn to AI to boost ticket revenue, raising fears over fares and privacy",
+        "s": 0.0,
+        "e": 6.4
+      },
+      {
+        "t": "Airlines worldwide are increasingly using AI to adjust ticket prices, sometimes overturning longstanding practices such as offering cheaper fares to passengers who book early, with some carriers letting the technology make pricing decisions with limited human intervention.",
+        "s": 6.4,
+        "e": 23.3
+      },
+      {
+        "t": "Fetcherr, which supplies technology to Azul and Virgin Atlantic, said nine airline partners achieved an average 7% revenue increase relative to flying capacity after adopting its pricing system.",
+        "s": 23.3,
+        "e": 36.09
+      },
+      {
+        "t": "The shift has drawn scrutiny from US regulators and consumer groups, and proposed class-action lawsuits allege airlines used personal data to set individualized fares \u2014 allegations Delta and Fetcherr denied.",
+        "s": 36.09,
+        "e": 49.8
+      }
+    ]
+  },
+  {
+    "title": "Anthropic's game-changing math results verified by independent mathematician",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-anthropic-s-game-changing-math-results-verified-by-independent-mathematician.mp3",
+    "size_bytes": 651620,
+    "sentences": [
+      {
+        "t": "Anthropic's game-changing math results verified by independent mathematician",
+        "s": 0.0,
+        "e": 3.89
+      },
+      {
+        "t": "Anthropic employee Levent Alp\u00f6ge found 41 new math proofs using an internal version of Claude, with help from another anonymous human researcher.",
+        "s": 3.89,
+        "e": 14.59
+      },
+      {
+        "t": "MIT mathematician Andrew Sutherland said he verified all 41 Lean proofs, which resolve many important problems in number theory; Sutherland also posted a more readable reconstruction of the proofs.",
+        "s": 14.59,
+        "e": 28.7
+      },
+      {
+        "t": "The results sparked a public clash with rival OpenAI, whose employee announced overlapping results on December 12 before Alp\u00f6ge released his proofs.",
+        "s": 28.7,
+        "e": 39.4
+      }
+    ]
+  },
+  {
+    "title": "This famous number is irrational, according to AI. Mathematicians have deeper questions",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-this-famous-number-is-irrational-according-to-ai-mathematicians-have-deeper-ques.mp3",
+    "size_bytes": 829028,
+    "sentences": [
+      {
+        "t": "This famous number is irrational, according to AI. Mathematicians have deeper questions",
+        "s": 0.0,
+        "e": 5.41
+      },
+      {
+        "t": "OpenAI released more than 700 claimed mathematical proofs produced by its internal AI model on October 6; among them is a claimed proof that Catalan's constant (approximately 0.916) is irrational.",
+        "s": 5.41,
+        "e": 18.93
+      },
+      {
+        "t": "Mathematicians are still evaluating whether the claimed proof is correct; Oxford's Francis Brown called its style alien to human writing, and Winnipeg's Payman Eskandari called it borderline unreadable and said human work is needed to verify it.",
+        "s": 18.93,
+        "e": 35.61
+      },
+      {
+        "t": "Brown said the AI proofs used a novel optimization method for difficult irrationality proofs that he and a few other mathematicians had been developing, calling it a proof of principle for the technique.",
+        "s": 35.61,
+        "e": 50.48
+      }
+    ]
+  },
+  {
+    "title": "The Trump administration says AI so far is changing jobs, not eliminating them",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-the-trump-administration-says-ai-so-far-is-changing-jobs-not-eliminating-them.mp3",
+    "size_bytes": 960740,
+    "sentences": [
+      {
+        "t": "The Trump administration says AI so far is changing jobs, not eliminating them",
+        "s": 0.0,
+        "e": 5.92
+      },
+      {
+        "t": "The Trump administration launched the SI Workforce Hub, a Labor Department and White House initiative to monitor how AI is reshaping the US economy, combining government data with insights from more than 40 private-sector partners including Anthropic, Google, Microsoft, Nvidia, OpenAI and Walmart.",
+        "s": 5.92,
+        "e": 25.49
+      },
+      {
+        "t": "Its initial analysis says AI appears to be transforming jobs instead of eliminating them, identifying about 3.7 million job openings since 2023 tied to AI infrastructure such as data centers and chip factories, and a record number of applications to start businesses.",
+        "s": 25.49,
+        "e": 44.61
+      },
+      {
+        "t": "The report includes Microsoft data showing no statistical link between an occupation's exposure to AI and its employment levels, and notes more job postings require AI skills and offer higher salaries.",
+        "s": 44.61,
+        "e": 58.72
+      }
+    ]
+  },
+  {
+    "title": "OpenAI faces resistance from banks in bid for additional credit, sources say",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-openai-faces-resistance-from-banks-in-bid-for-additional-credit-sources-say.mp3",
+    "size_bytes": 863972,
+    "sentences": [
+      {
+        "t": "OpenAI faces resistance from banks in bid for additional credit, sources say",
+        "s": 0.0,
+        "e": 5.55
+      },
+      {
+        "t": "OpenAI has approached banks about expanding its multibillion-dollar revolving credit facility (about $5.2 billion as of July) ahead of a planned IPO, but some banks are wary of increasing exposure as investors grow cautious about its prolonged path to profitability.",
+        "s": 5.55,
+        "e": 24.03
+      },
+      {
+        "t": "The ChatGPT maker is expected to burn through $45 billion in cash in 2026, up from an earlier projection of $25 billion, and another $40 billion in 2027, according to The Information as cited by Reuters.",
+        "s": 24.03,
+        "e": 40.67
+      },
+      {
+        "t": "Concerns about AI profitability, cash flows and debt sustainability have hammered AI stocks and bonds through the autumn, wiping out all of the Nasdaq's 2026 gains.",
+        "s": 40.67,
+        "e": 52.68
+      }
+    ]
+  },
+  {
+    "title": "Databricks Hits $236 Billion Valuation With New Investment",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-databricks-hits-236-billion-valuation-with-new-investment.mp3",
+    "size_bytes": 766820,
+    "sentences": [
+      {
+        "t": "Databricks Hits $236 Billion Valuation With New Investment",
+        "s": 0.0,
+        "e": 3.48
+      },
+      {
+        "t": "Databricks is raising $4 billion in a strategic funding round valuing the data-analytics and AI software company at $236 billion, a 24% increase from its August valuation; the round is led by TPG and co-led by Clearlake, J.P.",
+        "s": 3.48,
+        "e": 20.03
+      },
+      {
+        "t": "Morgan Asset Management and T.",
+        "s": 20.03,
+        "e": 22.21
+      },
+      {
+        "t": "Rowe Price.",
+        "s": 22.21,
+        "e": 23.08
+      },
+      {
+        "t": "The company crossed an $8 billion annual revenue run rate in its third quarter ended in October, up from $7 billion over the summer, with less than 10% of that revenue from reselling AI tokens.",
+        "s": 23.08,
+        "e": 38.33
+      },
+      {
+        "t": "Databricks also announced Unity Ontology, an institutional knowledge layer connecting enterprise data with AI and agents, to be open-sourced.",
+        "s": 38.33,
+        "e": 46.6
+      }
+    ]
+  },
+  {
+    "title": "AI stocks are sinking. You may own more than you know",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-ai-stocks-are-sinking-you-may-own-more-than-you-know.mp3",
+    "size_bytes": 757988,
+    "sentences": [
+      {
+        "t": "AI stocks are sinking. You may own more than you know",
+        "s": 0.0,
+        "e": 4.87
+      },
+      {
+        "t": "AI companies make up 42% of the average investor's stock portfolio, according to a JPMorganChase Institute analysis of 450,000 self-directed investors' holdings in 42 AI-related stocks in September 2026.",
+        "s": 4.87,
+        "e": 17.71
+      },
+      {
+        "t": "AI stocks have foundered in recent weeks: the Nasdaq was down more than 5% over the past month as of Dec.",
+        "s": 17.71,
+        "e": 27.0
+      },
+      {
+        "t": "16, and more than 12% over six months.",
+        "s": 27.0,
+        "e": 30.55
+      },
+      {
+        "t": "Vanguard found the average Vanguard investor's AI exposure rose from 28% in December 2024 to 35% in November 2026, and that AI stocks now make up 37% of the US stock market as a whole.",
+        "s": 30.55,
+        "e": 46.04
+      }
+    ]
+  },
+  {
+    "title": "States sue OpenAI, Google, Meta to stop high risk AI models",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-states-sue-openai-google-meta-to-stop-high-risk-ai-models.mp3",
+    "size_bytes": 607460,
+    "sentences": [
+      {
+        "t": "States sue OpenAI, Google, Meta to stop high risk AI models",
+        "s": 0.0,
+        "e": 5.04
+      },
+      {
+        "t": "Attorneys general from four states sued OpenAI, Google, Meta and other AI companies, seeking to stop high risk AI models.",
+        "s": 5.04,
+        "e": 14.2
+      },
+      {
+        "t": "The states seek independent safety oversight rather than monetary damages, alleging the models pose a public danger.",
+        "s": 14.2,
+        "e": 21.98
+      },
+      {
+        "t": "A Reuters report on the same suit, filed December 16, described a bipartisan coalition seeking an injunction halting development and release of high-risk models until independent monitors verify they are reasonably safe.",
+        "s": 21.98,
+        "e": 36.64
+      }
+    ]
+  },
+  {
+    "title": "Make SpaceX pay for oversight of its Arizona data center | Opinion",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-make-spacex-pay-for-oversight-of-its-arizona-data-center-opinion.mp3",
+    "size_bytes": 704612,
+    "sentences": [
+      {
+        "t": "Make SpaceX pay for oversight of its Arizona data center | Opinion",
+        "s": 0.0,
+        "e": 5.51
+      },
+      {
+        "t": "The writer attended the Dec.",
+        "s": 5.51,
+        "e": 7.81
+      },
+      {
+        "t": "9 Cochise County hearing where commissioners voted 7-2 to approve land use for SpaceX's Colossus 3, a $50 billion AI data center near Willcox, sending it to the Board of Supervisors.",
+        "s": 7.81,
+        "e": 22.05
+      },
+      {
+        "t": "It argues a rural county lacks the institutional capacity to monitor and enforce conditions on a corporation of SpaceX's scale over the project's lifetime.",
+        "s": 22.05,
+        "e": 33.07
+      },
+      {
+        "t": "It urges that, before a final development agreement, SpaceX finance dedicated oversight personnel and independent regulatory, scientific, engineering and legal expertise.",
+        "s": 33.07,
+        "e": 42.72
+      }
+    ]
+  },
+  {
+    "title": "Leaving Weight Watchers for Carnivore After 55",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-leaving-weight-watchers-for-carnivore-after-55.mp3",
+    "size_bytes": 533732,
+    "sentences": [
+      {
+        "t": "Leaving Weight Watchers for Carnivore After 55",
+        "s": 0.0,
+        "e": 2.91
+      },
+      {
+        "t": "Stop counting points, but keep the weekly weigh-in and planning-ahead habits, and let go of fear of fat.",
+        "s": 2.91,
+        "e": 10.4
+      },
+      {
+        "t": "For the first 8 weeks most people count nothing, eating meat, eggs and fat until full; protein anchor 0.8-1.0 g per pound of goal weight, fat as the dial, salt around 3-5 g sodium per day.",
+        "s": 10.4,
+        "e": 25.38
+      },
+      {
+        "t": "First-week drop of 3-7 lb is mostly water, then about 0.5-1 lb per week after 50.",
+        "s": 25.38,
+        "e": 32.04
+      }
+    ]
+  },
+  {
+    "title": "Taking Omeprazole and Starting Carnivore After 50",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-taking-omeprazole-and-starting-carnivore-after-50.mp3",
+    "size_bytes": 425060,
+    "sentences": [
+      {
+        "t": "Taking Omeprazole and Starting Carnivore After 50",
+        "s": 0.0,
+        "e": 2.85
+      },
+      {
+        "t": "You can start carnivore while taking omeprazole \u2014 change the food first, keep taking the pill exactly as prescribed, and let the prescriber decide any change.",
+        "s": 2.85,
+        "e": 13.43
+      },
+      {
+        "t": "Stopping suddenly can cause rebound acid worse than the original heartburn.",
+        "s": 13.43,
+        "e": 17.91
+      },
+      {
+        "t": "Track heartburn days, timing, food, and pills in a notebook for 8-12 weeks to bring to the doctor.",
+        "s": 17.91,
+        "e": 25.24
+      }
+    ]
+  },
+  {
+    "title": "Payson pulls out girls hoops OT thriller at Fountain Hills",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-payson-pulls-out-girls-hoops-ot-thriller-at-fountain-hills.mp3",
+    "size_bytes": 278372,
+    "sentences": [
+      {
+        "t": "Payson pulls out girls hoops OT thriller at Fountain Hills",
+        "s": 0.0,
+        "e": 4.23
+      },
+      {
+        "t": "Payson pulled out a 43-42 girls basketball overtime thriller at Fountain Hills on Dec.",
+        "s": 4.23,
+        "e": 10.16
+      },
+      {
+        "t": "15.",
+        "s": 10.16,
+        "e": 10.58
+      },
+      {
+        "t": "Bebhinn Wile scored 14 points and Lydia Burnett scored 13 points for Payson.",
+        "s": 10.58,
+        "e": 16.08
+      }
+    ]
+  },
+  {
+    "title": "Sias' late shot helps Payson snap 24-game skid vs. Fountain Hills",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-sias-late-shot-helps-payson-snap-24-game-skid-vs-fountain-hills.mp3",
+    "size_bytes": 339812,
+    "sentences": [
+      {
+        "t": "Sias' late shot helps Payson snap 24-game skid vs. Fountain Hills",
+        "s": 0.0,
+        "e": 4.76
+      },
+      {
+        "t": "Manny Sias sank a three-point field goal with 7 seconds remaining to lift Payson to a 35-34 boys basketball win at Fountain Hills on Dec.",
+        "s": 4.76,
+        "e": 15.59
+      },
+      {
+        "t": "15.",
+        "s": 15.59,
+        "e": 16.02
+      },
+      {
+        "t": "The win snapped Payson's 24-game skid against Fountain Hills.",
+        "s": 16.02,
+        "e": 19.92
+      }
+    ]
+  },
+  {
+    "title": "Winter Wonderland fills Main Street with festive fun",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-winter-wonderland-fills-main-street-with-festive-fun.mp3",
+    "size_bytes": 262628,
+    "sentences": [
+      {
+        "t": "Winter Wonderland fills Main Street with festive fun",
+        "s": 0.0,
+        "e": 3.26
+      },
+      {
+        "t": "Payson's historic downtown was decked out with more lights than ever before for its annual Christmas festivities last weekend.",
+        "s": 3.26,
+        "e": 11.0
+      },
+      {
+        "t": "The Winter Wonderland festivities were held on Payson's Main Street.",
+        "s": 11.0,
+        "e": 15.08
+      }
+    ]
+  },
+  {
+    "title": "Payson seats new council members with tears, laughs and plea for cooperation",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-payson-seats-new-council-members-with-tears-laughs-and-plea-for-cooperation.mp3",
+    "size_bytes": 246500,
+    "sentences": [
+      {
+        "t": "Payson seats new council members with tears, laughs and plea for cooperation",
+        "s": 0.0,
+        "e": 4.57
+      },
+      {
+        "t": "The guard changed on the Payson Town Council last week, with new council members seated.",
+        "s": 4.57,
+        "e": 10.27
+      },
+      {
+        "t": "The seating included tears, laughs and a plea for cooperation.",
+        "s": 10.27,
+        "e": 14.08
+      }
+    ]
+  },
+  {
+    "title": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-societe-generale-expects-renewable-energy-dealmaking-boom-extending-into-2027-so.mp3",
+    "size_bytes": 648548,
+    "sentences": [
+      {
+        "t": "Societe Generale expects renewable energy dealmaking boom extending into 2027, SocGen says",
+        "s": 0.0,
+        "e": 6.53
+      },
+      {
+        "t": "SocGen's renewable energy financing jumped 38% to $7.3 billion in 2026, from $5.3 billion a year earlier, across 58 transactions.",
+        "s": 6.53,
+        "e": 17.42
+      },
+      {
+        "t": "Global renewable financing rose 4% to $176 billion, and SocGen's work included a 400 MW solar portfolio in Texas.",
+        "s": 17.42,
+        "e": 27.77
+      },
+      {
+        "t": "Financing for solar, wind, battery storage and carbon capture is expected to keep growing in 2027 despite political uncertainty in Europe.",
+        "s": 27.77,
+        "e": 39.2
+      }
+    ]
+  },
+  {
+    "title": "China's carbon emissions set for first fall in decade as early peak looks likelier",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-china-s-carbon-emissions-set-for-first-fall-in-decade-as-early-peak-looks-likeli.mp3",
+    "size_bytes": 655460,
+    "sentences": [
+      {
+        "t": "China's carbon emissions set for first fall in decade as early peak looks likelier",
+        "s": 0.0,
+        "e": 5.78
+      },
+      {
+        "t": "China's fossil-fuel CO2 is forecast to fall 0.9% to 12.3 billion metric tons in 2026, its first annual fall in a decade, with experts' most-cited peak year now 2028.",
+        "s": 5.78,
+        "e": 17.76
+      },
+      {
+        "t": "The power sector has installed roughly 1,600 GW of wind and solar since the turn of the decade \u2014 more than the entire US electricity fleet \u2014 and coal produced less than half of China's power in the first six months of 2026.",
+        "s": 17.76,
+        "e": 35.51
+      },
+      {
+        "t": "Risk remains from a pipeline of newly permitted coal plants.",
+        "s": 35.51,
+        "e": 39.64
+      }
+    ]
+  },
+  {
+    "title": "Plans for solar farm for 18,000 homes rejected",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-plans-for-solar-farm-for-18-000-homes-rejected.mp3",
+    "size_bytes": 506852,
+    "sentences": [
+      {
+        "t": "Plans for solar farm for 18,000 homes rejected",
+        "s": 0.0,
+        "e": 3.68
+      },
+      {
+        "t": "Yardley Road Solar Farm would have put photovoltaic panels on about 220 acres (89 hectares) between Potterspury and Yardley Gobion, Northamptonshire.",
+        "s": 3.68,
+        "e": 13.34
+      },
+      {
+        "t": "Developers said it could have powered more than 18,000 homes and operated for 40 years.",
+        "s": 13.34,
+        "e": 20.24
+      },
+      {
+        "t": "Seven councillors voted to refuse, four against refusal, three abstained, over farmland and countryside impact; the developer has six months to appeal.",
+        "s": 20.24,
+        "e": 30.36
+      }
+    ]
+  },
+  {
+    "title": "Plans for solar farm near primary school rejected",
+    "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-17-plans-for-solar-farm-near-primary-school-rejected.mp3",
+    "size_bytes": 928868,
+    "sentences": [
+      {
+        "t": "Plans for solar farm near primary school rejected",
+        "s": 0.0,
+        "e": 3.69
+      },
+      {
+        "t": "Boom Power proposed a 236-acre, 49.9-megawatt solar farm and battery energy storage system at Lawrence House Farm between Scotton, Lingerfield and Brearton, near Knaresborough, close to Scotton Lingerfield Primary School and a nursery; the scheme would have powered about 13,450 homes a year.",
+        "s": 3.69,
+        "e": 23.52
+      },
+      {
+        "t": "North Yorkshire Council's strategic planning committee refused permission despite planning officers recommending approval; the application drew 246 objections over fire safety, loss of high-quality agricultural land, countryside impact, and construction traffic.",
+        "s": 23.52,
+        "e": 37.81
+      },
+      {
+        "t": "The battery compound had already been moved more than 350m from the school in amended plans, but a councillor with a fire-service background said the potential consequences of a battery fire remained unacceptable; officers had concluded fire safety measures were suitable.",
+        "s": 37.81,
+        "e": 56.72
+      }
+    ]
+  }
+]
