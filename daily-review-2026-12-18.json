@@ -1,0 +1,490 @@
+{
+ "date_iso": "2026-12-18",
+ "date_long": "Friday, December 18, 2026",
+ "window": "December 15 – December 18, 2026",
+ "dateline": "Friday, December 18, 2026 — the day's news on the subjects on Clay's list. Stories are from December 15 to December 18, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Friday, December 18, 2026, for the four days December 15 – December 18, 2026, with each story carried once across those days.",
+ "sections": [
+  {
+   "name": "New breakthroughs in AI and its uses",
+   "note": "Up to 5 stories. 3 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 15 – December 18, 2026.",
+   "stories": [
+    {
+     "headline": "Anthropic rolls out dictation tool for desktop, expands language support",
+     "url": "https://www.reuters.com/technology/anthropic-rolls-out-dictation-tool-desktop-expands-language-support-2026-12-17/",
+     "source": "Reuters",
+     "date": "December 17, 2026",
+     "bullets": [
+      "Anthropic launched \"quick write,\" a beta feature in the Claude desktop app that lets users dictate text into almost any app, dictate only while a shortcut is held, and does not store audio.",
+      "Anthropic also launched live spoken translation in beta, where two people share one phone while Claude translates aloud between them.",
+      "Dictation language support expanded to 60 languages from 23, and voice mode to 50 from 15; voice mode users can now ask Claude to build slides or update a spreadsheet."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support.mp3",
+     "num": 1
+    },
+    {
+     "headline": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them",
+     "url": "https://www.scientificamerican.com/article/claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientists-to-help-test-them/",
+     "source": "Scientific American",
+     "date": "December 17, 2026",
+     "bullets": [
+      "Claude analyzed genomic information from many species and surfaced hundreds of potential discoveries — \"conjectures\" — now open to the public to test.",
+      "Anthropic plans to spend up to $100 million to fund scientists to verify or disprove Claude's findings.",
+      "An early funded lab at the University of Chicago will test a Claude conjecture about genes active in shark noses that could encode missing smell receptors."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientist.mp3",
+     "num": 2
+    },
+    {
+     "headline": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+     "url": "https://www.wsj.com/tech/ai/google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement-d8d1ff92",
+     "source": "The Wall Street Journal",
+     "date": "December 16, 2026",
+     "bullets": [
+      "Google agreed to a $1 billion FTC settlement — the largest penalty to date under the Children's Online Privacy Protection Rule — over offering its Gemini chatbot to children without adequately notifying parents and schools.",
+      "Google will let schools and parents use a version of Search without AI Overviews or AI Mode.",
+      "Google said AI features can benefit student learning, but \"the choice to enable these features will belong to schools.\""
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement.mp3",
+     "num": 3
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on the economy",
+   "note": "Up to 5 stories. 3 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 15 – December 18, 2026.",
+   "stories": [
+    {
+     "headline": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+     "url": "https://www.wsj.com/finance/stocks/dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears-a0a638a8",
+     "source": "The Wall Street Journal",
+     "date": "December 15, 2026",
+     "bullets": [
+      "The Dow fell 786.04 points, or 1.62%, to 47,713.51 and the Nasdaq fell 0.87% to 23,106.43, both closing lower for the year as investors worried about AI and inflation; the S&P 500 lost 1.3%.",
+      "Oracle's 9.9% gain on an 80% jump in cloud revenue was not enough to offset deeper fears about the longevity of AI demand.",
+      "Hot wholesale inflation and a more conservative Fed outlook for 2027 added to concerns that interest rates will need to go higher next year."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears.mp3",
+     "num": 4
+    },
+    {
+     "headline": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+     "url": "https://www.barchart.com/story/news/9302928/wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way",
+     "source": "Associated Press",
+     "date": "December 16, 2026",
+     "bullets": [
+      "U.S. stocks rallied to their biggest gain since the day after Thanksgiving, led by AI chip companies: the S&P 500 climbed 1.2%, the Dow added 0.4%, and the Nasdaq jumped 1.5%.",
+      "Micron rose 7.9%, AMD climbed 9.2% and Broadcom rose 3.1% after China's leader said President Trump told him the U.S. is willing to export more computing chips to China; Nvidia finished up 3.4%.",
+      "AP noted worries the AI boom could slow because high interest rates make borrowing to build AI data centers tougher."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way.mp3",
+     "num": 5
+    },
+    {
+     "headline": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+     "url": "https://nypost.com/2026/12/16/business/anthropic-in-talks-to-raise-17b-to-buy-nvidia-chips/",
+     "source": "New York Post",
+     "date": "December 16, 2026",
+     "bullets": [
+      "Anthropic is in talks to raise $17 billion in debt financing to buy Nvidia chips, in what would be the first deal under a $500 billion financing agreement Nvidia announced earlier this year.",
+      "Apollo Global Management, Blackstone and Goldman Sachs are in talks to arrange the deal, according to Bloomberg sources cited by the Post; talks are early and size and structure could change.",
+      "Frontier AI labs have taken on huge debt for the AI infrastructure buildout, while investors have sent AI stocks tumbling over fears companies could be saddled with debt if expected revenues do not arrive."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-anthropic-in-talks-to-raise-17b-in-debt-financing-to-buy-nvidia-chips-in-wake-of.mp3",
+     "num": 6
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 15 – December 18, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Carnivore",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 15 – December 18, 2026.",
+   "stories": [
+    {
+     "headline": "Starting Carnivore at 70: What to Do Differently",
+     "url": "https://carnivoreweekly.com/blog/2026-12-17-starting-carnivore-at-70.html",
+     "source": "Carnivore Weekly",
+     "date": "December 17, 2026",
+     "bullets": [
+      "Starting carnivore at 70 should begin with a conversation with your doctor, not a grocery run, because cutting carbs can drop blood sugar and blood pressure within days and some medicines are dosed for the way you eat now.",
+      "The gentler on-ramp is ground beef and eggs for the first two weeks, eating protein first at 30–40 grams per meal (0.8–1.0 g per pound of goal weight), in two or three small meals, to protect muscle when appetite is small.",
+      "Thirst fades with age, so sip water or salted broth through the day (most people on carnivore land around 3–5 g of sodium a day), go slowly — about half a pound to a pound a week after the first water week — and cut added fat before ever cutting protein."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-starting-carnivore-at-70-what-to-do-differently.mp3",
+     "num": 7
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Keto",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 15 – December 18, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Payson, AZ",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 15 – December 18, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Solar",
+   "note": "Up to 5 stories, with subsections Panels and Battery. 3 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 15 – December 18, 2026.",
+   "stories": [
+    {
+     "headline": "AfDB approves $400 million loan to bring power to 7.5 million Nigerians",
+     "url": "https://www.reuters.com/business/energy/afdb-approves-400-million-loan-bring-power-75-million-nigerians-2026-12-17/",
+     "source": "Reuters",
+     "date": "December 17, 2026",
+     "bullets": [
+      "The African Development Bank approved a $400 million loan to bring solar power to about 7.5 million Nigerians and reduce dependence on costly generators.",
+      "The loan, approved December 15, funds the first phase of Nigeria's Desert to Power programme, targeting more than 1.5 million households and 250,000 small and medium-sized businesses.",
+      "The programme aims to attract renewable developers through performance-linked subsidies and mobilise about $450 million in private and local-currency financing; nearly 86 million Nigerians lack electricity access."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-afdb-approves-400-million-loan-to-bring-power-to-7-5-million-nigerians.mp3",
+     "num": 8
+    },
+    {
+     "headline": "Puerto Rico's ailing grid connected to island's largest solar energy and battery storage project",
+     "url": "https://apnews.com/article/puerto-rico-solar-power-salinas-electric-e9ac60e043f5fc6bb2a13cf95ddc2f7b",
+     "source": "Associated Press",
+     "date": "December 17, 2026",
+     "bullets": [
+      "Luma Energy announced it has connected the Salinas Solar & BESS project — the U.S. territory's largest solar energy and battery storage project — to Puerto Rico's grid, as chronic outages persist.",
+      "The project, scheduled to start operating next year, will deliver 120 megawatts of solar power and 175 megawatts from battery storage, enough together to power tens of thousands of homes, and is backed by a more than $860 million U.S. Department of Energy loan.",
+      "Overall, Luma has connected more than 600 megawatts of solar generation and energy storage projects to Puerto Rico's grid."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-puerto-rico-s-ailing-grid-connected-to-island-s-largest-solar-energy-and-battery.mp3",
+     "num": 9
+    },
+    {
+     "headline": "West Suffolk Council pulls solar farm plans at last minute",
+     "url": "https://h8sr.leapzone.top/news/articles/c8wy590q5v9eo",
+     "source": "BBC News",
+     "date": "December 17, 2026",
+     "bullets": [
+      "West Suffolk councillors were due to discuss plans to buy a £26m solar farm — borrowing the entire amount — but Labour leader Cliff Waterman pulled the nearly 71-acre (29-hectare) project from the agenda at the last minute, saying he was taking further advice from officers.",
+      "Council papers said the farm, outside West Suffolk in what councillors suggested was Norfolk, had planning permission from July last year, a grid connection, and could generate nearly 32 gigawatt-hours a year over a 40-year lifespan, benefiting the council by £600,000 a year.",
+      "Opposition councillors said the proposal should be taken off the table permanently, citing loss of agricultural land and the financial implications of borrowing £26m."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-west-suffolk-council-pulls-solar-farm-plans-at-last-minute.mp3",
+     "num": 10
+    }
+   ],
+   "subsections": [
+    {
+     "name": "Panels",
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 15 – December 18, 2026.",
+     "stories": []
+    },
+    {
+     "name": "Battery",
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 15 – December 18, 2026.",
+     "stories": []
+    }
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "title": "Anthropic rolls out dictation tool for desktop, expands language support",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-anthropic-rolls-out-dictation-tool-for-desktop-expands-language-support.mp3",
+   "size_bytes": 643940,
+   "sentences": [
+    {
+     "t": "Anthropic rolls out dictation tool for desktop, expands language support",
+     "s": 0.0,
+     "e": 4.18
+    },
+    {
+     "t": "Anthropic launched \"quick write,\" a beta feature in the Claude desktop app that lets users dictate text into almost any app, dictate only while a shortcut is held, and does not store audio.",
+     "s": 4.18,
+     "e": 18.0
+    },
+    {
+     "t": "Anthropic also launched live spoken translation in beta, where two people share one phone while Claude translates aloud between them.",
+     "s": 18.0,
+     "e": 26.37
+    },
+    {
+     "t": "Dictation language support expanded to 60 languages from 23, and voice mode to 50 from 15; voice mode users can now ask Claude to build slides or update a spreadsheet.",
+     "s": 26.37,
+     "e": 38.92
+    }
+   ]
+  },
+  {
+   "title": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-claude-mined-genetic-data-for-possible-discoveries-anthropic-is-asking-scientist.mp3",
+   "size_bytes": 562148,
+   "sentences": [
+    {
+     "t": "Claude mined genetic data for possible discoveries—Anthropic is asking scientists to help test them",
+     "s": 0.0,
+     "e": 5.91
+    },
+    {
+     "t": "Claude analyzed genomic information from many species and surfaced hundreds of potential discoveries — \"conjectures\" — now open to the public to test.",
+     "s": 5.91,
+     "e": 15.63
+    },
+    {
+     "t": "Anthropic plans to spend up to $100 million to fund scientists to verify or disprove Claude's findings.",
+     "s": 15.63,
+     "e": 22.81
+    },
+    {
+     "t": "An early funded lab at the University of Chicago will test a Claude conjecture about genes active in shark noses that could encode missing smell receptors.",
+     "s": 22.81,
+     "e": 33.8
+    }
+   ]
+  },
+  {
+   "title": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-google-agrees-to-restrict-ai-for-children-in-1-billion-ftc-settlement.mp3",
+   "size_bytes": 549092,
+   "sentences": [
+    {
+     "t": "Google Agrees to Restrict AI for Children in $1 Billion FTC Settlement",
+     "s": 0.0,
+     "e": 4.77
+    },
+    {
+     "t": "Google agreed to a $1 billion FTC settlement — the largest penalty to date under the Children's Online Privacy Protection Rule — over offering its Gemini chatbot to children without adequately notifying parents and schools.",
+     "s": 4.77,
+     "e": 18.69
+    },
+    {
+     "t": "Google will let schools and parents use a version of Search without AI Overviews or AI Mode.",
+     "s": 18.69,
+     "e": 25.45
+    },
+    {
+     "t": "Google said AI features can benefit student learning, but \"the choice to enable these features will belong to schools.\"",
+     "s": 25.45,
+     "e": 33.0
+    }
+   ]
+  },
+  {
+   "title": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-dow-and-nasdaq-lose-2026-gains-amid-tech-inflation-fears.mp3",
+   "size_bytes": 656612,
+   "sentences": [
+    {
+     "t": "Dow and Nasdaq Lose 2026 Gains Amid Tech, Inflation Fears",
+     "s": 0.0,
+     "e": 4.36
+    },
+    {
+     "t": "The Dow fell 786.04 points, or 1.62%, to 47,713.51 and the Nasdaq fell 0.87% to 23,106.43, both closing lower for the year as investors worried about AI and inflation; the S&P 500 lost 1.3%.",
+     "s": 4.36,
+     "e": 19.21
+    },
+    {
+     "t": "Oracle's 9.9% gain on an 80% jump in cloud revenue was not enough to offset deeper fears about the longevity of AI demand.",
+     "s": 19.21,
+     "e": 29.24
+    },
+    {
+     "t": "Hot wholesale inflation and a more conservative Fed outlook for 2027 added to concerns that interest rates will need to go higher next year.",
+     "s": 29.24,
+     "e": 39.72
+    }
+   ]
+  },
+  {
+   "title": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-wall-street-rallies-to-its-best-day-in-weeks-as-ai-chip-stocks-lead-the-way.mp3",
+   "size_bytes": 721508,
+   "sentences": [
+    {
+     "t": "Wall Street rallies to its best day in weeks as AI chip stocks lead the way",
+     "s": 0.0,
+     "e": 7.0
+    },
+    {
+     "t": "U.S. stocks rallied to their biggest gain since the day after Thanksgiving, led by AI chip companies: the S&P 500 climbed 1.2%, the Dow added 0.4%, and the Nasdaq jumped 1.5%.",
+     "s": 7.0,
+     "e": 20.57
+    },
+    {
+     "t": "Micron rose 7.9%, AMD climbed 9.2% and Broadcom rose 3.1% after China's leader said President Trump told him the U.S. is willing to export more computing chips to China; Nvidia finished up 3.4%.",
+     "s": 20.57,
+     "e": 35.01
+    },
+    {
+     "t": "AP noted worries the AI boom could slow because high interest rates make borrowing to build AI data centers tougher.",
+     "s": 35.01,
+     "e": 43.76
+    }
+   ]
+  },
+  {
+   "title": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-anthropic-in-talks-to-raise-17b-in-debt-financing-to-buy-nvidia-chips-in-wake-of.mp3",
+   "size_bytes": 754148,
+   "sentences": [
+    {
+     "t": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+     "s": 0.0,
+     "e": 7.76
+    },
+    {
+     "t": "Anthropic is in talks to raise $17 billion in debt financing to buy Nvidia chips, in what would be the first deal under a $500 billion financing agreement Nvidia announced earlier this year.",
+     "s": 7.76,
+     "e": 20.57
+    },
+    {
+     "t": "Apollo Global Management, Blackstone and Goldman Sachs are in talks to arrange the deal, according to Bloomberg sources cited by the Post; talks are early and size and structure could change.",
+     "s": 20.57,
+     "e": 32.6
+    },
+    {
+     "t": "Frontier AI labs have taken on huge debt for the AI infrastructure buildout, while investors have sent AI stocks tumbling over fears companies could be saddled with debt if expected revenues do not arrive.",
+     "s": 32.6,
+     "e": 45.8
+    }
+   ]
+  },
+  {
+   "title": "Starting Carnivore at 70: What to Do Differently",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-starting-carnivore-at-70-what-to-do-differently.mp3",
+   "size_bytes": 888548,
+   "sentences": [
+    {
+     "t": "Starting Carnivore at 70: What to Do Differently",
+     "s": 0.0,
+     "e": 3.12
+    },
+    {
+     "t": "Starting carnivore at 70 should begin with a conversation with your doctor, not a grocery run, because cutting carbs can drop blood sugar and blood pressure within days and some medicines are dosed for the way you eat now.",
+     "s": 3.12,
+     "e": 18.33
+    },
+    {
+     "t": "The gentler on-ramp is ground beef and eggs for the first two weeks, eating protein first at 30–40 grams per meal (0.8–1.0 g per pound of goal weight), in two or three small meals, to protect muscle when appetite is small.",
+     "s": 18.33,
+     "e": 34.31
+    },
+    {
+     "t": "Thirst fades with age, so sip water or salted broth through the day (most people on carnivore land around 3–5 g of sodium a day), go slowly — about half a pound to a pound a week after the first water week — and cut added fat before ever cutting protein.",
+     "s": 34.31,
+     "e": 54.2
+    }
+   ]
+  },
+  {
+   "title": "AfDB approves $400 million loan to bring power to 7.5 million Nigerians",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-afdb-approves-400-million-loan-to-bring-power-to-7-5-million-nigerians.mp3",
+   "size_bytes": 757988,
+   "sentences": [
+    {
+     "t": "AfDB approves $400 million loan to bring power to 7.5 million Nigerians",
+     "s": 0.0,
+     "e": 6.14
+    },
+    {
+     "t": "The African Development Bank approved a $400 million loan to bring solar power to about 7.5 million Nigerians and reduce dependence on costly generators.",
+     "s": 6.14,
+     "e": 18.42
+    },
+    {
+     "t": "The loan, approved December 15, funds the first phase of Nigeria's Desert to Power programme, targeting more than 1.5 million households and 250,000 small and medium-sized businesses.",
+     "s": 18.42,
+     "e": 32.23
+    },
+    {
+     "t": "The programme aims to attract renewable developers through performance-linked subsidies and mobilise about $450 million in private and local-currency financing; nearly 86 million Nigerians lack electricity access.",
+     "s": 32.23,
+     "e": 46.04
+    }
+   ]
+  },
+  {
+   "title": "Puerto Rico's ailing grid connected to island's largest solar energy and battery storage project",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-puerto-rico-s-ailing-grid-connected-to-island-s-largest-solar-energy-and-battery.mp3",
+   "size_bytes": 760292,
+   "sentences": [
+    {
+     "t": "Puerto Rico's ailing grid connected to island's largest solar energy and battery storage project",
+     "s": 0.0,
+     "e": 5.93
+    },
+    {
+     "t": "Luma Energy announced it has connected the Salinas Solar & BESS project — the U.S. territory's largest solar energy and battery storage project — to Puerto Rico's grid, as chronic outages persist.",
+     "s": 5.93,
+     "e": 19.5
+    },
+    {
+     "t": "The project, scheduled to start operating next year, will deliver 120 megawatts of solar power and 175 megawatts from battery storage, enough together to power tens of thousands of homes, and is backed by a more than $860 million U.S.",
+     "s": 19.5,
+     "e": 36.45
+    },
+    {
+     "t": "Department of Energy loan.",
+     "s": 36.45,
+     "e": 38.15
+    },
+    {
+     "t": "Overall, Luma has connected more than 600 megawatts of solar generation and energy storage projects to Puerto Rico's grid.",
+     "s": 38.15,
+     "e": 46.2
+    }
+   ]
+  },
+  {
+   "title": "West Suffolk Council pulls solar farm plans at last minute",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-18-west-suffolk-council-pulls-solar-farm-plans-at-last-minute.mp3",
+   "size_bytes": 855908,
+   "sentences": [
+    {
+     "t": "West Suffolk Council pulls solar farm plans at last minute",
+     "s": 0.0,
+     "e": 4.24
+    },
+    {
+     "t": "West Suffolk councillors were due to discuss plans to buy a £26m solar farm — borrowing the entire amount — but Labour leader Cliff Waterman pulled the nearly 71-acre (29-hectare) project from the agenda at the last minute, saying he was taking further advice from officers.",
+     "s": 4.24,
+     "e": 23.75
+    },
+    {
+     "t": "Council papers said the farm, outside West Suffolk in what councillors suggested was Norfolk, had planning permission from July last year, a grid connection, and could generate nearly 32 gigawatt-hours a year over a 40-year lifespan, benefiting the council by £600,000 a year.",
+     "s": 23.75,
+     "e": 41.98
+    },
+    {
+     "t": "Opposition councillors said the proposal should be taken off the table permanently, citing loss of agricultural land and the financial implications of borrowing £26m.",
+     "s": 41.98,
+     "e": 52.16
+    }
+   ]
+  }
+ ],
+ "player": true
+}
