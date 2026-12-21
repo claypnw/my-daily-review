@@ -1,0 +1,598 @@
+{
+ "date_iso": "2026-12-21",
+ "date_long": "Monday, December 21, 2026",
+ "window": "December 18 – December 21, 2026",
+ "dateline": "Monday, December 21, 2026 — the day's news on the subjects on Clay's list. Stories are from December 18 to December 21, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Monday, December 21, 2026, for the four days December 18 – December 21, 2026, with each story carried once across those days.",
+ "sections": [
+  {
+   "name": "New breakthroughs in AI and its uses",
+   "note": "Up to 5 stories. 4 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
+   "stories": [
+    {
+     "headline": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+     "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+     "source": "Scientific American",
+     "date": "December 20, 2026",
+     "bullets": [
+      "OpenAI has solved the million-dollar version of the Birch and Swinnerton-Dyer conjecture, a major open problem in number theory, using artificial intelligence; the conjecture is one of seven Clay Mathematics Institute Millennium Prize problems.",
+      "OpenAI posted its work on GitHub on Saturday night — a nearly 1,000-page document alongside a proof in the Lean programming language — and MIT mathematician Andrew Sutherland independently confirmed the Lean proof is correct close to 1 AM Eastern on Sunday.",
+      "The result does not fully prove Birch and Swinnerton-Dyer's fuller formula, but it resolves the Clay problem as written; Scientific American notes the new math tools could bear on elliptic curve cryptography, though BSD has no immediate known implications for it."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjectu.mp3",
+     "num": 1
+    },
+    {
+     "headline": "AI could spot early signs of Alzheimer’s in under a minute",
+     "url": "https://sciencedaily.com/releases/2026/12/261215225746.htm",
+     "source": "ScienceDaily",
+     "date": "December 18, 2026",
+     "bullets": [
+      "Penn State researchers Hui Yang and Kevin Mekulu have co-authored studies on an AI approach that searches transcripts of patients' speech for subtle signs of cognitive decline, published in the Journal of Alzheimer's Disease Reports and Frontiers in Aging Neuroscience.",
+      "The framework uses speech-based biomarkers — word choice, repetition, fluency and language organization — and aims to offer objective, non-invasive screening in under a minute, against paper tests that take 10 to 15 minutes and vary by administrator.",
+      "The team is now evaluating the methods across different populations and clinical settings, working with Penn State Health on use in assisted living and memory care; the systems are meant to support clinicians, not replace them."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-ai-could-spot-early-signs-of-alzheimer-s-in-under-a-minute.mp3",
+     "num": 2
+    },
+    {
+     "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "source": "NPR",
+     "date": "December 19, 2026",
+     "bullets": [
+      "Sworn declarations from more than a dozen former AI practitioners, filed in the four state attorneys general lawsuit against major AI companies, say competitive pressure to launch ever more powerful models was often prioritized over safety concerns, NPR reported.",
+      "Former Anthropic researcher Mrinank Sharma said a security standard was relaxed about eight days before a model release, without explanation; former OpenAI researcher Tomek Korbak wrote that safety researchers are often tasked with retroactively justifying launch decisions already made.",
+      "Anthropic said it disagrees with the claims in the lawsuit, and OpenAI said it has safety measures in place and will keep working with state and federal leaders; the declarations are allegations in active litigation."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-former-employees-say-openai-and-anthropic-prioritized-winning-over-safety.mp3",
+     "num": 3
+    },
+    {
+     "headline": "$400 for rim damage? Hertz's AI scanners face scrutiny",
+     "url": "https://www.usatoday.com/story/money/2026/12/19/hertz-ai-scanners-rental-car-damage-charges/93262216007/",
+     "source": "USA Today",
+     "date": "December 19, 2026",
+     "bullets": [
+      "More than a year after Hertz began using AI to inspect rental cars for damage, Sen. Richard Blumenthal is demanding answers over continued complaints about charges for minor or questionable damage and difficulties getting charges overturned, in a Dec. 9 letter with answers requested by Jan. 8, 2027.",
+      "One Nevada customer spent three months disputing a roughly $400 charge over a tire blemish before Hertz dropped it after he sought help from Tennessee's attorney general; Hertz said its maintenance team later decided not to repair the vehicle.",
+      "Hertz says its UVeye scanners, now at 45 U.S. airports, have completed more than 8.2 million inspections with over 98% showing no billable damage, and that human oversight is built into the process."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-400-for-rim-damage-hertz-s-ai-scanners-face-scrutiny.mp3",
+     "num": 4
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on the economy",
+   "note": "Up to 5 stories. 3 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
+   "stories": [
+    {
+     "headline": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
+     "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
+     "source": "Reuters",
+     "date": "December 21, 2026",
+     "bullets": [
+      "U.S. stock index futures inched higher on Monday as megacaps and semiconductors were poised to extend their rally to a fourth session at the start of a holiday-shortened trading week; Nvidia rose 3.1% in premarket trading, Micron 1.4% and Alphabet 3.6%.",
+      "Investors increasingly expect a year-end rally even though the AI sector has been under sharp pressure for two months over a possible slowdown in the AI buildout and debt-funded financing; at 05:20 a.m. ET, Dow futures were up 0.12%, S&P 500 futures 0.41% and Nasdaq 100 futures 0.65%.",
+      "The S&P 500 was still on pace for its fourth straight monthly decline — the first time since 1941 a year has ended with such a streak — and markets price a nearly 83% chance of a 25 basis-point Fed rate increase in January."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes.mp3",
+     "num": 5
+    },
+    {
+     "headline": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+     "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
+     "source": "Reuters",
+     "date": "December 21, 2026",
+     "bullets": [
+      "Anthropic shares fell close to 2% in premarket trading on Monday, to $152.30, ahead of the AI company's inclusion in the Nasdaq 100, bucking gains in other AI-linked stocks despite expectations of billions in passive inflows.",
+      "The Claude maker had a market value of roughly $2.07 trillion at Friday's close, up about 87% from its IPO price; J.P. Morgan projects a 2.78% index weight and around $12.8 billion in possible passive demand.",
+      "Investors now await Anthropic's first earnings report as a public company, which has no announced date; its inclusion came alongside the removal of CoreWeave, another AI-boom company whose shares have been battered."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put.mp3",
+     "num": 6
+    },
+    {
+     "headline": "The five most important market charts of 2026: McGeever",
+     "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-charts-roi-column-pix-graphics-2026-12-21/",
+     "source": "Reuters",
+     "date": "December 21, 2026",
+     "bullets": [
+      "Reuters columnist Jamie McGeever's five charts of 2026 include Nvidia's rocky ride: the chipmaker hit a $5.7 trillion market value on October 6, then traded as low as $118.25 last week, down more than 50% from the peak, wiping trillions off U.S. stocks.",
+      "The dollar has rallied 8% in just over three months, on course for its best year in over a decade, driven by the Fed's hawkish pivot under Chair Kevin Warsh, while the gap between two- and 10-year Treasury yields shrank to 10 basis points, the flattest curve since December 2024.",
+      "Business profits and workers' share of national income both reached their most extreme levels since comparable records began in the 1940s, a split the column links to growing disillusion with politics and the November midterm result."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-the-five-most-important-market-charts-of-2026-mcgeever.mp3",
+     "num": 7
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
+   "stories": [
+    {
+     "headline": "Arizona's population growth skidded to 80-year low. Here's why",
+     "url": "https://www.azcentral.com/story/news/politics/immigration/2026/12/20/why-arizona-population-growth-skidded-to-80-year-low/90167290007/",
+     "source": "The Arizona Republic",
+     "date": "December 20, 2026",
+     "bullets": [
+      "Arizona gained fewer than 24,000 residents between July 1, 2025, and July 1, 2026, the lowest non-COVID total since 1946, according to U.S. Census Bureau state estimates; growth of 0.3% still ranked 10th highest in the country.",
+      "The slowdown was driven largely by a reversal in international migration — a net loss of about 9,400 foreign nationals during the Trump administration's immigration enforcement crackdown — with Arizona posting the nation's third-largest net loss of foreign-born residents, behind California and Texas.",
+      "State demographer Thara Salamone said the sudden shift may not be a clear signal for the future, as it depends on what migration does next; nationally, 17 states lost residents in 2026."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-arizona-s-population-growth-skidded-to-80-year-low-here-s-why.mp3",
+     "num": 8
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Carnivore",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
+   "stories": [
+    {
+     "headline": "Carnivore Meal Delivery After 60: Worth the Money?",
+     "url": "https://carnivoreweekly.com/blog/2026-12-20-carnivore-meal-delivery-after-60.html",
+     "source": "Carnivore Weekly",
+     "date": "December 20, 2026",
+     "bullets": [
+      "Carnivore Weekly's Dec. 20 piece asks whether meal delivery is worth it after 60: it can be, if cooking is what keeps knocking a reader off the diet, but delivered meals usually cost two to three times what cooking does.",
+      "The label check: 30 to 40 grams of protein per meal, no hidden sugars in rubs and sauces, cooking fats the reader is comfortable with, and meat as the main event in the tray; a $12 delivered meal twice a day runs about $168 a week against roughly $35 to $70 for cooking.",
+      "Cheaper halfway options include a butcher's cooked case, rotisserie meats, batch-cooked ground beef, and the freezer as the delivery service; delivery makes the most sense as a short-term bridge, such as after surgery or injury."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-carnivore-meal-delivery-after-60-worth-the-money.mp3",
+     "num": 9
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Keto",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Payson, AZ",
+   "note": "Up to 5 stories. 3 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
+   "stories": [
+    {
+     "headline": "Payson Longhorn Theatre tackles tough topics with ‘Little Women’",
+     "url": "https://mountainbearhomes.com/news/payson-longhorn-theatre-tackles-tough-topics-with-little-women/",
+     "source": "Payson Roundup",
+     "date": "December 20, 2026",
+     "bullets": [
+      "Student actors this month invited audiences at the Payson Longhorn Theatre to explore the tensions between societal expectations and individual ambition.",
+      "The production is the theatre's staging of ‘Little Women,’ reported by the Payson Roundup in its Dec. 20 education coverage."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-payson-longhorn-theatre-tackles-tough-topics-with-little-women.mp3",
+     "num": 10
+    },
+    {
+     "headline": "GCC, ASU offer course focused on Payson community projects",
+     "url": "https://mountainbearhomes.com/news/gcc-asu-offer-course-focused-on-payson-community-projects/",
+     "source": "Payson Roundup",
+     "date": "December 19, 2026",
+     "bullets": [
+      "Gila Community College and Arizona State University are partnering to offer a spring 2027 course that will give students an opportunity to help shape future community projects in Payson.",
+      "The course was reported by the Payson Roundup in its Dec. 19 education coverage."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-gcc-asu-offer-course-focused-on-payson-community-projects.mp3",
+     "num": 11
+    },
+    {
+     "headline": "Local veterinarian wins prestigious professional rodeo award",
+     "url": "https://mountainbearhomes.com/news/local-veterinarian-wins-prestigious-professional-rodeo-award/",
+     "source": "Payson Roundup",
+     "date": "December 18, 2026",
+     "bullets": [
+      "A Star Valley based veterinarian won a prestigious award this year in recognition of his outstanding service to professional rodeo livestock.",
+      "The award was reported by the Payson Roundup in its Dec. 18 community coverage."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-local-veterinarian-wins-prestigious-professional-rodeo-award.mp3",
+     "num": 12
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Solar",
+   "note": "Up to 5 stories, with subsections Panels and Battery.",
+   "main_stands": false,
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
+   "stories": [],
+   "subsections": [
+    {
+     "name": "Panels",
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 18 – December 21, 2026.",
+     "stories": []
+    },
+    {
+     "name": "Battery",
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 18 – December 21, 2026.",
+     "stories": []
+    }
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjectu.mp3",
+   "size_bytes": 929252,
+   "sentences": [
+    {
+     "t": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+     "s": 0.0,
+     "e": 4.47
+    },
+    {
+     "t": "OpenAI has solved the million-dollar version of the Birch and Swinnerton-Dyer conjecture, a major open problem in number theory, using artificial intelligence; the conjecture is one of seven Clay Mathematics Institute Millennium Prize problems.",
+     "s": 4.47,
+     "e": 19.66
+    },
+    {
+     "t": "OpenAI posted its work on GitHub on Saturday night — a nearly 1,000-page document alongside a proof in the Lean programming language — and MIT mathematician Andrew Sutherland independently confirmed the Lean proof is correct close to 1 AM Eastern on Sunday.",
+     "s": 19.66,
+     "e": 38.44
+    },
+    {
+     "t": "The result does not fully prove Birch and Swinnerton-Dyer's fuller formula, but it resolves the Clay problem as written; Scientific American notes the new math tools could bear on elliptic curve cryptography, though BSD has no immediate known implications for it.",
+     "s": 38.44,
+     "e": 56.76
+    }
+   ]
+  },
+  {
+   "title": "AI could spot early signs of Alzheimer’s in under a minute",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-ai-could-spot-early-signs-of-alzheimer-s-in-under-a-minute.mp3",
+   "size_bytes": 867428,
+   "sentences": [
+    {
+     "t": "AI could spot early signs of Alzheimer’s in under a minute",
+     "s": 0.0,
+     "e": 4.65
+    },
+    {
+     "t": "Penn State researchers Hui Yang and Kevin Mekulu have co-authored studies on an AI approach that searches transcripts of patients' speech for subtle signs of cognitive decline, published in the Journal of Alzheimer's Disease Reports and Frontiers in Aging Neuroscience.",
+     "s": 4.65,
+     "e": 21.58
+    },
+    {
+     "t": "The framework uses speech-based biomarkers — word choice, repetition, fluency and language organization — and aims to offer objective, non-invasive screening in under a minute, against paper tests that take 10 to 15 minutes and vary by administrator.",
+     "s": 21.58,
+     "e": 37.65
+    },
+    {
+     "t": "The team is now evaluating the methods across different populations and clinical settings, working with Penn State Health on use in assisted living and memory care; the systems are meant to support clinicians, not replace them.",
+     "s": 37.65,
+     "e": 52.88
+    }
+   ]
+  },
+  {
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-former-employees-say-openai-and-anthropic-prioritized-winning-over-safety.mp3",
+   "size_bytes": 917348,
+   "sentences": [
+    {
+     "t": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "s": 0.0,
+     "e": 4.55
+    },
+    {
+     "t": "Sworn declarations from more than a dozen former AI practitioners, filed in the four state attorneys general lawsuit against major AI companies, say competitive pressure to launch ever more powerful models was often prioritized over safety concerns, NPR reported.",
+     "s": 4.55,
+     "e": 22.31
+    },
+    {
+     "t": "Former Anthropic researcher Mrinank Sharma said a security standard was relaxed about eight days before a model release, without explanation; former OpenAI researcher Tomek Korbak wrote that safety researchers are often tasked with retroactively justifying launch decisions already made.",
+     "s": 22.31,
+     "e": 40.07
+    },
+    {
+     "t": "Anthropic said it disagrees with the claims in the lawsuit, and OpenAI said it has safety measures in place and will keep working with state and federal leaders; the declarations are allegations in active litigation.",
+     "s": 40.07,
+     "e": 56.0
+    }
+   ]
+  },
+  {
+   "title": "$400 for rim damage? Hertz's AI scanners face scrutiny",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-400-for-rim-damage-hertz-s-ai-scanners-face-scrutiny.mp3",
+   "size_bytes": 896228,
+   "sentences": [
+    {
+     "t": "$400 for rim damage? Hertz's AI scanners face scrutiny",
+     "s": 0.0,
+     "e": 3.81
+    },
+    {
+     "t": "More than a year after Hertz began using AI to inspect rental cars for damage, Sen.",
+     "s": 3.81,
+     "e": 10.6
+    },
+    {
+     "t": "Richard Blumenthal is demanding answers over continued complaints about charges for minor or questionable damage and difficulties getting charges overturned, in a Dec.",
+     "s": 10.6,
+     "e": 20.35
+    },
+    {
+     "t": "9 letter with answers requested by Jan.",
+     "s": 20.35,
+     "e": 23.31
+    },
+    {
+     "t": "8, 2027.",
+     "s": 23.31,
+     "e": 24.16
+    },
+    {
+     "t": "One Nevada customer spent three months disputing a roughly $400 charge over a tire blemish before Hertz dropped it after he sought help from Tennessee's attorney general; Hertz said its maintenance team later decided not to repair the vehicle.",
+     "s": 24.16,
+     "e": 40.69
+    },
+    {
+     "t": "Hertz says its UVeye scanners, now at 45 U.S. airports, have completed more than 8.2 million inspections with over 98% showing no billable damage, and that human oversight is built into the process.",
+     "s": 40.69,
+     "e": 54.68
+    }
+   ]
+  },
+  {
+   "title": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes.mp3",
+   "size_bytes": 1012580,
+   "sentences": [
+    {
+     "t": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
+     "s": 0.0,
+     "e": 5.13
+    },
+    {
+     "t": "U.S. stock index futures inched higher on Monday as megacaps and semiconductors were poised to extend their rally to a fourth session at the start of a holiday-shortened trading week; Nvidia rose 3.1% in premarket trading, Micron 1.4% and Alphabet 3.6%.",
+     "s": 5.13,
+     "e": 22.65
+    },
+    {
+     "t": "Investors increasingly expect a year-end rally even though the AI sector has been under sharp pressure for two months over a possible slowdown in the AI buildout and debt-funded financing; at 05:20 a.m.",
+     "s": 22.65,
+     "e": 36.75
+    },
+    {
+     "t": "ET, Dow futures were up 0.12%, S&P 500 futures 0.41% and Nasdaq 100 futures 0.65%.",
+     "s": 36.75,
+     "e": 43.16
+    },
+    {
+     "t": "The S&P 500 was still on pace for its fourth straight monthly decline — the first time since 1941 a year has ended with such a streak — and markets price a nearly 83% chance of a 25 basis-point Fed rate increase in January.",
+     "s": 43.16,
+     "e": 61.96
+    }
+   ]
+  },
+  {
+   "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put.mp3",
+   "size_bytes": 935780,
+   "sentences": [
+    {
+     "t": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+     "s": 0.0,
+     "e": 7.62
+    },
+    {
+     "t": "Anthropic shares fell close to 2% in premarket trading on Monday, to $152.30, ahead of the AI company's inclusion in the Nasdaq 100, bucking gains in other AI-linked stocks despite expectations of billions in passive inflows.",
+     "s": 7.62,
+     "e": 24.77
+    },
+    {
+     "t": "The Claude maker had a market value of roughly $2.07 trillion at Friday's close, up about 87% from its IPO price; J.P.",
+     "s": 24.77,
+     "e": 35.25
+    },
+    {
+     "t": "Morgan projects a 2.78% index weight and around $12.8 billion in possible passive demand.",
+     "s": 35.25,
+     "e": 41.92
+    },
+    {
+     "t": "Investors now await Anthropic's first earnings report as a public company, which has no announced date; its inclusion came alongside the removal of CoreWeave, another AI-boom company whose shares have been battered.",
+     "s": 41.92,
+     "e": 57.16
+    }
+   ]
+  },
+  {
+   "title": "The five most important market charts of 2026: McGeever",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-the-five-most-important-market-charts-of-2026-mcgeever.mp3",
+   "size_bytes": 989540,
+   "sentences": [
+    {
+     "t": "The five most important market charts of 2026: McGeever",
+     "s": 0.0,
+     "e": 3.95
+    },
+    {
+     "t": "Reuters columnist Jamie McGeever's five charts of 2026 include Nvidia's rocky ride: the chipmaker hit a $5.7 trillion market value on October 6, then traded as low as $118.25 last week, down more than 50% from the peak, wiping trillions off U.S. stocks.",
+     "s": 3.95,
+     "e": 22.8
+    },
+    {
+     "t": "The dollar has rallied 8% in just over three months, on course for its best year in over a decade, driven by the Fed's hawkish pivot under Chair Kevin Warsh, while the gap between two- and 10-year Treasury yields shrank to 10 basis points, the flattest curve since December 2024.",
+     "s": 22.8,
+     "e": 44.73
+    },
+    {
+     "t": "Business profits and workers' share of national income both reached their most extreme levels since comparable records began in the 1940s, a split the column links to growing disillusion with politics and the November midterm result.",
+     "s": 44.73,
+     "e": 60.52
+    }
+   ]
+  },
+  {
+   "title": "Arizona's population growth skidded to 80-year low. Here's why",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-arizona-s-population-growth-skidded-to-80-year-low-here-s-why.mp3",
+   "size_bytes": 928868,
+   "sentences": [
+    {
+     "t": "Arizona's population growth skidded to 80-year low. Here's why",
+     "s": 0.0,
+     "e": 4.22
+    },
+    {
+     "t": "Arizona gained fewer than 24,000 residents between July 1, 2025, and July 1, 2026, the lowest non-COVID total since 1946, according to U.S.",
+     "s": 4.22,
+     "e": 15.0
+    },
+    {
+     "t": "Census Bureau state estimates; growth of 0.3% still ranked 10th highest in the country.",
+     "s": 15.0,
+     "e": 21.56
+    },
+    {
+     "t": "The slowdown was driven largely by a reversal in international migration — a net loss of about 9,400 foreign nationals during the Trump administration's immigration enforcement crackdown — with Arizona posting the nation's third-largest net loss of foreign-born residents, behind California and Texas.",
+     "s": 21.56,
+     "e": 41.72
+    },
+    {
+     "t": "State demographer Thara Salamone said the sudden shift may not be a clear signal for the future, as it depends on what migration does next; nationally, 17 states lost residents in 2026.",
+     "s": 41.72,
+     "e": 56.72
+    }
+   ]
+  },
+  {
+   "title": "Carnivore Meal Delivery After 60: Worth the Money?",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-carnivore-meal-delivery-after-60-worth-the-money.mp3",
+   "size_bytes": 913892,
+   "sentences": [
+    {
+     "t": "Carnivore Meal Delivery After 60: Worth the Money?",
+     "s": 0.0,
+     "e": 3.28
+    },
+    {
+     "t": "Carnivore Weekly's Dec.",
+     "s": 3.28,
+     "e": 4.51
+    },
+    {
+     "t": "20 piece asks whether meal delivery is worth it after 60: it can be, if cooking is what keeps knocking a reader off the diet, but delivered meals usually cost two to three times what cooking does.",
+     "s": 4.51,
+     "e": 19.69
+    },
+    {
+     "t": "The label check: 30 to 40 grams of protein per meal, no hidden sugars in rubs and sauces, cooking fats the reader is comfortable with, and meat as the main event in the tray; a $12 delivered meal twice a day runs about $168 a week against roughly $35 to $70 for cooking.",
+     "s": 19.69,
+     "e": 41.44
+    },
+    {
+     "t": "Cheaper halfway options include a butcher's cooked case, rotisserie meats, batch-cooked ground beef, and the freezer as the delivery service; delivery makes the most sense as a short-term bridge, such as after surgery or injury.",
+     "s": 41.44,
+     "e": 55.8
+    }
+   ]
+  },
+  {
+   "title": "Payson Longhorn Theatre tackles tough topics with ‘Little Women’",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-payson-longhorn-theatre-tackles-tough-topics-with-little-women.mp3",
+   "size_bytes": 364388,
+   "sentences": [
+    {
+     "t": "Payson Longhorn Theatre tackles tough topics with ‘Little Women’",
+     "s": 0.0,
+     "e": 3.86
+    },
+    {
+     "t": "Student actors this month invited audiences at the Payson Longhorn Theatre to explore the tensions between societal expectations and individual ambition.",
+     "s": 3.86,
+     "e": 12.86
+    },
+    {
+     "t": "The production is the theatre's staging of ‘Little Women,’ reported by the Payson Roundup in its Dec.",
+     "s": 12.86,
+     "e": 20.15
+    },
+    {
+     "t": "20 education coverage.",
+     "s": 20.15,
+     "e": 21.44
+    }
+   ]
+  },
+  {
+   "title": "GCC, ASU offer course focused on Payson community projects",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-gcc-asu-offer-course-focused-on-payson-community-projects.mp3",
+   "size_bytes": 380132,
+   "sentences": [
+    {
+     "t": "GCC, ASU offer course focused on Payson community projects",
+     "s": 0.0,
+     "e": 3.88
+    },
+    {
+     "t": "Gila Community College and Arizona State University are partnering to offer a spring 2027 course that will give students an opportunity to help shape future community projects in Payson.",
+     "s": 3.88,
+     "e": 16.4
+    },
+    {
+     "t": "The course was reported by the Payson Roundup in its Dec.",
+     "s": 16.4,
+     "e": 21.15
+    },
+    {
+     "t": "19 education coverage.",
+     "s": 21.15,
+     "e": 22.44
+    }
+   ]
+  },
+  {
+   "title": "Local veterinarian wins prestigious professional rodeo award",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-local-veterinarian-wins-prestigious-professional-rodeo-award.mp3",
+   "size_bytes": 311012,
+   "sentences": [
+    {
+     "t": "Local veterinarian wins prestigious professional rodeo award",
+     "s": 0.0,
+     "e": 3.02
+    },
+    {
+     "t": "A Star Valley based veterinarian won a prestigious award this year in recognition of his outstanding service to professional rodeo livestock.",
+     "s": 3.02,
+     "e": 12.08
+    },
+    {
+     "t": "The award was reported by the Payson Roundup in its Dec.",
+     "s": 12.08,
+     "e": 16.83
+    },
+    {
+     "t": "18 community coverage.",
+     "s": 16.83,
+     "e": 18.12
+    }
+   ]
+  }
+ ],
+ "player": true
+}

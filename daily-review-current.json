@@ -1,80 +1,67 @@
 {
- "date_iso": "2026-12-20",
- "date_long": "Sunday, December 20, 2026",
- "window": "December 17 – December 20, 2026",
- "dateline": "Sunday, December 20, 2026 — the day's news on the subjects on Clay's list. Stories are from December 17 to December 20, 2026, from the named source list, and each story is carried once across the four days.",
- "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Sunday, December 20, 2026, for the four days December 17 – December 20, 2026, with each story carried once across those days.",
+ "date_iso": "2026-12-21",
+ "date_long": "Monday, December 21, 2026",
+ "window": "December 18 – December 21, 2026",
+ "dateline": "Monday, December 21, 2026 — the day's news on the subjects on Clay's list. Stories are from December 18 to December 21, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Monday, December 21, 2026, for the four days December 18 – December 21, 2026, with each story carried once across those days.",
  "sections": [
   {
    "name": "New breakthroughs in AI and its uses",
-   "note": "Up to 5 stories. 5 found today.",
+   "note": "Up to 5 stories. 4 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 17 – December 20, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
    "stories": [
     {
-     "headline": "Your voice may reveal how fast your brain and body are aging",
-     "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm",
-     "source": "ScienceDaily",
-     "date": "December 18, 2026",
+     "headline": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+     "url": "https://www.scientificamerican.com/article/openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjecture/",
+     "source": "Scientific American",
+     "date": "December 20, 2026",
      "bullets": [
-      "Researchers built an AI-powered speech clock that estimates a person's age from hundreds of speech features, in a study of 2,928 Spanish-speaking participants in five Latin American countries, published in Science Advances.",
-      "People whose speech sounded older than their real age showed accelerated brain and epigenetic aging, worse cognition and memory, and larger gaps in Alzheimer's and frontotemporal dementia.",
-      "Speech recordings can be collected remotely and cheaply, but the researchers caution the clock is not yet a diagnostic tool and needs longitudinal validation in other languages."
+      "OpenAI has solved the million-dollar version of the Birch and Swinnerton-Dyer conjecture, a major open problem in number theory, using artificial intelligence; the conjecture is one of seven Clay Mathematics Institute Millennium Prize problems.",
+      "OpenAI posted its work on GitHub on Saturday night — a nearly 1,000-page document alongside a proof in the Lean programming language — and MIT mathematician Andrew Sutherland independently confirmed the Lean proof is correct close to 1 AM Eastern on Sunday.",
+      "The result does not fully prove Birch and Swinnerton-Dyer's fuller formula, but it resolves the Clay problem as written; Scientific American notes the new math tools could bear on elliptic curve cryptography, though BSD has no immediate known implications for it."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-your-voice-may-reveal-how-fast-your-brain-and-body-are-aging.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjectu.mp3",
      "num": 1
     },
     {
-     "headline": "AI can predict your risk of death from just one photo of your face",
-     "url": "https://sciencedaily.com/releases/2026/12/261217201312.htm",
+     "headline": "AI could spot early signs of Alzheimer’s in under a minute",
+     "url": "https://sciencedaily.com/releases/2026/12/261215225746.htm",
      "source": "ScienceDaily",
-     "date": "December 17, 2026",
+     "date": "December 18, 2026",
      "bullets": [
-      "University of Copenhagen researchers trained an AI model on 27,660 emergency-department photographs at Herlev Hospital to estimate risk of dying within one day, one week, or one month.",
-      "The model was 34 percent better than the Early Warning Score at predicting early death, and flagged a subgroup classed low-risk by staff whose death risk was more than 13 times higher.",
-      "It focuses on the central face, eyes, nose and mouth, and was especially effective for heart disease, COPD, diabetes and chronic kidney disease; it is not yet ready for clinical use."
+      "Penn State researchers Hui Yang and Kevin Mekulu have co-authored studies on an AI approach that searches transcripts of patients' speech for subtle signs of cognitive decline, published in the Journal of Alzheimer's Disease Reports and Frontiers in Aging Neuroscience.",
+      "The framework uses speech-based biomarkers — word choice, repetition, fluency and language organization — and aims to offer objective, non-invasive screening in under a minute, against paper tests that take 10 to 15 minutes and vary by administrator.",
+      "The team is now evaluating the methods across different populations and clinical settings, working with Penn State Health on use in assisted living and memory care; the systems are meant to support clinicians, not replace them."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-ai-can-predict-your-risk-of-death-from-just-one-photo-of-your-face.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-ai-could-spot-early-signs-of-alzheimer-s-in-under-a-minute.mp3",
      "num": 2
     },
     {
-     "headline": "AI rebuilds shredded Epstein files, raising privacy fears",
-     "url": "https://www.usatoday.com/story/tech/2026/12/18/openai-reconstructs-shredded-epstein-files-privacy-risks/93293266007/",
-     "source": "USA Today",
-     "date": "December 18, 2026",
+     "headline": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "source": "NPR",
+     "date": "December 19, 2026",
      "bullets": [
-      "Using OpenAI's new Astra 6.3 model, a Stanford junior uploaded 109 pages of photographs showing 182 shredded FBI Epstein files; the model recovered almost 200 pages in about six hours, revealing nothing new about Epstein.",
-      "Other demos showed the model recreating San Francisco's Sutro Baths from archival photos, deciphering typing from finger movements on a tabletop, and guessing four-digit phone passwords 4 of 5 times from obscured-screen video.",
-      "OpenAI directed questions about safe use to its Usage Policies, which bar attempts to compromise others' privacy."
+      "Sworn declarations from more than a dozen former AI practitioners, filed in the four state attorneys general lawsuit against major AI companies, say competitive pressure to launch ever more powerful models was often prioritized over safety concerns, NPR reported.",
+      "Former Anthropic researcher Mrinank Sharma said a security standard was relaxed about eight days before a model release, without explanation; former OpenAI researcher Tomek Korbak wrote that safety researchers are often tasked with retroactively justifying launch decisions already made.",
+      "Anthropic said it disagrees with the claims in the lawsuit, and OpenAI said it has safety measures in place and will keep working with state and federal leaders; the declarations are allegations in active litigation."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-ai-rebuilds-shredded-epstein-files-raising-privacy-fears.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-former-employees-say-openai-and-anthropic-prioritized-winning-over-safety.mp3",
      "num": 3
     },
     {
-     "headline": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-     "url": "https://www.northcountrypublicradio.org/news/npr/nx-s1-6082261/whistleblower-warns-faa-s-hasty-rollout-of-ai-tool-puts-flying-public-at-risk",
-     "source": "NPR",
-     "date": "December 18, 2026",
+     "headline": "$400 for rim damage? Hertz's AI scanners face scrutiny",
+     "url": "https://www.usatoday.com/story/money/2026/12/19/hertz-ai-scanners-rental-car-damage-charges/93262216007/",
+     "source": "USA Today",
+     "date": "December 19, 2026",
      "bullets": [
-      "FAA traffic specialist Michael Rejent told Congress the AI-enhanced SMART system, rolled out nationwide Nov. 10 under an $875-million, 12-year Air Space Intelligence contract, has left controllers confused and frustrated and raises a significantly increased risk that planes will crash into other planes.",
-      "The letter cites four instances where local controllers sought clarity or overrode SMART, including two Fort Lauderdale departures routed into airspace under a weather advisory.",
-      "Transportation Secretary Sean Duffy defended SMART in Phoenix, saying it was not rolled out too fast and humans make the final decision; Air Space Intelligence said SMART does not perform tactical control or separate aircraft."
+      "More than a year after Hertz began using AI to inspect rental cars for damage, Sen. Richard Blumenthal is demanding answers over continued complaints about charges for minor or questionable damage and difficulties getting charges overturned, in a Dec. 9 letter with answers requested by Jan. 8, 2027.",
+      "One Nevada customer spent three months disputing a roughly $400 charge over a tire blemish before Hertz dropped it after he sought help from Tennessee's attorney general; Hertz said its maintenance team later decided not to repair the vehicle.",
+      "Hertz says its UVeye scanners, now at 45 U.S. airports, have completed more than 8.2 million inspections with over 98% showing no billable damage, and that human oversight is built into the process."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-whistleblower-warns-faa-s-hasty-rollout-of-ai-tool-puts-flying-public-at-risk.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-400-for-rim-damage-hertz-s-ai-scanners-face-scrutiny.mp3",
      "num": 4
-    },
-    {
-     "headline": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
-     "url": "https://www.wsj.com/tech/cybersecurity/cyberattacks-affect-nearly-40-state-unemployment-offices-6566163f",
-     "source": "The Wall Street Journal",
-     "date": "December 18, 2026",
-     "bullets": [
-      "A federal official said attacks have affected close to 40 state unemployment-insurance systems, far higher than previously reported; several states suspended checks to tens of thousands of people, with sites still down in Connecticut, Kansas, Maryland, Maine and Mississippi.",
-      "Officials in Connecticut, Maryland and other states said the attacks were enabled by AI, and Microsoft said its analysts observed AI agents exploiting vulnerabilities in widely used web software.",
-      "Connecticut hopes to restore ReEmployCT by Dec. 22 for roughly 22,000 pre-attack filers; the Social Security Administration suspended a key verification service, adding delays."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-widespread-cyberattacks-with-ai-fingerprints-hit-state-unemployment-offices.mp3",
-     "num": 5
     }
    ],
    "subsections": []
@@ -83,46 +70,46 @@
    "name": "What impact AI is having on the economy",
    "note": "Up to 5 stories. 3 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 17 – December 20, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
    "stories": [
     {
-     "headline": "Cracks are forming in the AI boom. Here's what that means for the economy and your 401(k).",
-     "url": "https://www.cbsnews.com/news/ai-spending-growth-2027-economy-401k/",
-     "source": "CBS News",
-     "date": "December 17, 2026",
+     "headline": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
+     "url": "https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/",
+     "source": "Reuters",
+     "date": "December 21, 2026",
      "bullets": [
-      "AI spending is on track to account for one-third of 2026's expected 2.5% GDP growth, Moody's Analytics chief economist Mark Zandi told CBS; in 2027 he expects AI's share to fall to one-fifth, with overall growth easing to 2.1%.",
-      "Goldman Sachs projects hyperscalers will spend $800 billion in 2026, double the prior year, rising to $1.2 trillion in 2027; investor doubts have already sparked a selloff erasing trillions, including in workers' 401(k)s.",
-      "Apollo chief economist Torsten Slok said the outlook for 2027 hinges on what happens with AI, and cracks are developing in the investment thesis; economists named data-center regulation and moratoriums as the biggest buildout risk."
+      "U.S. stock index futures inched higher on Monday as megacaps and semiconductors were poised to extend their rally to a fourth session at the start of a holiday-shortened trading week; Nvidia rose 3.1% in premarket trading, Micron 1.4% and Alphabet 3.6%.",
+      "Investors increasingly expect a year-end rally even though the AI sector has been under sharp pressure for two months over a possible slowdown in the AI buildout and debt-funded financing; at 05:20 a.m. ET, Dow futures were up 0.12%, S&P 500 futures 0.41% and Nasdaq 100 futures 0.65%.",
+      "The S&P 500 was still on pace for its fourth straight monthly decline — the first time since 1941 a year has ended with such a streak — and markets price a nearly 83% chance of a 25 basis-point Fed rate increase in January."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-cracks-are-forming-in-the-ai-boom-here-s-what-that-means-for-the-economy-and-you.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes.mp3",
+     "num": 5
+    },
+    {
+     "headline": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+     "url": "https://www.reuters.com/business/anthropic-poised-fall-first-day-nasdaq-100-index-driven-support-put-test-2026-12-21/",
+     "source": "Reuters",
+     "date": "December 21, 2026",
+     "bullets": [
+      "Anthropic shares fell close to 2% in premarket trading on Monday, to $152.30, ahead of the AI company's inclusion in the Nasdaq 100, bucking gains in other AI-linked stocks despite expectations of billions in passive inflows.",
+      "The Claude maker had a market value of roughly $2.07 trillion at Friday's close, up about 87% from its IPO price; J.P. Morgan projects a 2.78% index weight and around $12.8 billion in possible passive demand.",
+      "Investors now await Anthropic's first earnings report as a public company, which has no announced date; its inclusion came alongside the removal of CoreWeave, another AI-boom company whose shares have been battered."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put.mp3",
      "num": 6
     },
     {
-     "headline": "Anthropic jumps 12%, closes above $2 trillion for first time",
-     "url": "https://nypost.com/2026/12/18/business/anthropic-jumps-12-closes-above-2-trillion-for-first-time/",
-     "source": "New York Post",
-     "date": "December 18, 2026",
-     "bullets": [
-      "Anthropic shares soared more than 12% on Friday to $155.07, closing with a market value above $2 trillion for the first time since its Nov. 19 IPO, which raised $81 billion.",
-      "Anthropic is slated to join the Nasdaq-100 on Monday, which is expected to boost buying; the Dow rose 1.2% to 49,574.63, the S&P 500 1.5% to 7,301.33, and the Nasdaq 1.9% to 24,888.18 that day.",
-      "Analyst Dan Ives called the market a battle zone ahead with the Fed still hiking, while several banks initiated bullish coverage on Anthropic this week."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-anthropic-jumps-12-closes-above-2-trillion-for-first-time.mp3",
-     "num": 7
-    },
-    {
-     "headline": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
-     "url": "https://www.reuters.com/podcasts/luigi-mangione-rubio-moves-deport-somali-refugees-ai-squeezes-young-workers-2026-12-19/",
+     "headline": "The five most important market charts of 2026: McGeever",
+     "url": "https://www.reuters.com/commentary/reuters-open-interest/global-markets-charts-roi-column-pix-graphics-2026-12-21/",
      "source": "Reuters",
-     "date": "December 19, 2026",
+     "date": "December 21, 2026",
      "bullets": [
-      "Reuters interviewed two dozen economists, students, recruiters and union leaders on three continents; studies point the same way — hiring of young workers in AI-exposed work is down, while experienced hiring holds up or grows.",
-      "Stanford found employment of 22- to 25-year-olds in highly AI-exposed jobs is about 19% below its expected path; France's central bank found hiring of 21- to 29-year-olds in AI-exposed professions about 28% below Nov. 2022.",
-      "In India, seven colleges across six universities estimated IT hiring of their students fell 10-20% in Chennai, Pune and Jaipur, and as high as 50% in Bhopal; researchers caution the data does not prove AI caused the slowdown."
+      "Reuters columnist Jamie McGeever's five charts of 2026 include Nvidia's rocky ride: the chipmaker hit a $5.7 trillion market value on October 6, then traded as low as $118.25 last week, down more than 50% from the peak, wiping trillions off U.S. stocks.",
+      "The dollar has rallied 8% in just over three months, on course for its best year in over a decade, driven by the Fed's hawkish pivot under Chair Kevin Warsh, while the gap between two- and 10-year Treasury yields shrank to 10 basis points, the flattest curve since December 2024.",
+      "Business profits and workers' share of national income both reached their most extreme levels since comparable records began in the 1940s, a split the column links to growing disillusion with politics and the November midterm result."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-they-re-rig.mp3",
-     "num": 8
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-the-five-most-important-market-charts-of-2026-mcgeever.mp3",
+     "num": 7
     }
    ],
    "subsections": []
@@ -131,20 +118,20 @@
    "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
    "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 17 – December 20, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
    "stories": [
     {
-     "headline": "Arizona state workers to get Christmas Eve paycheck after CGI hack",
-     "url": "https://www.azcentral.com/story/news/politics/arizona/2026/12/19/arizona-workers-cyber-incident-paychecks-cgi/93300302007/",
+     "headline": "Arizona's population growth skidded to 80-year low. Here's why",
+     "url": "https://www.azcentral.com/story/news/politics/immigration/2026/12/20/why-arizona-population-growth-skidded-to-80-year-low/90167290007/",
      "source": "The Arizona Republic",
-     "date": "December 19, 2026",
+     "date": "December 20, 2026",
      "bullets": [
-      "Arizona's about 39,000 state employees, whose last paycheck may have been wrong or missing because of a cybersecurity incident at software provider CGI, were expected to be paid on Christmas Eve if they got their timecards in on time; the Department of Administration restored the timecard system on Dec. 18.",
-      "The Dec. 8 incident disrupted systems in many states — the article lists Alaska, Colorado, Iowa, Maine, Massachusetts, Nevada and Utah among those impacted — and came amid heightened attention on cybersecurity as artificial intelligence has exposed vulnerabilities across a growing range of programs.",
-      "The Dec. 24 paycheck will include adjustments for the Dec. 11 paycheck, when the state repeated employees' previous paycheck; contractor payments were still unavailable, with human-services providers prioritized for the week of Dec. 21."
+      "Arizona gained fewer than 24,000 residents between July 1, 2025, and July 1, 2026, the lowest non-COVID total since 1946, according to U.S. Census Bureau state estimates; growth of 0.3% still ranked 10th highest in the country.",
+      "The slowdown was driven largely by a reversal in international migration — a net loss of about 9,400 foreign nationals during the Trump administration's immigration enforcement crackdown — with Arizona posting the nation's third-largest net loss of foreign-born residents, behind California and Texas.",
+      "State demographer Thara Salamone said the sudden shift may not be a clear signal for the future, as it depends on what migration does next; nationally, 17 states lost residents in 2026."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-arizona-state-workers-to-get-christmas-eve-paycheck-after-cgi-hack.mp3",
-     "num": 9
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-arizona-s-population-growth-skidded-to-80-year-low-here-s-why.mp3",
+     "num": 8
     }
    ],
    "subsections": []
@@ -153,20 +140,20 @@
    "name": "Carnivore",
    "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 17 – December 20, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
    "stories": [
     {
-     "headline": "Scale Stuck but Clothes Looser on Carnivore?",
-     "url": "https://carnivoreweekly.com/blog/2026-12-19-scale-stuck-clothes-looser-carnivore.html",
+     "headline": "Carnivore Meal Delivery After 60: Worth the Money?",
+     "url": "https://carnivoreweekly.com/blog/2026-12-20-carnivore-meal-delivery-after-60.html",
      "source": "Carnivore Weekly",
-     "date": "December 19, 2026",
+     "date": "December 20, 2026",
      "bullets": [
-      "Looser clothes with a flat scale likely mean fat loss is continuing after 50, because water shifts and retained muscle can hide it on the scale for weeks.",
-      "After the first water week, 0.5-1 lb of fat loss a week is a good pace; the piece recommends a weekly tape-measure and two-weekly photo routine over single weigh-ins.",
-      "A real stall is scale, tape, and clothes all flat for 3-4 weeks; then check sleep, stress and electrolytes, run a 7-day food audit, recalculate at current weight, and trim added fat before protein."
+      "Carnivore Weekly's Dec. 20 piece asks whether meal delivery is worth it after 60: it can be, if cooking is what keeps knocking a reader off the diet, but delivered meals usually cost two to three times what cooking does.",
+      "The label check: 30 to 40 grams of protein per meal, no hidden sugars in rubs and sauces, cooking fats the reader is comfortable with, and meat as the main event in the tray; a $12 delivered meal twice a day runs about $168 a week against roughly $35 to $70 for cooking.",
+      "Cheaper halfway options include a butcher's cooked case, rotisserie meats, batch-cooked ground beef, and the freezer as the delivery service; delivery makes the most sense as a short-term bridge, such as after surgery or injury."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-scale-stuck-but-clothes-looser-on-carnivore.mp3",
-     "num": 10
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-carnivore-meal-delivery-after-60-worth-the-money.mp3",
+     "num": 9
     }
    ],
    "subsections": []
@@ -175,7 +162,7 @@
    "name": "Keto",
    "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 17 – December 20, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
    "stories": [],
    "subsections": []
   },
@@ -183,78 +170,64 @@
    "name": "Payson, AZ",
    "note": "Up to 5 stories. 3 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 17 – December 20, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
    "stories": [
     {
-     "headline": "Gila County weighs purchase of 515 acres for Buckhead Mesa landfill",
-     "url": "https://mountainbearhomes.com/news/gila-county-weighs-purchase-of-515-acres-for-buckhead-mesa-landfill/",
+     "headline": "Payson Longhorn Theatre tackles tough topics with ‘Little Women’",
+     "url": "https://mountainbearhomes.com/news/payson-longhorn-theatre-tackles-tough-topics-with-little-women/",
+     "source": "Payson Roundup",
+     "date": "December 20, 2026",
+     "bullets": [
+      "Student actors this month invited audiences at the Payson Longhorn Theatre to explore the tensions between societal expectations and individual ambition.",
+      "The production is the theatre's staging of ‘Little Women,’ reported by the Payson Roundup in its Dec. 20 education coverage."
+     ],
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-payson-longhorn-theatre-tackles-tough-topics-with-little-women.mp3",
+     "num": 10
+    },
+    {
+     "headline": "GCC, ASU offer course focused on Payson community projects",
+     "url": "https://mountainbearhomes.com/news/gcc-asu-offer-course-focused-on-payson-community-projects/",
      "source": "Payson Roundup",
      "date": "December 19, 2026",
      "bullets": [
-      "Gila County supervisors are weighing whether to purchase 515 acres of federal land for the planned expansion of the Buckhead Mesa Landfill.",
-      "The alternative under consideration is to limit the acquisition to the acreage needed for landfill and Public Works operations."
+      "Gila Community College and Arizona State University are partnering to offer a spring 2027 course that will give students an opportunity to help shape future community projects in Payson.",
+      "The course was reported by the Payson Roundup in its Dec. 19 education coverage."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-gila-county-weighs-purchase-of-515-acres-for-buckhead-mesa-landfill.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-gcc-asu-offer-course-focused-on-payson-community-projects.mp3",
      "num": 11
     },
     {
-     "headline": "Split Payson council rejects pay raise",
-     "url": "https://mountainbearhomes.com/news/split-payson-council-rejects-pay-raise/",
+     "headline": "Local veterinarian wins prestigious professional rodeo award",
+     "url": "https://mountainbearhomes.com/news/local-veterinarian-wins-prestigious-professional-rodeo-award/",
      "source": "Payson Roundup",
      "date": "December 18, 2026",
      "bullets": [
-      "The Payson council rejected a pay raise on a split vote.",
-      "The story opens: One last split vote, for old times' sake."
+      "A Star Valley based veterinarian won a prestigious award this year in recognition of his outstanding service to professional rodeo livestock.",
+      "The award was reported by the Payson Roundup in its Dec. 18 community coverage."
      ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-split-payson-council-rejects-pay-raise.mp3",
+     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-local-veterinarian-wins-prestigious-professional-rodeo-award.mp3",
      "num": 12
-    },
-    {
-     "headline": "Holiday lights bring neighbors together across Payson",
-     "url": "https://mountainbearhomes.com/news/holiday-lights-bring-neighbors-together-across-payson/",
-     "source": "Payson Roundup",
-     "date": "December 18, 2026",
-     "bullets": [
-      "The holiday lights are going up across Rim Country, and residents have several opportunities to enjoy the festive displays.",
-      "The displays are part of the Payson Roundup's annual Light Up the Rim holiday lighting contest."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-holiday-lights-bring-neighbors-together-across-payson.mp3",
-     "num": 13
     }
    ],
    "subsections": []
   },
   {
    "name": "Solar",
-   "note": "Up to 5 stories, with subsections Panels and Battery. 1 found today.",
-   "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 17 – December 20, 2026.",
-   "stories": [
-    {
-     "headline": "Japan solar use drops due to record wasted output, bucking global surge",
-     "url": "https://spillrphl.com/grid-cant-keep-up-japan-wastes-record-solar-as-clean-power-use-falls/",
-     "source": "Reuters",
-     "date": "December 17, 2026",
-     "bullets": [
-      "Japan is set to be the only major Asian country to see a decline in solar power use this year, as record clean energy wastage threatens efforts by the world's sixth-largest solar producer to decarbonise its economy.",
-      "Solar power supply fell 1.7 terawatt-hours annually to 88.4 TWh in the 11 months through November, as solar curtailment surged 35% to 2.5 TWh; coal power output grew 1.2% through November despite a 3% fall in overall power demand.",
-      "Analysts say Japan needs to expedite battery connections and streamline grid operations: grid-connected battery capacity stands at 1.69 GW, and contracted applications awaiting connection nearly doubled in the year through September to 44 GW."
-     ],
-     "listen": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-japan-solar-use-drops-due-to-record-wasted-output-bucking-global-surge.mp3",
-     "num": 14
-    }
-   ],
+   "note": "Up to 5 stories, with subsections Panels and Battery.",
+   "main_stands": false,
+   "main_nonews": "No real news found for this subject in the named sources for December 18 – December 21, 2026.",
+   "stories": [],
    "subsections": [
     {
      "name": "Panels",
      "note": "Up to 5 stories.",
-     "nonews": "No real news found for this subsection in the named sources for December 17 – December 20, 2026.",
+     "nonews": "No real news found for this subsection in the named sources for December 18 – December 21, 2026.",
      "stories": []
     },
     {
      "name": "Battery",
      "note": "Up to 5 stories.",
-     "nonews": "No real news found for this subsection in the named sources for December 17 – December 20, 2026.",
+     "nonews": "No real news found for this subsection in the named sources for December 18 – December 21, 2026.",
      "stories": []
     }
    ]
@@ -262,410 +235,361 @@
  ],
  "tracks": [
   {
-   "title": "Your voice may reveal how fast your brain and body are aging",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-your-voice-may-reveal-how-fast-your-brain-and-body-are-aging.mp3",
-   "size_bytes": 756452,
+   "title": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-openai-solves-million-dollar-math-problem-the-birch-and-swinnerton-dyer-conjectu.mp3",
+   "size_bytes": 929252,
    "sentences": [
     {
-     "t": "Your voice may reveal how fast your brain and body are aging",
-     "s": 0.0,
-     "e": 5.63
-    },
-    {
-     "t": "Researchers built an AI-powered speech clock that estimates a person's age from hundreds of speech features, in a study of 2,928 Spanish-speaking participants in five Latin American countries, published in Science Advances.",
-     "s": 5.63,
-     "e": 20.64
-    },
-    {
-     "t": "People whose speech sounded older than their real age showed accelerated brain and epigenetic aging, worse cognition and memory, and larger gaps in Alzheimer's and frontotemporal dementia.",
-     "s": 20.64,
-     "e": 33.3
-    },
-    {
-     "t": "Speech recordings can be collected remotely and cheaply, but the researchers caution the clock is not yet a diagnostic tool and needs longitudinal validation in other languages.",
-     "s": 33.3,
-     "e": 45.96
-    }
-   ]
-  },
-  {
-   "title": "AI can predict your risk of death from just one photo of your face",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-ai-can-predict-your-risk-of-death-from-just-one-photo-of-your-face.mp3",
-   "size_bytes": 693092,
-   "sentences": [
-    {
-     "t": "AI can predict your risk of death from just one photo of your face",
-     "s": 0.0,
-     "e": 5.6
-    },
-    {
-     "t": "University of Copenhagen researchers trained an AI model on 27,660 emergency-department photographs at Herlev Hospital to estimate risk of dying within one day, one week, or one month.",
-     "s": 5.6,
-     "e": 16.8
-    },
-    {
-     "t": "The model was 34 percent better than the Early Warning Score at predicting early death, and flagged a subgroup classed low-risk by staff whose death risk was more than 13 times higher.",
-     "s": 16.8,
-     "e": 29.6
-    },
-    {
-     "t": "It focuses on the central face, eyes, nose and mouth, and was especially effective for heart disease, COPD, diabetes and chronic kidney disease; it is not yet ready for clinical use.",
-     "s": 29.6,
-     "e": 42.0
-    }
-   ]
-  },
-  {
-   "title": "AI rebuilds shredded Epstein files, raising privacy fears",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-ai-rebuilds-shredded-epstein-files-raising-privacy-fears.mp3",
-   "size_bytes": 730340,
-   "sentences": [
-    {
-     "t": "AI rebuilds shredded Epstein files, raising privacy fears",
-     "s": 0.0,
-     "e": 3.81
-    },
-    {
-     "t": "Using OpenAI's new Astra 6.3 model, a Stanford junior uploaded 109 pages of photographs showing 182 shredded FBI Epstein files; the model recovered almost 200 pages in about six hours, revealing nothing new about Epstein.",
-     "s": 3.81,
-     "e": 20.49
-    },
-    {
-     "t": "Other demos showed the model recreating San Francisco's Sutro Baths from archival photos, deciphering typing from finger movements on a tabletop, and guessing four-digit phone passwords 4 of 5 times from obscured-screen video.",
-     "s": 20.49,
-     "e": 36.22
-    },
-    {
-     "t": "OpenAI directed questions about safe use to its Usage Policies, which bar attempts to compromise others' privacy.",
-     "s": 36.22,
-     "e": 44.32
-    }
-   ]
-  },
-  {
-   "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-whistleblower-warns-faa-s-hasty-rollout-of-ai-tool-puts-flying-public-at-risk.mp3",
-   "size_bytes": 858980,
-   "sentences": [
-    {
-     "t": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-     "s": 0.0,
-     "e": 5.87
-    },
-    {
-     "t": "FAA traffic specialist Michael Rejent told Congress the AI-enhanced SMART system, rolled out nationwide Nov.",
-     "s": 5.87,
-     "e": 12.64
-    },
-    {
-     "t": "10 under an $875-million, 12-year Air Space Intelligence contract, has left controllers confused and frustrated and raises a significantly increased risk that planes will crash into other planes.",
-     "s": 12.64,
-     "e": 25.28
-    },
-    {
-     "t": "The letter cites four instances where local controllers sought clarity or overrode SMART, including two Fort Lauderdale departures routed into airspace under a weather advisory.",
-     "s": 25.28,
-     "e": 36.56
-    },
-    {
-     "t": "Transportation Secretary Sean Duffy defended SMART in Phoenix, saying it was not rolled out too fast and humans make the final decision; Air Space Intelligence said SMART does not perform tactical control or separate aircraft.",
-     "s": 36.56,
-     "e": 52.36
-    }
-   ]
-  },
-  {
-   "title": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-widespread-cyberattacks-with-ai-fingerprints-hit-state-unemployment-offices.mp3",
-   "size_bytes": 824420,
-   "sentences": [
-    {
-     "t": "Widespread Cyberattacks With AI Fingerprints Hit State Unemployment Offices",
+     "t": "OpenAI solves million-dollar math problem, the Birch and Swinnerton-Dyer conjecture",
      "s": 0.0,
      "e": 4.47
     },
     {
-     "t": "A federal official said attacks have affected close to 40 state unemployment-insurance systems, far higher than previously reported; several states suspended checks to tens of thousands of people, with sites still down in Connecticut, Kansas, Maryland, Maine and Mississippi.",
+     "t": "OpenAI has solved the million-dollar version of the Birch and Swinnerton-Dyer conjecture, a major open problem in number theory, using artificial intelligence; the conjecture is one of seven Clay Mathematics Institute Millennium Prize problems.",
      "s": 4.47,
-     "e": 23.86
+     "e": 19.66
     },
     {
-     "t": "Officials in Connecticut, Maryland and other states said the attacks were enabled by AI, and Microsoft said its analysts observed AI agents exploiting vulnerabilities in widely used web software.",
-     "s": 23.86,
-     "e": 38.27
+     "t": "OpenAI posted its work on GitHub on Saturday night — a nearly 1,000-page document alongside a proof in the Lean programming language — and MIT mathematician Andrew Sutherland independently confirmed the Lean proof is correct close to 1 AM Eastern on Sunday.",
+     "s": 19.66,
+     "e": 38.44
     },
     {
-     "t": "Connecticut hopes to restore ReEmployCT by Dec.",
-     "s": 38.27,
-     "e": 41.75
-    },
-    {
-     "t": "22 for roughly 22,000 pre-attack filers; the Social Security Administration suspended a key verification service, adding delays.",
-     "s": 41.75,
-     "e": 50.2
+     "t": "The result does not fully prove Birch and Swinnerton-Dyer's fuller formula, but it resolves the Clay problem as written; Scientific American notes the new math tools could bear on elliptic curve cryptography, though BSD has no immediate known implications for it.",
+     "s": 38.44,
+     "e": 56.76
     }
    ]
   },
   {
-   "title": "Cracks are forming in the AI boom. Here's what that means for the economy and your 401(k).",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-cracks-are-forming-in-the-ai-boom-here-s-what-that-means-for-the-economy-and-you.mp3",
-   "size_bytes": 986468,
+   "title": "AI could spot early signs of Alzheimer’s in under a minute",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-ai-could-spot-early-signs-of-alzheimer-s-in-under-a-minute.mp3",
+   "size_bytes": 867428,
    "sentences": [
     {
-     "t": "Cracks are forming in the AI boom. Here's what that means for the economy and your 401(k).",
+     "t": "AI could spot early signs of Alzheimer’s in under a minute",
      "s": 0.0,
-     "e": 8.27
+     "e": 4.65
     },
     {
-     "t": "AI spending is on track to account for one-third of 2026's expected 2.5% GDP growth, Moody's Analytics chief economist Mark Zandi told CBS; in 2027 he expects AI's share to fall to one-fifth, with overall growth easing to 2.1%.",
-     "s": 8.27,
-     "e": 27.24
+     "t": "Penn State researchers Hui Yang and Kevin Mekulu have co-authored studies on an AI approach that searches transcripts of patients' speech for subtle signs of cognitive decline, published in the Journal of Alzheimer's Disease Reports and Frontiers in Aging Neuroscience.",
+     "s": 4.65,
+     "e": 21.58
     },
     {
-     "t": "Goldman Sachs projects hyperscalers will spend $800 billion in 2026, double the prior year, rising to $1.2 trillion in 2027; investor doubts have already sparked a selloff erasing trillions, including in workers' 401(k)s.",
-     "s": 27.24,
-     "e": 43.29
+     "t": "The framework uses speech-based biomarkers — word choice, repetition, fluency and language organization — and aims to offer objective, non-invasive screening in under a minute, against paper tests that take 10 to 15 minutes and vary by administrator.",
+     "s": 21.58,
+     "e": 37.65
     },
     {
-     "t": "Apollo chief economist Torsten Slok said the outlook for 2027 hinges on what happens with AI, and cracks are developing in the investment thesis; economists named data-center regulation and moratoriums as the biggest buildout risk.",
-     "s": 43.29,
-     "e": 60.32
+     "t": "The team is now evaluating the methods across different populations and clinical settings, working with Penn State Health on use in assisted living and memory care; the systems are meant to support clinicians, not replace them.",
+     "s": 37.65,
+     "e": 52.88
     }
    ]
   },
   {
-   "title": "Anthropic jumps 12%, closes above $2 trillion for first time",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-anthropic-jumps-12-closes-above-2-trillion-for-first-time.mp3",
-   "size_bytes": 805988,
+   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-former-employees-say-openai-and-anthropic-prioritized-winning-over-safety.mp3",
+   "size_bytes": 917348,
    "sentences": [
     {
-     "t": "Anthropic jumps 12%, closes above $2 trillion for first time",
+     "t": "Former employees say OpenAI and Anthropic prioritized winning over safety",
      "s": 0.0,
-     "e": 4.86
+     "e": 4.55
     },
     {
-     "t": "Anthropic shares soared more than 12% on Friday to $155.07, closing with a market value above $2 trillion for the first time since its Nov.",
-     "s": 4.86,
-     "e": 16.99
+     "t": "Sworn declarations from more than a dozen former AI practitioners, filed in the four state attorneys general lawsuit against major AI companies, say competitive pressure to launch ever more powerful models was often prioritized over safety concerns, NPR reported.",
+     "s": 4.55,
+     "e": 22.31
     },
     {
-     "t": "19 IPO, which raised $81 billion.",
-     "s": 16.99,
-     "e": 19.91
+     "t": "Former Anthropic researcher Mrinank Sharma said a security standard was relaxed about eight days before a model release, without explanation; former OpenAI researcher Tomek Korbak wrote that safety researchers are often tasked with retroactively justifying launch decisions already made.",
+     "s": 22.31,
+     "e": 40.07
     },
     {
-     "t": "Anthropic is slated to join the Nasdaq-100 on Monday, which is expected to boost buying; the Dow rose 1.2% to 49,574.63, the S&P 500 1.5% to 7,301.33, and the Nasdaq 1.9% to 24,888.18 that day.",
-     "s": 19.91,
-     "e": 36.9
-    },
-    {
-     "t": "Analyst Dan Ives called the market a battle zone ahead with the Fed still hiking, while several banks initiated bullish coverage on Anthropic this week.",
-     "s": 36.9,
-     "e": 49.04
+     "t": "Anthropic said it disagrees with the claims in the lawsuit, and OpenAI said it has safety measures in place and will keep working with state and federal leaders; the declarations are allegations in active litigation.",
+     "s": 40.07,
+     "e": 56.0
     }
    ]
   },
   {
-   "title": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-they-re-rig.mp3",
-   "size_bytes": 931940,
+   "title": "$400 for rim damage? Hertz's AI scanners face scrutiny",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-400-for-rim-damage-hertz-s-ai-scanners-face-scrutiny.mp3",
+   "size_bytes": 896228,
    "sentences": [
     {
-     "t": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+     "t": "$400 for rim damage? Hertz's AI scanners face scrutiny",
      "s": 0.0,
-     "e": 6.12
+     "e": 3.81
     },
     {
-     "t": "Reuters interviewed two dozen economists, students, recruiters and union leaders on three continents; studies point the same way — hiring of young workers in AI-exposed work is down, while experienced hiring holds up or grows.",
-     "s": 6.12,
-     "e": 22.58
+     "t": "More than a year after Hertz began using AI to inspect rental cars for damage, Sen.",
+     "s": 3.81,
+     "e": 10.6
     },
     {
-     "t": "Stanford found employment of 22- to 25-year-olds in highly AI-exposed jobs is about 19% below its expected path; France's central bank found hiring of 21- to 29-year-olds in AI-exposed professions about 28% below Nov.",
-     "s": 22.58,
-     "e": 38.57
+     "t": "Richard Blumenthal is demanding answers over continued complaints about charges for minor or questionable damage and difficulties getting charges overturned, in a Dec.",
+     "s": 10.6,
+     "e": 20.35
     },
     {
-     "t": "2022.",
-     "s": 38.57,
-     "e": 39.04
+     "t": "9 letter with answers requested by Jan.",
+     "s": 20.35,
+     "e": 23.31
     },
     {
-     "t": "In India, seven colleges across six universities estimated IT hiring of their students fell 10-20% in Chennai, Pune and Jaipur, and as high as 50% in Bhopal; researchers caution the data does not prove AI caused the slowdown.",
-     "s": 39.04,
-     "e": 56.92
+     "t": "8, 2027.",
+     "s": 23.31,
+     "e": 24.16
+    },
+    {
+     "t": "One Nevada customer spent three months disputing a roughly $400 charge over a tire blemish before Hertz dropped it after he sought help from Tennessee's attorney general; Hertz said its maintenance team later decided not to repair the vehicle.",
+     "s": 24.16,
+     "e": 40.69
+    },
+    {
+     "t": "Hertz says its UVeye scanners, now at 45 U.S. airports, have completed more than 8.2 million inspections with over 98% showing no billable damage, and that human oversight is built into the process.",
+     "s": 40.69,
+     "e": 54.68
     }
    ]
   },
   {
-   "title": "Arizona state workers to get Christmas Eve paycheck after CGI hack",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-arizona-state-workers-to-get-christmas-eve-paycheck-after-cgi-hack.mp3",
-   "size_bytes": 981092,
+   "title": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-wall-st-futures-edge-up-as-chips-megacaps-fuel-year-end-rally-hopes.mp3",
+   "size_bytes": 1012580,
    "sentences": [
     {
-     "t": "Arizona state workers to get Christmas Eve paycheck after CGI hack",
+     "t": "Wall St futures edge up as chips, megacaps fuel year-end rally hopes",
      "s": 0.0,
-     "e": 4.75
+     "e": 5.13
     },
     {
-     "t": "Arizona's about 39,000 state employees, whose last paycheck may have been wrong or missing because of a cybersecurity incident at software provider CGI, were expected to be paid on Christmas Eve if they got their timecards in on time; the Department of Administration restored the timecard system on Dec.",
-     "s": 4.75,
-     "e": 25.9
+     "t": "U.S. stock index futures inched higher on Monday as megacaps and semiconductors were poised to extend their rally to a fourth session at the start of a holiday-shortened trading week; Nvidia rose 3.1% in premarket trading, Micron 1.4% and Alphabet 3.6%.",
+     "s": 5.13,
+     "e": 22.65
     },
     {
-     "t": "18.",
-     "s": 25.9,
-     "e": 26.33
+     "t": "Investors increasingly expect a year-end rally even though the AI sector has been under sharp pressure for two months over a possible slowdown in the AI buildout and debt-funded financing; at 05:20 a.m.",
+     "s": 22.65,
+     "e": 36.75
     },
     {
-     "t": "The Dec.",
-     "s": 26.33,
-     "e": 27.19
+     "t": "ET, Dow futures were up 0.12%, S&P 500 futures 0.41% and Nasdaq 100 futures 0.65%.",
+     "s": 36.75,
+     "e": 43.16
     },
     {
-     "t": "8 incident disrupted systems in many states — the article lists Alaska, Colorado, Iowa, Maine, Massachusetts, Nevada and Utah among those impacted — and came amid heightened attention on cybersecurity as artificial intelligence has exposed vulnerabilities across a growing range of programs.",
-     "s": 27.19,
-     "e": 45.32
-    },
-    {
-     "t": "The Dec.",
-     "s": 45.32,
-     "e": 46.19
-    },
-    {
-     "t": "24 paycheck will include adjustments for the Dec.",
-     "s": 46.19,
-     "e": 49.64
-    },
-    {
-     "t": "11 paycheck, when the state repeated employees' previous paycheck; contractor payments were still unavailable, with human-services providers prioritized for the week of Dec.",
-     "s": 49.64,
-     "e": 59.57
-    },
-    {
-     "t": "21.",
-     "s": 59.57,
-     "e": 60.0
+     "t": "The S&P 500 was still on pace for its fourth straight monthly decline — the first time since 1941 a year has ended with such a streak — and markets price a nearly 83% chance of a 25 basis-point Fed rate increase in January.",
+     "s": 43.16,
+     "e": 61.96
     }
    ]
   },
   {
-   "title": "Scale Stuck but Clothes Looser on Carnivore?",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-scale-stuck-but-clothes-looser-on-carnivore.mp3",
-   "size_bytes": 647780,
+   "title": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put.mp3",
+   "size_bytes": 935780,
    "sentences": [
     {
-     "t": "Scale Stuck but Clothes Looser on Carnivore?",
+     "t": "Anthropic poised to fall on first day in Nasdaq 100 as index-driven support put to test",
      "s": 0.0,
-     "e": 2.8
+     "e": 7.62
     },
     {
-     "t": "Looser clothes with a flat scale likely mean fat loss is continuing after 50, because water shifts and retained muscle can hide it on the scale for weeks.",
-     "s": 2.8,
-     "e": 13.99
+     "t": "Anthropic shares fell close to 2% in premarket trading on Monday, to $152.30, ahead of the AI company's inclusion in the Nasdaq 100, bucking gains in other AI-linked stocks despite expectations of billions in passive inflows.",
+     "s": 7.62,
+     "e": 24.77
     },
     {
-     "t": "After the first water week, 0.5-1 lb of fat loss a week is a good pace; the piece recommends a weekly tape-measure and two-weekly photo routine over single weigh-ins.",
-     "s": 13.99,
-     "e": 25.57
+     "t": "The Claude maker had a market value of roughly $2.07 trillion at Friday's close, up about 87% from its IPO price; J.P.",
+     "s": 24.77,
+     "e": 35.25
     },
     {
-     "t": "A real stall is scale, tape, and clothes all flat for 3-4 weeks; then check sleep, stress and electrolytes, run a 7-day food audit, recalculate at current weight, and trim added fat before protein.",
-     "s": 25.57,
-     "e": 39.16
+     "t": "Morgan projects a 2.78% index weight and around $12.8 billion in possible passive demand.",
+     "s": 35.25,
+     "e": 41.92
+    },
+    {
+     "t": "Investors now await Anthropic's first earnings report as a public company, which has no announced date; its inclusion came alongside the removal of CoreWeave, another AI-boom company whose shares have been battered.",
+     "s": 41.92,
+     "e": 57.16
     }
    ]
   },
   {
-   "title": "Gila County weighs purchase of 515 acres for Buckhead Mesa landfill",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-gila-county-weighs-purchase-of-515-acres-for-buckhead-mesa-landfill.mp3",
-   "size_bytes": 380900,
+   "title": "The five most important market charts of 2026: McGeever",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-the-five-most-important-market-charts-of-2026-mcgeever.mp3",
+   "size_bytes": 989540,
    "sentences": [
     {
-     "t": "Gila County weighs purchase of 515 acres for Buckhead Mesa landfill",
+     "t": "The five most important market charts of 2026: McGeever",
      "s": 0.0,
-     "e": 4.76
+     "e": 3.95
     },
     {
-     "t": "Gila County supervisors are weighing whether to purchase 515 acres of federal land for the planned expansion of the Buckhead Mesa Landfill.",
-     "s": 4.76,
-     "e": 14.27
+     "t": "Reuters columnist Jamie McGeever's five charts of 2026 include Nvidia's rocky ride: the chipmaker hit a $5.7 trillion market value on October 6, then traded as low as $118.25 last week, down more than 50% from the peak, wiping trillions off U.S. stocks.",
+     "s": 3.95,
+     "e": 22.8
     },
     {
-     "t": "The alternative under consideration is to limit the acquisition to the acreage needed for landfill and Public Works operations.",
-     "s": 14.27,
-     "e": 22.48
+     "t": "The dollar has rallied 8% in just over three months, on course for its best year in over a decade, driven by the Fed's hawkish pivot under Chair Kevin Warsh, while the gap between two- and 10-year Treasury yields shrank to 10 basis points, the flattest curve since December 2024.",
+     "s": 22.8,
+     "e": 44.73
+    },
+    {
+     "t": "Business profits and workers' share of national income both reached their most extreme levels since comparable records began in the 1940s, a split the column links to growing disillusion with politics and the November midterm result.",
+     "s": 44.73,
+     "e": 60.52
     }
    ]
   },
   {
-   "title": "Split Payson council rejects pay raise",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-split-payson-council-rejects-pay-raise.mp3",
-   "size_bytes": 194660,
+   "title": "Arizona's population growth skidded to 80-year low. Here's why",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-arizona-s-population-growth-skidded-to-80-year-low-here-s-why.mp3",
+   "size_bytes": 928868,
    "sentences": [
     {
-     "t": "Split Payson council rejects pay raise",
+     "t": "Arizona's population growth skidded to 80-year low. Here's why",
      "s": 0.0,
-     "e": 2.32
+     "e": 4.22
     },
     {
-     "t": "The Payson council rejected a pay raise on a split vote.",
-     "s": 2.32,
-     "e": 6.58
+     "t": "Arizona gained fewer than 24,000 residents between July 1, 2025, and July 1, 2026, the lowest non-COVID total since 1946, according to U.S.",
+     "s": 4.22,
+     "e": 15.0
     },
     {
-     "t": "The story opens: One last split vote, for old times' sake.",
-     "s": 6.58,
-     "e": 10.84
+     "t": "Census Bureau state estimates; growth of 0.3% still ranked 10th highest in the country.",
+     "s": 15.0,
+     "e": 21.56
+    },
+    {
+     "t": "The slowdown was driven largely by a reversal in international migration — a net loss of about 9,400 foreign nationals during the Trump administration's immigration enforcement crackdown — with Arizona posting the nation's third-largest net loss of foreign-born residents, behind California and Texas.",
+     "s": 21.56,
+     "e": 41.72
+    },
+    {
+     "t": "State demographer Thara Salamone said the sudden shift may not be a clear signal for the future, as it depends on what migration does next; nationally, 17 states lost residents in 2026.",
+     "s": 41.72,
+     "e": 56.72
     }
    ]
   },
   {
-   "title": "Holiday lights bring neighbors together across Payson",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-holiday-lights-bring-neighbors-together-across-payson.mp3",
-   "size_bytes": 283748,
+   "title": "Carnivore Meal Delivery After 60: Worth the Money?",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-carnivore-meal-delivery-after-60-worth-the-money.mp3",
+   "size_bytes": 913892,
    "sentences": [
     {
-     "t": "Holiday lights bring neighbors together across Payson",
+     "t": "Carnivore Meal Delivery After 60: Worth the Money?",
      "s": 0.0,
-     "e": 2.73
+     "e": 3.28
     },
     {
-     "t": "The holiday lights are going up across Rim Country, and residents have several opportunities to enjoy the festive displays.",
-     "s": 2.73,
-     "e": 10.15
+     "t": "Carnivore Weekly's Dec.",
+     "s": 3.28,
+     "e": 4.51
     },
     {
-     "t": "The displays are part of the Payson Roundup's annual Light Up the Rim holiday lighting contest.",
-     "s": 10.15,
+     "t": "20 piece asks whether meal delivery is worth it after 60: it can be, if cooking is what keeps knocking a reader off the diet, but delivered meals usually cost two to three times what cooking does.",
+     "s": 4.51,
+     "e": 19.69
+    },
+    {
+     "t": "The label check: 30 to 40 grams of protein per meal, no hidden sugars in rubs and sauces, cooking fats the reader is comfortable with, and meat as the main event in the tray; a $12 delivered meal twice a day runs about $168 a week against roughly $35 to $70 for cooking.",
+     "s": 19.69,
+     "e": 41.44
+    },
+    {
+     "t": "Cheaper halfway options include a butcher's cooked case, rotisserie meats, batch-cooked ground beef, and the freezer as the delivery service; delivery makes the most sense as a short-term bridge, such as after surgery or injury.",
+     "s": 41.44,
+     "e": 55.8
+    }
+   ]
+  },
+  {
+   "title": "Payson Longhorn Theatre tackles tough topics with ‘Little Women’",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-payson-longhorn-theatre-tackles-tough-topics-with-little-women.mp3",
+   "size_bytes": 364388,
+   "sentences": [
+    {
+     "t": "Payson Longhorn Theatre tackles tough topics with ‘Little Women’",
+     "s": 0.0,
+     "e": 3.86
+    },
+    {
+     "t": "Student actors this month invited audiences at the Payson Longhorn Theatre to explore the tensions between societal expectations and individual ambition.",
+     "s": 3.86,
+     "e": 12.86
+    },
+    {
+     "t": "The production is the theatre's staging of ‘Little Women,’ reported by the Payson Roundup in its Dec.",
+     "s": 12.86,
+     "e": 20.15
+    },
+    {
+     "t": "20 education coverage.",
+     "s": 20.15,
+     "e": 21.44
+    }
+   ]
+  },
+  {
+   "title": "GCC, ASU offer course focused on Payson community projects",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-gcc-asu-offer-course-focused-on-payson-community-projects.mp3",
+   "size_bytes": 380132,
+   "sentences": [
+    {
+     "t": "GCC, ASU offer course focused on Payson community projects",
+     "s": 0.0,
+     "e": 3.88
+    },
+    {
+     "t": "Gila Community College and Arizona State University are partnering to offer a spring 2027 course that will give students an opportunity to help shape future community projects in Payson.",
+     "s": 3.88,
      "e": 16.4
+    },
+    {
+     "t": "The course was reported by the Payson Roundup in its Dec.",
+     "s": 16.4,
+     "e": 21.15
+    },
+    {
+     "t": "19 education coverage.",
+     "s": 21.15,
+     "e": 22.44
     }
    ]
   },
   {
-   "title": "Japan solar use drops due to record wasted output, bucking global surge",
-   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-20-japan-solar-use-drops-due-to-record-wasted-output-bucking-global-surge.mp3",
-   "size_bytes": 973412,
+   "title": "Local veterinarian wins prestigious professional rodeo award",
+   "href": "https://raw.githubusercontent.com/claypnw/my-daily-review/data/story-2026-12-21-local-veterinarian-wins-prestigious-professional-rodeo-award.mp3",
+   "size_bytes": 311012,
    "sentences": [
     {
-     "t": "Japan solar use drops due to record wasted output, bucking global surge",
+     "t": "Local veterinarian wins prestigious professional rodeo award",
      "s": 0.0,
-     "e": 5.85
+     "e": 3.02
     },
     {
-     "t": "Japan is set to be the only major Asian country to see a decline in solar power use this year, as record clean energy wastage threatens efforts by the world's sixth-largest solar producer to decarbonise its economy.",
-     "s": 5.85,
-     "e": 23.91
+     "t": "A Star Valley based veterinarian won a prestigious award this year in recognition of his outstanding service to professional rodeo livestock.",
+     "s": 3.02,
+     "e": 12.08
     },
     {
-     "t": "Solar power supply fell 1.7 terawatt-hours annually to 88.4 TWh in the 11 months through November, as solar curtailment surged 35% to 2.5 TWh; coal power output grew 1.2% through November despite a 3% fall in overall power demand.",
-     "s": 23.91,
-     "e": 42.93
+     "t": "The award was reported by the Payson Roundup in its Dec.",
+     "s": 12.08,
+     "e": 16.83
     },
     {
-     "t": "Analysts say Japan needs to expedite battery connections and streamline grid operations: grid-connected battery capacity stands at 1.69 GW, and contracted applications awaiting connection nearly doubled in the year through September to 44 GW.",
-     "s": 42.93,
-     "e": 59.52
+     "t": "18 community coverage.",
+     "s": 16.83,
+     "e": 18.12
     }
    ]
   }
