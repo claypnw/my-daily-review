@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -99,15 +99,15 @@
     color:#4a2a0e;white-space:nowrap;
   }
 </style>
-</head>
+<link rel="stylesheet" href="./shared/narration.css"></head>
 <body>
-  <a class="menu-back" href="https://my-daily-review.pages.dev/">&larr; Back</a>
-  <a class="mh-help-tab" href="#parts" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
+  <a class="menu-back" href="https://my-daily-review.pages.dev/" data-hearth-exclude="">← Back</a>
+  <a class="mh-help-tab" href="#parts" aria-label="help" data-hearth-exclude=""><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
 
   <h1>Help</h1>
-  <p class="sub">Stuck, or need a hand? The answers stand here.</p>
+  <div data-hearth-player=""></div><p class="sub">Stuck, or need a hand? The answers stand here.</p>
 
-  <div class="indexbox" id="parts">
+  <div class="indexbox" id="parts" data-hearth-exclude="">
     <p><b>The parts of this help:</b></p>
     <p><a href="#road">The Review at a glance</a></p>
     <p><a href="#reading">Reading the Review</a></p>
@@ -120,15 +120,15 @@
     <p><a href="#q-listening-stopped">The player stopped mid-story.</a></p>
   </div>
 
-  <h2 id="road">The Review at a Glance</h2>
+  <section data-hearth-narrate="help-review-help-road" data-hearth-title="The Review at a Glance"><h2 id="road">The Review at a Glance</h2>
   <p>My Daily Review is one page a day: the day's stories, gathered across its subjects, in one place. It is made new each morning, and it stands on the keeper's menu.</p>
   <div class="flowbox"><div class="fname">The Subjects</div><div class="fwhat">The stories stand under their subjects, one subject to a part of the page.</div></div>
-  <div class="flowarrow">&#8595;</div>
+  <div class="flowarrow">↓</div>
   <div class="flowbox"><div class="fname">The Stories</div><div class="fwhat">Each story with its headline, where it came from, and its telling.</div></div>
-  <div class="flowarrow">&#8595;</div>
+  <div class="flowarrow">↓</div>
   <div class="flowbox"><div class="fname">The Player</div><div class="fwhat">The day's stories, read aloud in order, one at a time.</div></div>
 
-  <h2 id="reading">Reading the Review</h2>
+  </section><section data-hearth-narrate="help-review-help-reading" data-hearth-title="Reading the Review"><h2 id="reading">Reading the Review</h2>
   <p>The page opens on today's date. The subjects stand in their order down the page, and each subject's stories stand under it.</p>
   <ul>
     <li>Each story carries its <b>headline</b>, the <b>place it came from</b>, and its telling.</li>
@@ -140,30 +140,49 @@
     <p id="q-reading-empty"><b>A subject stands empty.</b> The subject's note tells you it had no news today. The day simply gave it nothing. The other subjects stand as they are, and tomorrow's page is a new page.</p>
   </div>
 
-  <h2 id="listening">The Story Player</h2>
-  <p>The Review can be heard, not only read.</p>
-  <ul>
+  </section><section id="hearth-narration-daily-review-help" class="hearth-narration-help" data-hearth-narrate="help-review-help-listening" data-hearth-title="Listen to My Daily Review">
+  <h2 id="listening">Listen to My Daily Review</h2>
+  <p>The narrator reads the review already shown on the page, including each news article's title, source, date and summary. It does not open the original linked news website or read that website's full article.</p>
+  <ol>
+    <li>Choose your <strong>Narrator</strong>. A first-time voice may take a moment to load.</li>
+    <li>Select <strong>Listen to this section</strong> beside an article or a report note to hear that item alone.</li>
+    <li>Select <strong>Listen to the whole page</strong> to hear the available articles and notes in their displayed order.</li>
+    <li>Use the player's <strong>Pause</strong>, <strong>Play</strong>, <strong>Start of section or section before</strong>, <strong>Next section</strong> and <strong>Stop</strong> controls as needed.</li>
+  </ol>
+  <p>If a subject has no new stories, the narrator can announce that notice. The voice is generated on your device, not by sending the review to a speech website. If playback fails, reload the secure page and try again.</p>
+  <p>For assistance, report the version number shown at the bottom-right of the page, along with the page name and what happened.</p>
+<div class="stuck"><h3>If you are stuck — Listen to My Daily Review</h3><p id="q-listening-sound"><b>The player is silent.</b> Check your device’s sound and volume, then wait for the new voice to load. Reload the secure page if narration is unavailable.</p><p id="q-listening-stopped"><b>The player stopped mid-story.</b> Use Play to resume if the player is paused, or Listen to this section to restart that story. If the player reports an error, reload the page and try again.</p></div></section><!-- Original legacy listening help retained, now superseded.
+<h2 id="listening">The Story Player</h2>
+ -->
+  <!-- Original legacy listening help retained, now superseded.
+<p>The Review can be heard, not only read.</p>
+ -->
+  <!-- Original legacy listening help retained, now superseded.
+<ul>
     <li>Stories carry a <b>Listen</b> road. Tap it, and the story is read aloud.</li>
     <li>The <b>player</b> stands at the page's head. It names the story you are hearing — <i>Story 1 of 15</i>. It shows its time line: how far in you are, and how long the story runs.</li>
     <li>Left alone, the player goes on to the next story in the page's order when one ends.</li>
     <li>The player's own buttons pause, play, and move you between stories. The story on the screen follows the voice, so you can read along as you hear it.</li>
   </ul>
-  <div class="stuck">
+ -->
+  <!-- Original legacy listening help retained, now superseded.
+<div class="stuck">
     <h3>If you are stuck — The Story Player</h3>
     <p id="q-listening-sound"><b>The player is silent.</b> Check the tablet's own sound first: on, and turned up. Then tap the story's Listen road once more.</p>
     <p id="q-listening-stopped"><b>The player stopped mid-story.</b> Nothing is lost. Tap play on the player, and the story takes up again. Or tap the story's Listen road, and it starts that story fresh.</p>
   </div>
+ -->
 
-  <h2 id="words">Words We Use</h2>
+  <section data-hearth-narrate="help-review-help-words" data-hearth-title="Words We Use"><h2 id="words">Words We Use</h2>
   <ul>
     <li><b>Subject</b> — one of the Review's standing kinds of story. The day's stories stand gathered under theirs.</li>
     <li><b>Story</b> — one piece in the Review: a headline, its source, and its telling.</li>
     <li><b>Player</b> — the part at the page's head that reads the stories aloud, in order.</li>
   </ul>
 
-  <h2 id="host">Still Stuck?</h2>
+  </section><section data-hearth-narrate="help-review-help-host" data-hearth-title="Still Stuck?"><h2 id="host">Still Stuck?</h2>
   <p>The Review is the keeper's own page. For anything this help does not hold, the chat is the road: the <b>Read the rules now</b> door on the keeper's menu opens it. Ask there, and name the story or the subject that stopped you.</p>
 
-  <p class="foot">Mogollon's Hearth — where the Rim touches the sky.</p>
-</body>
+  </section><p class="foot" data-hearth-exclude="">Mogollon's Hearth — where the Rim touches the sky.</p>
+<script type="module" src="./shared/narration.mjs"></script></body>
 </html>
