@@ -94,18 +94,19 @@
     color:#4a2a0e;white-space:nowrap;
   }
 </style>
-</head><body>
-  <a class="mh-help-tab" href="help-dailyreview.html" aria-label="help"><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
+<link rel="stylesheet" href="./shared/narration.css"></head><body>
+  <a class="mh-help-tab" href="help-dailyreview.html" aria-label="help" data-hearth-exclude=""><span class="mh-help-band"><span class="mh-help-onband">help</span></span></a>
 
-<a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html">&larr; Back</a>
+<a class="menu-back" href="https://claypnw.github.io/menu/hearth-menu.html" data-hearth-exclude="">&larr; Back</a>
 <div class="paper">
   <header class="masthead">
     <h1 class="nameplate">My Daily Review</h1>
     <div class="mast-meta"><span id="mast-date"></span><span id="mast-date-2"></span></div>
   </header>
-  <nav class="doors"><a href="https://claypnw.github.io/menu/admin-menu.html">Admin Menu</a><span class="sep">|</span><a href="https://morning-scroll-53x.pages.dev/?from=admin">Morning Scroll</a><span class="sep">|</span><a href="sources.html">Sources</a></nav>
+  <nav class="doors" data-hearth-exclude=""><a href="https://claypnw.github.io/menu/admin-menu.html">Admin Menu</a><span class="sep">|</span><a href="https://morning-scroll-53x.pages.dev/?from=admin">Morning Scroll</a><span class="sep">|</span><a href="sources.html">Sources</a></nav>
   <p class="dateline" id="dateline"></p>
 
+  <!-- Muse MP3 player UI preserved
   <div class="listen whole-player wp-hidden">
     <div class="wp-bar">
     <button class="wp-btn" id="btn-begin" type="button"><span class="sym"><svg viewBox="0 0 48 48" aria-hidden="true" focusable="false"><rect x="5" y="11" width="5" height="26" fill="#fff"/><polygon points="25,11 10,24 25,37" fill="#fff"/><polygon points="41,11 26,24 41,37" fill="#fff"/></svg></span><span class="word">Start of story or story before</span></button>
@@ -121,6 +122,7 @@
     <p class="wp-time" id="time-line">0:00 of 0:00</p>
     <audio id="edition-audio" preload="metadata"></audio>
   </div>
+ -->
 <main id="reader-main"></main>
 </div>
 
@@ -139,7 +141,7 @@ function articleHtml(s) {
   var h = '<article><h3>';
   if (s.num) h += '<span class="wp-storynum">' + s.num + '.</span> ';
   h += '<a href="' + esc(s.url) + '" target="_blank" rel="noopener">' + esc(s.headline) + '</a>';
-  if (s.listen) h += ' <a class="story-listen" href="' + esc(s.listen) + '">▶ Listen</a>';
+// LEGACY:   if (s.listen) h += ' <a class="story-listen" href="' + esc(s.listen) + '">▶ Listen</a>';
   h += '</h3>\n<p class="byline">' + esc(s.source) + ' — ' + esc(s.date) + '</p>\n<ul>';
   (s.bullets || []).forEach(function (b) { h += '<li>' + esc(b) + '</li>'; });
   return h + '</ul></article>';
@@ -213,13 +215,14 @@ fetch(DATA_URL).then(function (resp) {
   document.getElementById('mast-date').textContent = data.date_long;
   document.getElementById('mast-date-2').textContent = data.date_long;
   document.getElementById('dateline').textContent = data.dateline;
-  window.__TRACKS__ = data.tracks || [];
+// LEGACY:   window.__TRACKS__ = data.tracks || [];
   runOps(buildOps(data), document.getElementById('reader-main'), function () {
-    if (data.player && window.__startPlayer) { window.__startPlayer(); }
+// LEGACY:     if (data.player && window.__startPlayer) { window.__startPlayer(); }
   });
 }).catch(showReadError);
 </script>
 
+<!-- Muse window.__startPlayer MP3 implementation preserved
 <script>
 window.__startPlayer = function () {
   var TRACKS = window.__TRACKS__ || [];
@@ -307,7 +310,7 @@ window.__startPlayer = function () {
         var ns = nd.start, ne = ns + nd.node.nodeValue.length;
         if (ne > a && ns < b) segs.push({ nd: nd, from: Math.max(a, ns) - ns, to: Math.min(b, ne) - ns });
       });
-      for (var k = segs.length - 1; k >= 0; k--) {
+      for (var k = segs.length - 1; k >= 0; k&#45;&#45;) {
         var sg = segs[k], node = sg.nd.node;
         node.splitText(sg.to);
         var mid = node.splitText(sg.from);
@@ -423,6 +426,7 @@ window.__startPlayer = function () {
   load(0, false);
 };
 </script>
+ -->
 <script>
 /* The return road (Clay, 2026-12-08): every page remembers the
    menu its reader came from and sends them back to that menu.
@@ -475,4 +479,4 @@ window.__startPlayer = function () {
 })();
 </script>
 
-</body></html>
+<script>(()=>{const root=document.getElementById('reader-main');const apply=()=>{root.querySelectorAll('article').forEach((e,i)=>{const title=e.querySelector('h3');if(!title)return;e.dataset.hearthNarrate='daily-article-'+(i+1);e.dataset.hearthTitle=title.textContent.trim()});root.querySelectorAll('.about,.nonews').forEach((e,i)=>{if(!e.dataset.hearthNarrate){e.dataset.hearthNarrate='daily-note-'+(i+1);e.dataset.hearthTitle=e.matches('.about')?'About this page':'No new stories';}})};new MutationObserver(apply).observe(root,{childList:true,subtree:true});apply()})();</script><script type="module" src="./shared/narration.mjs"></script></body></html>
