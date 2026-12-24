@@ -1,0 +1,266 @@
+{
+ "date_iso": "2026-12-24",
+ "date_long": "Thursday, December 24, 2026",
+ "window": "December 21 – December 24, 2026",
+ "dateline": "Thursday, December 24, 2026 — the day's news on the subjects on Clay's list. Stories are from December 21 to December 24, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Thursday, December 24, 2026, for the four days December 21 – December 24, 2026, with each story carried once across those days.",
+ "sections": [
+  {
+   "name": "New breakthroughs in AI and its uses",
+   "note": "Up to 5 stories. 5 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 21 – December 24, 2026.",
+   "stories": [
+    {
+     "headline": "Portugal puts cyber crisis office on alert as AI-driven attacks surge",
+     "url": "https://www.reuters.com/legal/litigation/portugal-puts-cyber-crisis-office-alert-ai-driven-attacks-surge-2026-12-23/",
+     "source": "Reuters",
+     "date": "December 23, 2026",
+     "bullets": [
+      "Portugal has put its Cyber Crisis Office on alert, citing a sharp rise in AI-driven attacks, the government said.",
+      "The decision followed a December 20 cyberattack on state-owned Caixa Geral de Depositos, Portugal's largest bank, which forced it to temporarily suspend access to its website and app.",
+      "The government said AI tools were markedly accelerating the detection and exploitation of vulnerabilities, faster than defensive response capabilities, and that Alert Mode entails heightened monitoring and closer intelligence sharing."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "AI enters its voice era as OpenAI, Anthropic and Meta vie to win users",
+     "url": "https://aitechnews.digital/story/ai-enters-its-voice-era-as-openai-anthropic-and-meta-vie-to-win-users-ae6e3febd3db/",
+     "source": "CNBC",
+     "date": "December 23, 2026",
+     "bullets": [
+      "OpenAI, Anthropic and Meta have all released products and features in recent weeks that allow users to complete tasks by speaking, CNBC reported on December 23, 2026.",
+      "OpenAI introduced Skydive, an interface that lets users control their computer by talking to it; Anthropic unveiled 'quick write' and voice-mode updates for Claude; and Meta announced a speech-to-speech model called Muse Realtime Voice, while OpenAI also announced GPT-Live-1.2, which it said can listen, speak and see at the same time.",
+      "Less than 10% of enterprise voice interactions were handled autonomously by speech models this year, according to a Gartner report cited by CNBC, but Gartner expects that share to grow to more than 70% by 2030."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
+     "url": "https://www.northcountrypublicradio.org/news/npr/nx-s1-6088076/ai-toys-this-christmas-not-so-fast-santa-experts-say-they-re-a-bad-idea",
+     "source": "NPR",
+     "date": "December 23, 2026",
+     "bullets": [
+      "Fewer American parents will buy interactive AI toys this year: 25% said they had purchased one or were considering one, down from nearly half a year ago, and 69% said they do not plan to buy one this holiday season, according to a Common Sense Media survey reported by NPR.",
+      "Common Sense Media tested five AI chatbot toys and does not recommend any of them; researchers found the toys did not recognize when a child might be talking about self-harm, and California and New York have placed moratoriums on their sale.",
+      "Child development experts told NPR the toys are designed to capture children's attachment as well as attention, creating parasocial relationships with an object rather than a person."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "OpenAI's Sam Altman urgently calls for new federal AI regulation agency, warns models are already smarter than humans",
+     "url": "https://nypost.com/2026/12/23/us-news/openais-sam-altman-calls-for-ai-regulation-warns-models-are-smarter-than-humans/",
+     "source": "New York Post",
+     "date": "December 23, 2026",
+     "bullets": [
+      "OpenAI CEO Sam Altman called on Wednesday, December 23, for a federal agency dedicated to regulating artificial intelligence, warning models are now smarter than people in some important ways.",
+      "The proposed agency would have a dual mandate of shielding Americans from catastrophic AI threats while ensuring widespread access, would inspect leading AI companies, and would set capability limits that companies must meet safety cases to advance beyond.",
+      "Altman said oversight should target only the handful of companies developing the most advanced systems, backed a unified national framework over state-by-state laws, and said OpenAI has already slowed its capability improvement to prioritize safety."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Trump task force memo says it will enforce laws to protect Americans from AI",
+     "url": "https://www.wvlt.tv/2026/12/22/facing-ai-fears-trump-task-force-says-new-memo-it-will-enforce-laws-protect-americans/",
+     "source": "Associated Press",
+     "date": "December 22, 2026",
+     "bullets": [
+      "The Associated Press obtained the White House Super Intelligence Force's 19-page legal memorandum before its public release; it lays out federal laws that already exist and can be enforced against AI dangers, published December 22, 2026.",
+      "The memo addresses four broad risks: harms to children and families, fraud and financial crime, cyberattacks and threats to critical infrastructure, and threats to national security and America's technology leadership.",
+      "It describes 12 Justice Department measures including identity-theft and wire-fraud authorities, Treasury coordination with 4,600 U.S. financial institutions, and FTC power to act on false or unsubstantiated claims about AI performance or safety."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on the economy",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 21 – December 24, 2026.",
+   "stories": [
+    {
+     "headline": "Nvidia's $70 billion investment spree in 2026 deepens AI companies' reliance on chipmaker",
+     "url": "https://huelv.com/newsroom/114468-nvidia-s-70-billion-investment-spree-in-2026-deepens-ai-companies-reliance-on",
+     "source": "CNBC",
+     "date": "December 23, 2026",
+     "bullets": [
+      "Nvidia has invested at least $70 billion in 2026, primarily into companies involved in the AI boom, and has been involved in 148 funding rounds in 2026, up from 97 in 2025, according to Dealroom data cited by CNBC on December 23, 2026.",
+      "In the first nine months of its 2027 financial year Nvidia made $58 billion in purchases of equity securities, according to a December 9 filing, up from just under $5 billion in the same period a year earlier.",
+      "Analysts told CNBC that volatility in the AI trade could prompt Nvidia to pull back from financing in 2027, and that most of Nvidia's investments return to the company as orders for its systems."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 21 – December 24, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Carnivore",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 21 – December 24, 2026.",
+   "stories": [
+    {
+     "headline": "Whole Body Aches in Week One of Carnivore: How Long?",
+     "url": "https://carnivoreweekly.com/blog/2026-12-23-whole-body-aches-first-week-carnivore.html",
+     "source": "Carnivore Weekly",
+     "date": "December 23, 2026",
+     "bullets": [
+      "Whole body aches after cutting carbs usually show up around day 3 and fade by day 10 to 14, Carnivore Weekly says, and are often easier when salt, fluids and food go up.",
+      "When insulin falls the kidneys let go of more sodium, and water, potassium and magnesium follow, while muscles learn to run on fat instead of sugar — a combination that can leave muscles tight, sore and crampy, peaking days 3 to 10.",
+      "Most people on carnivore land around 3 to 5 g of sodium a day; eat enough ground beef and eggs (about 0.8 to 1.0 g protein per pound of goal weight), and aches still hard at three weeks are a sign to check with a doctor."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Keto",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 21 – December 24, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Payson, AZ",
+   "note": "Up to 5 stories. 3 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 21 – December 24, 2026.",
+   "stories": [
+    {
+     "headline": "An angelic choir – and a flood of memories",
+     "url": "https://mountainbearhomes.com/news/an-angelic-choir-and-a-flood-of-memories/",
+     "source": "Payson Roundup",
+     "date": "December 21, 2026",
+     "bullets": [
+      "The writer sat in the back row of the Payson Choral Society's Christmas concert for its final performance, tucked out of sight.",
+      "The story was reported by the Payson Roundup in its December 21 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Food assistance for poor families plummets",
+     "url": "https://mountainbearhomes.com/news/food-assistance-for-poor-families-plummets/",
+     "source": "Payson Roundup",
+     "date": "December 21, 2026",
+     "bullets": [
+      "The plunge in state and federal food programs for the poor has turned into a cliffhanger, with efforts to delay additional impending cuts buried in a year-end farm bill.",
+      "The story was reported by the Payson Roundup in its December 21 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Tourist traffic on Phoenix Street renews resident concerns",
+     "url": "https://mountainbearhomes.com/news/tourist-traffic-on-phoenix-street-renews-resident-concerns/",
+     "source": "Payson Roundup",
+     "date": "December 21, 2026",
+     "bullets": [
+      "With hundreds of thousands of dollars already invested and more infrastructure on the way, trail-building efforts in Rim Country are picking up speed.",
+      "The story was reported by the Payson Roundup in its December 21 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Solar",
+   "note": "Up to 5 stories, with subsections Panels and Battery. 4 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 21 – December 24, 2026.",
+   "stories": [
+    {
+     "headline": "Vietnam warns of power shortages in 2027 as demand surges",
+     "url": "https://www.reuters.com/business/energy/vietnam-warns-power-shortages-2027-demand-surges-2026-12-24/",
+     "source": "Reuters",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Vietnam faces potential electricity shortages in peak summer 2027, with a capacity shortfall of up to 4.7 gigawatts in August, the Ministry of Industry and Trade said, Reuters reported.",
+      "Demand is forecast to rise 11% to nearly 15% next year, while hydropower reservoir inflows could fall 25% to 40% below planned levels; risk concentrates in evening peaks from May to August.",
+      "To address the risks, authorities plan to accelerate generation and transmission projects, expand rooftop solar, deploy battery storage and increase imports; state utility EVN plans an additional 1.75 GW of rooftop solar in northern Vietnam next year."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": [
+    {
+     "name": "Panels",
+     "note": "Up to 5 stories. 2 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 21 – December 24, 2026.",
+     "stories": [
+      {
+       "headline": "Lincolnshire solar farm given planning permission by government",
+       "url": "https://now.solar/2026/12/23/lincolnshire-solar-farm-given-planning-permission-by-government-bbc/",
+       "source": "BBC News",
+       "date": "December 22, 2026",
+       "bullets": [
+        "A solar farm covering 3,000 acres in Lincolnshire has been approved by the government, BBC News reported.",
+        "The Fosse Green Energy site south of Lincoln includes battery storage and cables to a new proposed substation at Navenby and would produce electricity for more than 110,000 homes, its developer said.",
+        "The development was planned to last 60 years, with construction potentially starting in 2031 and energy generation beginning in 2033; it drew opposition from some residents, the parish council and Lincolnshire County Council."
+       ],
+       "listen": null,
+       "num": null
+      },
+      {
+       "headline": "Government to quash approval of large solar farm",
+       "url": "https://www.newskenya.net/news/15100554-government-to-quash-approval-of-large-solar-farm",
+       "source": "BBC News",
+       "date": "December 23, 2026",
+       "bullets": [
+        "The government will seek to quash its decision to approve one of the largest solar farms in the UK, BBC News reported on December 23.",
+        "Green Hill Solar Farm would cover about 2,965 acres (1,200 hectares) south and west of Wellingborough, north of Northampton and northeast of Warrington, and was approved by the Department for Energy Security and Net Zero in October.",
+        "North Northamptonshire Council issued judicial review proceedings; its leader Martin Griffiths said the decision to concede was a significant development, and Energy Secretary Miatta Fahnbulleh had identified an issue with the original decision-making process, according to the council."
+       ],
+       "listen": null,
+       "num": null
+      }
+     ]
+    },
+    {
+     "name": "Battery",
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 21 – December 24, 2026.",
+     "stories": [
+      {
+       "headline": "US Energy Department proposes rule to restrict foreign equipment on power grid",
+       "url": "https://www.reuters.com/legal/litigation/us-energy-department-proposes-rule-restrict-foreign-equipment-power-grid-2026-12-23/",
+       "source": "Reuters",
+       "date": "December 23, 2026",
+       "bullets": [
+        "The US Department of Energy proposed a rule that would allow it to block purchases and installations of foreign-made power grid equipment deemed a national security risk, Reuters reported on December 23.",
+        "The 105-page proposal sets a review process for transactions involving foreign-made equipment including transformers, generators, batteries, inverters and grid-control software that could expose the system to sabotage, cyberattacks or supply disruptions.",
+        "The rule could affect equipment from China but does not single out China or impose blanket country-of-origin restrictions; it would apply to transactions initiated after August 26, 2026, with publication scheduled December 29 and a 60-day comment period."
+       ],
+       "listen": null,
+       "num": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tracks": [],
+ "player": false
+}
