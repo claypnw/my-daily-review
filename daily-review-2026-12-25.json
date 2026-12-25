@@ -1,0 +1,343 @@
+{
+ "date_iso": "2026-12-25",
+ "date_long": "Friday, December 25, 2026",
+ "window": "December 22 – December 25, 2026",
+ "dateline": "Friday, December 25, 2026 — the day's news on the subjects on Clay's list. Stories are from December 22 to December 25, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Friday, December 25, 2026, for the four days December 22 – December 25, 2026, with each story carried once across those days.",
+ "sections": [
+  {
+   "name": "New breakthroughs in AI and its uses",
+   "note": "Up to 5 stories. 5 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 22 – December 25, 2026.",
+   "stories": [
+    {
+     "headline": "AI claims another Millennium Prize Problem – the third this year",
+     "url": "https://news-barge.destructuring-bind.org/articles/2026/12/22/new-scientist--article-2606029-ai-claims-another-millennium-prize-problem-the-third-this-year/",
+     "source": "New Scientist",
+     "date": "December 22, 2026",
+     "bullets": [
+      "OpenAI researchers claim to have proved the Birch and Swinnerton-Dyer conjecture, one of the Millennium Prize Problems carrying a $1 million reward, and the third such problem claimed by AI since September.",
+      "The proof is nearly 900 pages long, was verified in the proof-checking software Lean, and builds on a technique called arithmetic tensor geometry that emerged in OpenAI's work earlier this year.",
+      "The Clay Mathematics Institute has not yet labelled the problem solved, and mathematicians quoted say the AI write-up is dense and hard to follow and was produced with an internal model not available to other researchers."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Anthropic turns cryptography on its head with more than 200 new results",
+     "url": "https://www.scientificamerican.com/article/anthropic-turns-cryptography-on-its-head-with-more-than-200-new-results/",
+     "source": "Scientific American",
+     "date": "December 23, 2026",
+     "bullets": [
+      "Anthropic released 222 AI-generated manuscripts spanning cryptography and theoretical computer science, all credited only to its Claude model, with many said to improve on the state of the art.",
+      "Around 60 of the results concern public-key cryptography, the kind behind online banking and encrypted messaging, and Anthropic claims new constructions of indistinguishability obfuscation that reduce the assumptions needed from four to one well-understood problem.",
+      "Scientific American notes the results are largely theoretical and unpolished, and that the practical effect of the findings on existing encryption schemes is limited."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Santa's new helpers: Robots, AI and autonomous trucks",
+     "url": "https://aitechnews.digital/story/santa-s-new-helpers-robots-ai-and-autonomous-trucks-1e6a6e920c77/",
+     "source": "Axios",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Shippers like FedEx and DHL are deploying more robots, AI and self-driving trucks than ever to get through the holiday crunch, and DHL said it temporarily expanded its robotic fleet by 43% in North America for the holiday rush.",
+      "FedEx uses robots from Dexterity, which combine vision and depth perception to load packages into trailers, and self-driving trucks with Aurora on routes from Dallas to Houston and a 600-mile lane between Fort Worth and El Paso.",
+      "FedEx is also using AI tools to predict when machinery will run into issues, and estimates it has avoided 44,000 hours of potential downtime since the program began in 2022."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Just 5 minutes with AI changed nearly 1 in 3 people's minds",
+     "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+     "source": "ScienceDaily",
+     "date": "December 24, 2026",
+     "bullets": [
+      "A five-minute conversation with an AI chatbot convinced 29% of participants in a study to abandon a false belief.",
+      "Researchers recruited 1,730 American citizens for an online experiment; everyone was in fact talking to a chatbot powered by OpenAI's GPT-4o, instructed to persuade them.",
+      "The chatbot was most persuasive when participants believed they were speaking with a human expert, which the researchers say highlights both a possible tool against political misinformation and a limit set by how little credibility people give AI itself."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Singapore healthcare group targeted in suspected AI hack, over 1 million residents' data potentially breached",
+     "url": "https://www.reuters.com/legal/litigation/singapore-healthcare-group-targeted-suspected-ai-hack-over-1-million-residents-2026-12-24/",
+     "source": "Reuters",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Singapore public healthcare group NHG Health was the target of a suspected cyberattack perpetrated using AI tools, in a joint press release with national health tech agency Synapxe.",
+      "Synapxe said the names, contact details, National Registration Identity Card numbers, age, and administrative codes for chronic diseases belonging to 1.1 million people may have been accessed without authorisation; the unauthorised access occurred on three occasions from August to September and was detected on December 22.",
+      "Health minister Ong Ye Kung said there was no evidence the data had been tampered with, corrupted, downloaded or exfiltrated, and that no ransom demands had been received."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on the economy",
+   "note": "Up to 5 stories. 5 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 22 – December 25, 2026.",
+   "stories": [
+    {
+     "headline": "HIGHLIGHTS-Reuters interview with ECB policymaker Stournaras",
+     "url": "https://www.reuters.com/business/finance/highlights-reuters-interview-with-ecb-policymaker-stournaras-2026-12-24/",
+     "source": "Reuters",
+     "date": "December 24, 2026",
+     "bullets": [
+      "ECB policymaker Yannis Stournaras told Reuters that the resilience of the world economy is mostly due to very high investment everywhere in AI, which has to a large extent counterbalanced the negative impact of energy prices, even before productivity gains arrive.",
+      "He said AI investment is partly financed by the bond market, contributing to rising interest rates, and that AI investment competes with governments to finance their budget deficits.",
+      "He said economists' estimates of AI's later productivity effect range from 0.5 percentage point a year to 15 percentage points a year, and that the ECB takes a modest view, much closer to 0.5%."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year",
+     "url": "https://www.reuters.com/business/wall-st-week-ahead-investors-eye-fed-minutes-close-out-volatile-us-stocks-year-2026-12-24/",
+     "source": "Reuters",
+     "date": "December 24, 2026",
+     "bullets": [
+      "After a steep slide for much of the fourth quarter driven by worries about the AI trade, the S&P 500 rebounded 7% over the past week, although it remained more than 5% below its October 6 all-time high and was on pace for a nearly 8% gain for 2026.",
+      "Reuters reports the latest pressure on stocks stems from investor worries about the sustainability of massive AI data-center spending that is central to both US profit and economic growth.",
+      "Investors will scrutinize minutes from the Federal Reserve's December 8-9 meeting, when the central bank raised rates and suggested more hikes in 2027; markets are pricing in at least two more quarter-point hikes in 2027, according to LSEG data."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "AI changed work in 2026 – just not how most predicted",
+     "url": "https://api.ai-karthik.com/news/109761",
+     "source": "The Guardian",
+     "date": "December 22, 2026",
+     "bullets": [
+      "More than a year after tech executives predicted AI would wipe out half of white-collar jobs, the Guardian's Reworked review finds the 'jobpocalypse' has yet to arrive: rather than eliminating millions of jobs, AI changed existing work in 2026, including how software developers code and how companies are structured.",
+      "Harvard economist Jason Furman said AI improved unbelievably fast but its impact on the economy was much, much slower, with organisations still struggling with integration — an unbelievable force going up against incredibly strong friction.",
+      "Boston Consulting Group's Julie Bedard said companies are getting more targeted in how they use AI, concentrating on three to five major workflows where they can measure its effectiveness."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "AI is speeding up work. But is it making jobs better?",
+     "url": "https://www.nprillinois.org/2026-12-24/ai-is-speeding-up-work-but-is-it-making-jobs-better",
+     "source": "NPR",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Workers in different occupations know artificial intelligence is changing how they work, NPR reports.",
+      "Many workers say the technology is speeding up work, but whether that makes their jobs better remains to be seen.",
+      "The report is by NPR's Andrea Hsu, published December 24, 2026 (originally published on WBUR.org and carried by NPR Illinois)."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "AI boom looks like a bubble: Former SEC chair Gary Gensler",
+     "url": "https://videonewslive.com/videos/1059931939-ai-boom-looks-like-a-bubble-former-sec-chair-gary-gensler",
+     "source": "CNBC",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Former SEC Chair Gary Gensler told CNBC's Squawk Box that the AI boom is a bubble and will retrench, predicting the capital-expenditure boom will crest by the end of 2027 or into 2028 — within the next 12 to 24 months — and that stock markets usually crest before the spending does.",
+      "Gensler estimated the AI ecosystem, including data centers, model developers and chipmakers, would need about $3 trillion in annual revenue by 2030 to support current investments, and flagged the industry's growing reliance on borrowing.",
+      "He also said AI safety risks are real rather than a hoax, and predicted fragility and breakdowns in 2027, including internet sites being down for longer than a few hours."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 22 – December 25, 2026.",
+   "stories": [
+    {
+     "headline": "Is another data center going up near Mesa Gateway Airport?",
+     "url": "https://www.azcentral.com/story/money/real-estate/2026/12/24/amazon-data-centers-southeast-mesa/93285674007/",
+     "source": "The Arizona Republic",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Amazon is building a new data center complex just east of Mesa Gateway Airport in Mesa, across State Route 24 from the Melody at Avalon Crossing single family home development, The Arizona Republic reported.",
+      "The twin data center buildings on the roughly 72-acre site will be around 230,000 square feet each, with its own electrical substation and sound barriers to shave roughly 10 decibels off the facility's exhaust fans, according to documents submitted to the City of Mesa.",
+      "The exact amount of energy use is unknown, but a March 2025 study estimated just one of the buildings could use roughly 641 million kilowatt-hours of electricity annually, roughly equivalent to 50,000 Arizona homes; the exact completion date is unknown and Amazon did not respond to a request for comment."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Carnivore",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 22 – December 25, 2026.",
+   "stories": [
+    {
+     "headline": "How Many Eggs a Day on Carnivore After 50?",
+     "url": "https://carnivoreweekly.com/blog/2026-12-24-how-many-eggs-a-day-carnivore-after-50.html",
+     "source": "Carnivore Weekly",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Most women over 50 on carnivore do well with 3 to 8 eggs a day, eaten alongside meat, rather than as a whole protein plan on their own.",
+      "A large egg has about 6 g of protein, so meeting a 112 to 140 g daily protein target from eggs alone would take about 19 to 23 eggs; meals are aimed at about 30 to 40 g of protein.",
+      "Sample egg-plus-meat days built for a 140 lb goal total about 105 to 118 g of protein with 4 to 6 eggs, with meat carrying the load."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Keto",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 22 – December 25, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Payson, AZ",
+   "note": "Up to 5 stories. 5 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 22 – December 25, 2026.",
+   "stories": [
+    {
+     "headline": "Gila County supervisors direct staff on college-adjacent property",
+     "url": "https://mountainbearhomes.com/news/",
+     "source": "Payson Roundup",
+     "date": "December 25, 2026",
+     "bullets": [
+      "Gila County supervisors have directed staff to proceed with plans discussed behind closed doors concerning county-owned property next to Gila Community College in Payson.",
+      "The story was reported by the Payson Roundup in its December 25, 2026 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Hero kids shop with Gila County cops",
+     "url": "https://mountainbearhomes.com/news/",
+     "source": "Payson Roundup",
+     "date": "December 25, 2026",
+     "bullets": [
+      "The holidays bring out the heroes among us, the Payson Roundup reported in its story on hero kids shopping with Gila County cops.",
+      "The story was reported by the Payson Roundup in its December 25, 2026 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Regional leaders join Walmart associates for reopening celebration",
+     "url": "https://mountainbearhomes.com/news/",
+     "source": "Payson Roundup",
+     "date": "December 25, 2026",
+     "bullets": [
+      "Walmart unwrapped its recent renovations at a ribbon-cutting ceremony last week, with six days left 'til Christmas, joined by regional leaders and associates.",
+      "The story was reported by the Payson Roundup in its December 25, 2026 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Payson Council tilts the windmill of Taylor Pool",
+     "url": "https://mountainbearhomes.com/news/",
+     "source": "Payson Roundup",
+     "date": "December 24, 2026",
+     "bullets": [
+      "The quest to restore a public pool for Payson families is starting to sound a little like another tilt at the windmill by Don Quixote, the Payson Roundup reported.",
+      "The story was reported by the Payson Roundup in its December 24, 2026 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Rim Ringers take Christmas to a whole new level",
+     "url": "https://mountainbearhomes.com/news/",
+     "source": "Payson Roundup",
+     "date": "December 24, 2026",
+     "bullets": [
+      "The extraordinary debut of the Rim Ringers Handbell Choir was almost 400 years in the making – and worth the wait, the Payson Roundup reported.",
+      "The story was reported by the Payson Roundup in its December 24, 2026 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Solar",
+   "note": "Up to 5 stories, with subsections Panels and Battery. 3 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 22 – December 25, 2026.",
+   "stories": [
+    {
+     "headline": "Ares to acquire XPLR Infrastructure's public units for about $1 billion",
+     "url": "https://www.reuters.com/legal/transactional/ares-acquire-xplr-infrastructures-public-units-about-1-billion-2026-12-24/",
+     "source": "Reuters",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Ares Management affiliates would buy XPLR Infrastructure's publicly traded units for about $1.04 billion in cash, at $11 per share, about double the previous closing price of $5.51.",
+      "The deal gives an Ares fund a majority stake in nearly 100 contracted U.S. renewable energy assets, comprising about 10 gigawatts of wind, solar and battery storage capacity across 28 states.",
+      "The Ares fund is expected to own about 70% of XPLR's operating partnership on completion, with a NextEra Energy subsidiary retaining 30%; the transaction is expected to close in the second quarter of 2027."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": [
+    {
+     "name": "Panels",
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 22 – December 25, 2026.",
+     "stories": [
+      {
+       "headline": "Why New York's governor vetoed the state's plug-in solar bill",
+       "url": "https://www.latimes.com/environment/story/2026-12-23/why-new-yorks-governor-vetoed-states-plug-in-solar-bill",
+       "source": "Los Angeles Times",
+       "date": "December 23, 2026",
+       "bullets": [
+        "New York Gov. Kathy Hochul became the first U.S. governor to veto plug-in solar legislation, citing fire and building safety experts' concerns that buildings with older wiring can behave unpredictably when subject to these devices' power injections.",
+        "The portable systems, also called balcony solar, cost from $300 to around $2,000, plug into ordinary wall outlets and can generate enough electricity to power a refrigerator, electronics and lights.",
+        "The New York bill mirrored legislation that 10 other governors have signed; plug-in solar advocates vowed to reintroduce the bill in 2027."
+       ],
+       "listen": null,
+       "num": null
+      }
+     ]
+    },
+    {
+     "name": "Battery",
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 22 – December 25, 2026.",
+     "stories": [
+      {
+       "headline": "Batteries will soon be providing much of the power you use at home",
+       "url": "https://r1b.it/post/517952",
+       "source": "New Scientist",
+       "date": "December 23, 2026",
+       "bullets": [
+        "Vast amounts of battery storage are helping to balance power grids and store surplus renewable energy for use later, and global capacity is set to grow 10-fold in the next decade.",
+        "The Thorpe Marsh Green Energy Hub in Yorkshire, due online in 2027, is preparing to install up to 500 shipping containers of lithium-ion batteries and should store up to 3.1 gigawatt-hours, enough for 450,000 homes for a day.",
+        "The UK added 3 GW of battery storage in 2026 and is expected to add 5.4 GW next year, bringing the total to almost 17 GW; two drivers are more wind and solar that needs smoothing out and battery packs costing less than a quarter of what they did ten years ago."
+       ],
+       "listen": null,
+       "num": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tracks": [],
+ "player": false
+}
