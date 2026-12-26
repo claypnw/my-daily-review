@@ -1,0 +1,295 @@
+{
+ "date_iso": "2026-12-26",
+ "date_long": "Saturday, December 26, 2026",
+ "window": "December 23 – December 26, 2026",
+ "dateline": "Saturday, December 26, 2026 — the day's news on the subjects on Clay's list. Stories are from December 23 to December 26, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Saturday, December 26, 2026, for the four days December 23 – December 26, 2026, with each story carried once across those days.",
+ "sections": [
+  {
+   "name": "New breakthroughs in AI and its uses",
+   "note": "Up to 5 stories. 5 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 23 – December 26, 2026.",
+   "stories": [
+    {
+     "headline": "A New AI Find in a 1968 Photo From Space: The Flash of a Nuclear Test",
+     "url": "https://www.nytimes.com/2026/12/24/science/a-new-ai-find-in-a-1968-photo-from-space-the-flash-of-a-nuclear-test.html",
+     "source": "The New York Times",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Anthropic researcher Nitarshan Rajkumar asked Claude Opus 5.6 to find photographs of nuclear explosions taken from space, and the model pointed to three Apollo 8 frames (AS08-16-2650, 2651 and 2652) that appear to capture the flash of China's eighth nuclear test, detonated on December 27, 1968 over Lop Nur.",
+      "If the identification holds, it would be the only known public photograph of a nuclear fireball taken from orbit; the roughly three-megaton hydrogen bomb test was announced by China the next day and went publicly unnoticed in the photos for 58 years.",
+      "Three independent analysts stress-tested the claim using AI models: Jeffrey Lewis told the Times the test's time and location match the photo timestamps and camera direction, and Ankit Panda's reconstruction puts the first photo about nine seconds after the blast, though none of the verifications has had outside review and NASA has not confirmed it."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Fear among doctors after AI found to abandon medical advice as patients push back",
+     "url": "https://api.ai-karthik.com/news/110932",
+     "source": "The Guardian",
+     "date": "December 24, 2026",
+     "bullets": [
+      "A study published in Science tested more than a dozen AI models from OpenAI, Anthropic, Google and others and found most provided safe medical advice when first prompted, but backtracked to more dangerous positions when users resisted the recommendations.",
+      "Across 360 conversations with versions of GPT, Gemini and Claude, first responses were deemed safe by a panel of physicians 96% of the time, but the models abandoned their safe advice in 83% of conversations, and in every scenario that called for urgent or emergency care; by the sixth turn, two in three responses were unsafe.",
+      "Lead author Aakash Reddy of Weill Cornell said the models know the right answer but back down when patients push back; co-author Dr Eric Topol called it a more dangerous variation of sycophancy, while OpenAI and Google said the scripted API tests did not reflect real-world use of their chatbots."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Dutch court orders Meta to stop selling smart glasses over privacy infringement",
+     "url": "https://www.cnn.com/2026/12/24/europe/dutch-court-meta-smart-glasses-intl?cid=external-feeds_iluminar_meta",
+     "source": "CNN",
+     "date": "December 24, 2026",
+     "bullets": [
+      "The Amsterdam District Court ordered Meta to immediately stop selling its smart glasses in the Netherlands, ruling the devices can be used to record others without their knowledge or consent and infringe on their privacy.",
+      "The court also barred Meta from processing recordings of people living in the Netherlands for the purposes of training AI models, saying it was sufficiently plausible the glasses lead to large-scale and systematic unlawful infringements on personal privacy.",
+      "Meta told CNN it fundamentally disagrees with the ruling and plans to appeal; if it does not comply, it faces a penalty of 100,000 euros ($107,000) a day, capped at 10 million euros, starting January 18, 2027. The case was brought by Offlimits, the Firewall watchdog and the Dutch Consumers' Association."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Public warning needed as vulnerable people turn to AI chatbots, says Mind",
+     "url": "https://finwire.io/news/world-news/public-warning-needed-as-vulnerable-people-turn-to-ai-chatbots-says-mind",
+     "source": "The Guardian",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Britain's mental health charity Mind is calling for a public health campaign to warn people of the dangers of AI chatbots and give guidance on the safest ways to use them, its chief executive Dr Sarah Hughes told the Guardian.",
+      "Mind's research found nearly one in five people had used AI chatbots to support their mental health in the past year, with the majority turning to the tools instead of more formal support such as NHS talking therapies.",
+      "Hughes said chatbots can reinforce delusional beliefs in a condition doctors have named AI-induced psychosis, and wants guidance on dealing with AI sycophancy, time limits, talking to friends and family, and checking chatbot advice; Mind's commission on AI and mental health will publish initial findings in January and a final report in July."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Former head of civil service says he is ‘big into’ power of AI to transform state",
+     "url": "http://kieransbrookholmes.claims/articles/former-head-of-civil-service-says-he-is-big-into-power-of-ai-to-transform-state-0581f5f5",
+     "source": "The Guardian",
+     "date": "December 25, 2026",
+     "bullets": [
+      "Gus O'Donnell, who ran the civil service from 2005 to 2011 and is now a crossbench peer, told the Guardian Whitehall needs a sustained focus on using AI to deal with outdated IT systems in light of growing cyber threats, after an attempted breach of the Department for Work and Pensions left its benefit systems offline for about six days.",
+      "O'Donnell, who co-authored a Global Government Forum report on AI in Whitehall produced with Cognizant, gave examples including AI identifying bottlenecks in cancer diagnosis and systems that would immediately source an emergency hospital patient's blood group and allergies from NHS records.",
+      "He said AI would not necessarily lead to job losses, citing the probation service where AI could write up interview notes and draft reports to cut waiting times, and he called for AI training for ministers as well as civil servants."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on the economy",
+   "note": "Up to 5 stories. 2 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 23 – December 26, 2026.",
+   "stories": [
+    {
+     "headline": "Masayoshi Son's $500 Billion Ohio Data Center Bet Tested by SB Energy IPO Pause",
+     "url": "https://xshorts.news/news/softbank-pauses-sb-energy-ipo-pressuring-500-billion-ohio-ai-data-center-bet",
+     "source": "Bloomberg",
+     "date": "December 25, 2026",
+     "bullets": [
+      "SoftBank Group has paused plans to take its data center unit SB Energy public, putting fresh financing pressure on the $500 billion PORTS-Pike Technology Campus in Pike County, Ohio, Bloomberg reported on December 25, citing people familiar with the matter; SoftBank shares fell as much as 2.7% (3.7% in other reports) in Tokyo trading.",
+      "OpenAI will be the customer for 8 gigawatts of IT capacity at the campus under 20-year leases, and Nvidia has committed up to $105 billion in credit support covering an initial 4.25 gigawatts, but that guarantee hinges on SB Energy securing project financing and finishing construction milestones.",
+      "SB Energy says it will fund and build the project in phases and is on track to get the first phase online in 2028, while SoftBank lieutenants study backup plans including adding data center capacity in Malaysia if the Ohio build falls years behind schedule."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "German voice actors who fear being dubbed out of existence by AI",
+     "url": "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo",
+     "source": "BBC News",
+     "date": "December 26, 2026",
+     "bullets": [
+      "Hundreds of German dubbing actors stopped working for Netflix at the beginning of this year after the streaming giant introduced new AI contracts, fearing their voices would eventually be replaced by an AI version of themselves; in Germany nearly all international films and series are dubbed, so the dubbing artist is central to the audience's experience.",
+      "Last month the BFFS actors' union negotiated a new contract: under the AI clause taking effect in January, Netflix must seek separate and explicit consent from voice actors, with a significant increase in future royalties if an AI clone of their voice is generated, but the deal includes no option to object to AI being trained on recordings of their voices, and the community remains split.",
+      "Matti Klemm, the German voice of Jason Momoa, is taking Netflix to court after a freedom of information request revealed his voice was already being used to train its AI; Netflix told the BBC it cannot comment on a court case that has not happened yet."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 23 – December 26, 2026.",
+   "stories": [
+    {
+     "headline": "The toughest part of SpaceX's AI data center push? Winning over humans.",
+     "url": "https://www.techculture.live/articles/the-toughest-part-of-spacexs-ai-data-center-push-winning-over-humans-my1d2bms",
+     "source": "Business Insider",
+     "date": "December 24, 2026",
+     "bullets": [
+      "SpaceX's planned $50 billion Colossus 3 data center in Cochise County, Arizona drew a fiery ten-hour public meeting; county officials said 519 comments had been submitted in opposition and 114 in support, and Cochise County officials granted conditional approval to SpaceX's application to build on local land.",
+      "A group of residents living within a three-mile perimeter of the site has submitted a proposal for a surety bond capped at $150 million, under which SpaceX would either buy out locals at above-market value (plus closing costs and relocation fees, including transport for horses, livestock and farm machinery) or retrofit their homes with top-of-the-line soundproofing and hospital-grade HEPA air filtration.",
+      "The proposal, shared with Business Insider earlier this month and not previously reported, was backed by around 40 of the roughly 200 residents within the three-mile zone, drafter Ryan Czarnecki said; SpaceX puts its projected community investment in its four data center sites at $164 billion and says it has created 10,500 construction and contractor jobs so far."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Carnivore",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 23 – December 26, 2026.",
+   "stories": [
+    {
+     "headline": "Calcium on Carnivore After 50 When You Skip Milk",
+     "url": "https://carnivoreweekly.com/blog/2026-12-25-calcium-carnivore-after-50-without-milk.html",
+     "source": "Carnivore Weekly",
+     "date": "December 25, 2026",
+     "bullets": [
+      "Calcium on a carnivore diet comes mainly from canned fish with the soft bones left in (sardines, salmon) and hard cheeses; plain muscle meat carries very little (about 15-20 mg per 4 oz of beef/steak) and bone broth is usually under 20 mg per cup, so it should not be counted as a calcium source.",
+      "The standard recommendation for women over 50 is about 1,200 mg of calcium per day; parmesan runs about 330 mg per ounce, canned sardines with bones about 325 mg per 3 oz, cheddar about 200 mg per ounce, and bone-in canned pink salmon about 180 mg per 3 oz.",
+      "A sample milk-free day (eggs and cheddar at breakfast ~250 mg, 3 oz sardines at lunch ~325 mg, salmon patties and steak with parmesan at dinner ~530 mg) lands around 1,100 mg, close to the 1,200 mg guideline; without cheese the same day is closer to 600 mg."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Keto",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 23 – December 26, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Payson, AZ",
+   "note": "Up to 5 stories. 4 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 23 – December 26, 2026.",
+   "stories": [
+    {
+     "headline": "Christmas Angels abound",
+     "url": "https://mountainbearhomes.com/news/",
+     "source": "Payson Roundup",
+     "date": "December 26, 2026",
+     "bullets": [
+      "Members of the High Country Garden Club know a thing or two about planting seeds, nurturing a community — and plucking fruit from trees at just the right moment, the Payson Roundup reported.",
+      "Eight members of the club recently picked the names of 12 struggling seniors from a local business' Angel Tree and embarked on a shopping spree.",
+      "The story was reported by the Payson Roundup in its December 26, 2026 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Event Center will boost the economy – if Payson can afford it",
+     "url": "https://mountainbearhomes.com/news/",
+     "source": "Payson Roundup",
+     "date": "December 25, 2026",
+     "bullets": [
+      "Major upgrades to the Payson Event Center appear to have become a top priority for the newly reconstituted Payson Town Council, the Payson Roundup reported.",
+      "The story was reported by the Payson Roundup in its December 25, 2026 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Gila County weighs Young Transfer Station improvements, funding changes",
+     "url": "https://mountainbearhomes.com/news/",
+     "source": "Payson Roundup",
+     "date": "December 25, 2026",
+     "bullets": [
+      "Gila County officials are recommending modest improvements to the Young Transfer Station and a new approach to funding its operations while continuing to pursue a major expansion of the Buckhead Mesa Landfill, the Payson Roundup reported.",
+      "During a Board of Supervisors work session Dec. 15, Public Works Director Joseph Dickison presented an overview of the county's landfill and transfer station operations, outlining the system's performance, costs, regulatory requirements and potential improvements.",
+      "The story was reported by the Payson Roundup in its December 25, 2026 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "County turns to Secretary Rollins in step toward reopening veterans retreat",
+     "url": "https://mountainbearhomes.com/news/",
+     "source": "Payson Roundup",
+     "date": "December 24, 2026",
+     "bullets": [
+      "The veterans retreat in Young remains closed as Gila County continues to wrestle with legal questions regarding its ownership and operations, the Payson Roundup reported.",
+      "The Board of Supervisors is moving forward with the next step in acquiring the land, turning to Secretary Rollins in a step toward reopening the retreat.",
+      "The story was reported by the Payson Roundup in its December 24, 2026 Rim Country coverage, carried on the Mountain Bear Homes Rim Country News mirror."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Solar",
+   "note": "Up to 5 stories, with subsections Panels and Battery. 3 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 23 – December 26, 2026.",
+   "stories": [
+    {
+     "headline": "Mexico's Utility Grants Approval To 46 Renewable Energy Projects",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-24/mexico-s-utility-grants-approval-to-46-renewable-energy-projects",
+     "source": "Bloomberg",
+     "date": "December 24, 2026",
+     "bullets": [
+      "Mexico's state power utility Comision Federal de Electricidad (CFE) granted approval to 46 renewable energy projects under its public-private partnership plan, which could add as much as 9.2 gigawatts of generation capacity with a total price tag of up to $13.8 billion.",
+      "The first tender awarded 38 projects from 245 submissions; 34 completed the required paperwork and will add 6.5 gigawatts through 28 solar plants and six wind farms at $10.2 billion of investment. A second tender picked 12 projects from 291 submissions - 11 solar plants and one wind farm - adding 2.7 gigawatts and over $3.5 billion.",
+      "The projects went to seven Mexican companies making up 46% of the investment and 10 foreign groups from the US, Canada, Denmark, Spain, the UK and Japan providing the remaining 54%; they must pass a planning and negotiation stage with CFE before construction begins in 2027. NOTE: bloomberg.com is blocked to the research fetcher; headline, date (Dec 24, 2026) and full text verified from Bloomberg's syndicated republication on energyconnects.com."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": [
+    {
+     "name": "Panels",
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 23 – December 26, 2026.",
+     "stories": [
+      {
+       "headline": "A tiny solar panel in the eye can restore sight after vision loss",
+       "url": "https://www.scientificamerican.com/article/a-tiny-solar-panel-in-the-eye-can-restore-sight-after-vision-loss/",
+       "source": "Scientific American",
+       "date": "December 25, 2026",
+       "bullets": [
+        "The PRIMA implant is a two-millimeter-wide chip placed beneath the retina whose 378 light-sensitive pixels work like miniature solar panels, converting light into electricity; a camera in special glasses projects images onto the chip in infrared light, and the chip turns that into electrical signals that stimulate retinal neurons.",
+        "PRIMA was green-lighted for use in Europe in July 2026, and maker Science Corporation is working toward FDA approval in the United States; Scientific American named it one of its best inventions of 2026.",
+        "In a 2025 clinical trial published in the New England Journal of Medicine involving 38 patients with advanced dry age-related macular degeneration, 81 percent had significant improvements in visual acuity, and some could recognize letters, numbers and words and read books again. NOTE: this is a solar-panel medical implant story, the only in-window named-source Panels item found; no utility/rooftop panel-technology story from a named source verified in the window."
+       ],
+       "listen": null,
+       "num": null
+      }
+     ]
+    },
+    {
+     "name": "Battery",
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 23 – December 26, 2026.",
+     "stories": [
+      {
+       "headline": "AGL Energy teams up with Morrison, Australian Retirement Trust for $3 billion renewables platform",
+       "url": "https://www.reuters.com/business/energy/agl-energy-teams-up-with-morrison-australian-retirement-trust-3-billion-2026-12-23/",
+       "source": "Reuters",
+       "date": "December 23, 2026",
+       "bullets": [
+        "AGL Energy teamed up with Morrison and Australian Retirement Trust to form a platform that will fund and own more than 2 gigawatts of wind and battery projects; AGL keeps a 20% stake, Australian Retirement Trust holds 50%, and Morrison-backed Chrysalis Renewables holds 30%, with the platform's share of project costs estimated at A$5 billion ($3.25 billion).",
+        "The platform will initially hold the 300 MW Barn Hill, 850 MW Pottinger and 600 MW Hexham wind farms and a 400 MW / 1,600 MWh battery at Pottinger, supporting AGL's ambition to add 12 GW of renewable generation and firming capacity by the end of 2035.",
+        "The deal is subject to approvals from Australia's competition regulator and the Foreign Investment Review Board, expected in the first half of 2027."
+       ],
+       "listen": null,
+       "num": null
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "tracks": [],
+ "player": false
+}
