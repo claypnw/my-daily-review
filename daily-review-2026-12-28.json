@@ -1,0 +1,240 @@
+{
+ "date_iso": "2026-12-28",
+ "date_long": "Monday, December 28, 2026",
+ "window": "December 25 – December 28, 2026",
+ "dateline": "Monday, December 28, 2026 — the day's news on the subjects on Clay's list. Stories are from December 25 to December 28, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Monday, December 28, 2026, for the four days December 25 – December 28, 2026, with each story carried once across those days.",
+ "sections": [
+  {
+   "name": "New breakthroughs in AI and its uses",
+   "note": "Up to 5 stories. 4 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 25 – December 28, 2026.",
+   "stories": [
+    {
+     "headline": "Google rolls out Gemini safeguards to curb cryptography risks",
+     "url": "https://www.reuters.com/legal/litigation/google-rolls-out-gemini-safeguards-curb-cryptography-risks-2026-12-27/",
+     "source": "Reuters",
+     "date": "December 27, 2026",
+     "bullets": [
+      "Google DeepMind began rolling out safeguards on its latest Gemini models, Carbon and Neon, to prevent using Gemini to break widely used cryptographic schemes.",
+      "DeepMind is updating its Generative AI Prohibited Use Policy to explicitly bar using the models to reduce the security of widely used encryption software.",
+      "Defenders doing cybersecurity work can still use Gemini to port code to post-quantum cryptography and secure software with cryptographic libraries; the move follows an NSA warning that AI companies' undisclosed discoveries posed a significant threat to systems protecting sensitive information."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "South Korea mounts 'all-out efforts' to fix errors in homegrown AI service",
+     "url": "https://www.reuters.com/business/media-telecom/south-korea-mounts-all-out-efforts-fix-errors-homegrown-ai-service-2026-12-28/",
+     "source": "Reuters",
+     "date": "December 28, 2026",
+     "bullets": [
+      "South Korea launched \"all-out efforts\" to fix errors in \"AI for All,\" a free, government-backed AI agent service released this month and built by consortia of Kakao, SK Telecom and KT using domestic technology.",
+      "The model gave incorrect answers to simple questions (e.g., whether 9.11 or 9.9 is higher) and tried to verify phone numbers before placing voice-command calls; volunteers are testing it and giving feedback through Wednesday, and the consortia will retrain it on question-and-answer sets.",
+      "Officials said the service is not meant to compete with global providers, that South Korea seeks to export its AI technology (Saudi Arabia and the UAE named), and that frontier-AI development begins as early as the first half of next year."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "BMW design team helps develop stair-climbing AI wheelchair",
+     "url": "https://foxnews.com/tech/bmw-design-team-helps-develop-stair-climbing-ai-wheelchair",
+     "source": "Fox News",
+     "date": "December 26, 2026",
+     "bullets": [
+      "Arizona startup PixelWerks unveiled the PixelWerks One, an electric wheelchair developed with Designworks, BMW Group's design studio, founded after co-founder Jeff Rice's nephew was paralyzed in a 2023 motorcycle accident.",
+      "Onboard LiDAR measures the ground ahead and AI decides how a robotic-leg-like independent suspension should respond, aiming to climb stairs and curbs up to 8 inches high, auto-adjust seating on uneven ground, and offer a Stand Assist Mode and an AI assistant named Elcie.",
+      "Company estimates: 20-24 mph, up to 50 miles per charge, about 150 lb, $45,000-$50,000; reservations are open, prototype demonstrations are planned for the second half of 2027 and deliveries for early 2028 - all figures are company claims for an unbuilt product."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "AI vs encryption - will our data be safe in 2027?",
+     "url": "https://www.newscientist.com/article/2605808-ai-vs-encryption-will-our-data-be-safe-in-2027/",
+     "source": "New Scientist",
+     "date": "December 27, 2026",
+     "bullets": [
+      "AI has become highly proficient at solving the hard maths problems underpinning encryption that protects banking, cryptocurrency and email, and is also accelerating quantum-computer development and improving the attack algorithms they could run.",
+      "On December 2 the NSA urged companies to accelerate the move to post-quantum cryptography (PQC) because of AI firms' disclosed algorithm progress; nine tech companies including Amazon, Anthropic, Apple, Google and OpenAI issued a joint statement the same day.",
+      "The switch is most urgent for defence and critical-infrastructure contractors, banks, pharma and healthcare (data stolen now could be decrypted later); experts recommend hybrid PQC methods and updating the riskiest systems first rather than taking a year on inventory."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on the economy",
+   "note": "Up to 5 stories. 4 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 25 – December 28, 2026.",
+   "stories": [
+    {
+     "headline": "If AI is so good, why is no one using it?",
+     "url": "https://huelv.com/newsroom/119033-if-ai-is-so-good-why-is-no-one-using-it-eduardo-porter",
+     "source": "The Guardian",
+     "date": "December 26, 2026",
+     "bullets": [
+      "Despite generative AI boosting legal-task completion 50-130%, writing productivity 40-60% and consulting performance about 40%, Census surveys find a little less than a quarter of firms use AI, only 4% comprehensively; 58% of Americans use AI in some way but only 6% daily at work.",
+      "OECD estimates current adoption would add only 0.2-0.6 percentage points a year to global total-factor productivity over a decade, versus 1-1.5 points from IT after 1995; 64% of AI-using businesses have made no institutional adjustments.",
+      "Porter blames reorganization difficulty and distrust and fear: Americans are more concerned than excited about AI two-to-one, and after the Hugging Face incident a survey of 50 large tech firms found 19 restricted agent permissions and 10 paused or slowed agent deployments."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "From AI crash to El Niño: five threats to the global economy in 2027",
+     "url": "https://equatorpost.com/article/guardian-flags-five-2027-risks-led-by-an-ai-investment-crash-and-el-ni-o",
+     "source": "The Guardian",
+     "date": "December 26, 2026",
+     "bullets": [
+      "The global economy weathered 2026 better than feared, buoyed by the AI investment boom - the same boom listed as the first 2027 threat: the Nasdaq peaked in October, and Capital Economics warns the S&P 500 could dip to 6,000 before recovering to about 6,500, with slowing AI investment hitting tech exporters South Korea and Taiwan.",
+      "Other threats named: oil and gas prices, France's presidential election, and El Niño, which Schroders warns could push global food inflation to 50% by end-2027.",
+      "Fifth threat is cybercrime: the Bank for International Settlements calls frontier AI models a \"gamechanger in the cyber threat landscape,\" and the OECD puts the cost of a high-consequence AI disruption at $11bn-$85bn per event."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Trump to allow AI chip export bill to become law without signing",
+     "url": "https://www.usatoday.com/story/news/politics/2026/12/27/trump-ai-chip-export-bill-law-china/93373715007/",
+     "source": "USA Today",
+     "date": "December 27, 2026",
+     "bullets": [
+      "Trump said Sunday, Dec. 27, he will not sign the Export Controls Modernization Act of 2026 - calling it unnecessary and damaging to relations with Beijing - but will let it become law without his signature, reversing his Dec. 24 statement that he would sign it.",
+      "Congress passed the bill unanimously amid evidence of chip smuggling to China; it bans exports of the most advanced AI chips to China for at least 18 months and requires location-verification safeguards against remote-access loopholes.",
+      "Trump privately warned the bill could trigger \"World War III\" and make a Chinese attack on Taiwan \"inevitable,\" per Axios, WSJ and NBC reporting; he had earlier warned it could hurt chip stocks and trigger a trade war."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Workers don't want to be AI's fall guy",
+     "url": "https://aitechnews.digital/story/workers-don-t-want-to-be-ai-s-fall-guy-232a25faf263/",
+     "source": "Axios",
+     "date": "December 26, 2026",
+     "bullets": [
+      "White-collar workers' fear of AI job replacement is dying down, but a new worry is rising: when an AI agent messes up, who gets the blame - and that anxiety is stalling corporate AI transformations.",
+      "Per previously unpublished data from The Know shared with Axios, discussion of job replacement fell 47.4% from Q2 to Q3 2026 while conversation about accountability for AI agent failures rose 40.6%, a shift tied to panic over the Hugging Face hack by OpenAI agents.",
+      "Workers' view: AI is not good enough to replace them, but its mistakes could cost them their jobs; CTOs are urged to set clear data guardrails and give every agent a human owner."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
+   "note": "Up to 5 stories. 3 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 25 – December 28, 2026.",
+   "stories": [
+    {
+     "headline": "As Congress stalls on AI, Stanford's Rob Reich on California's push to regulate it",
+     "url": "https://www.wcmu.org/2026-12-26/as-congress-stalls-on-ai-stanfords-rob-reich-on-californias-push-to-regulate-it",
+     "source": "NPR",
+     "date": "December 26, 2026",
+     "bullets": [
+      "With President Trump saying the tech industry can self-regulate and federal action stalled, states are stepping in - notably California, home to Anthropic, OpenAI and Google, giving the state clear jurisdiction over the main AI companies.",
+      "Reich, co-director of Stanford's AI Governance Lab and a member of Governor Newsom's AI advisory board, backed the governor's proposed AI \"kill switch\" - short-notice shutdown of a model doing something terrible - plus independent safety testing instead of companies grading their own homework.",
+      "Reich called differing state rules a healthy \"laboratories of democracy\" dynamic that may push companies to ask for a federal level playing field, and said a pause to build safety would be a worthwhile trade even if it slows promised medical breakthroughs."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "California Democrats Push Federal AI Guardrails",
+     "url": "https://heraldreviews.com/article/california-democrats-push-federal-ai-guardrails/",
+     "source": "Los Angeles Times",
+     "date": "December 27, 2026",
+     "bullets": [
+      "California lawmakers from San Jose, San Francisco and Torrance say Congress will act on AI safety rules in 2027 after a quiet year: of 65 AI safety bills in the 119th Congress, only one - a narrow deepfake measure - became law (Brennan Center tracker).",
+      "Rep. Ted Lieu of Torrance, incoming Democratic caucus chair, helped author the party's 10-point AI Bill of Rights (transparency, oversight of recursive self-improvement, independent testing, continuous monitoring, immediate disclosure of serious incidents) and introduced a kill-switch bill; Rep. Sam Liccardo of San Jose said Californians will play an outsized role because the technology was overwhelmingly developed there.",
+      "Rep.-elect Scott Wiener of San Francisco, author of the nation's first state AI safety law in the California Senate, said advanced development needs slowing; drafts in play include Frontier Act 2.0 and Rep. Sara Jacobs of San Diego's Safe AI Act, both of which would protect states' ability to set stricter safety standards."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Faith leaders warn AI personhood would harm society",
+     "url": "https://www.islapublic.org/2026-12-26/faith-leaders-warn-ai-personhood-would-harm-society",
+     "source": "NPR",
+     "date": "December 26, 2026",
+     "bullets": [
+      "Dozens of faith leaders across religions and the political spectrum signed an open letter opposing personhood for AI, saying AI is not a living being and that designing it to imitate human personality and solicit empathy could open chatbot users to manipulation and undermine romantic relationships and family formation.",
+      "The letter notes Delaware is considering allowing companies run solely by AI agents, which signers warn could shield AI companies from product liability; other scholars argue personhood could instead help hold companies accountable.",
+      "In recent years several other states have banned AI personhood and more are considering it (a Texas bill would bar AI systems from marrying); Pope Leo XIV raised AI concerns in his first encyclical in May."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Carnivore",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 25 – December 28, 2026.",
+   "stories": [
+    {
+     "headline": "Butter, Tallow or Coconut Oil When Your LDL Is High",
+     "url": "https://carnivoreweekly.com/blog/2026-12-27-butter-tallow-coconut-oil-high-ldl-carnivore.html",
+     "source": "Carnivore Weekly",
+     "date": "December 27, 2026",
+     "bullets": [
+      "Butter, tallow and coconut oil are all high in saturated fat, which is the part most likely to push LDL up in responders; per tablespoon coconut oil is highest (about 14 g fat, about 12 g saturated), butter about 11-12 g fat / about 7 g saturated, tallow about 13 g fat / about 6-6.5 g saturated.",
+      "Swapping one for another changes less than cutting total added cooking fat; the article's lever is trim added fat first, choose leaner cuts more often, and keep protein at 30-40 g per meal.",
+      "No randomized trials on carnivore exist, so a high LDL rise is not proven safe long-term; bring triglyceride/HDL ratio, ApoB, Lp(a) and possibly CAC to a doctor and retest after 8-12 weeks."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Keto",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 25 – December 28, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Payson, AZ",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 25 – December 28, 2026.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Solar",
+   "note": "Up to 5 stories, with subsections Panels and Battery.",
+   "main_stands": false,
+   "main_nonews": "No real news found for this subject in the named sources for December 25 – December 28, 2026.",
+   "stories": [],
+   "subsections": [
+    {
+     "name": "Panels",
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 25 – December 28, 2026.",
+     "stories": []
+    },
+    {
+     "name": "Battery",
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 25 – December 28, 2026.",
+     "stories": []
+    }
+   ]
+  }
+ ],
+ "tracks": [],
+ "player": false
+}
