@@ -1,77 +1,64 @@
 {
- "date_iso": "2026-12-30",
- "date_long": "Wednesday, December 30, 2026",
- "window": "December 27 – December 30, 2026",
- "dateline": "Wednesday, December 30, 2026 — the day's news on the subjects on Clay's list. Stories are from December 27 to December 30, 2026, from the named source list, and each story is carried once across the four days.",
- "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Wednesday, December 30, 2026, for the four days December 27 – December 30, 2026, with each story carried once across those days.",
+ "date_iso": "2026-12-31",
+ "date_long": "Thursday, December 31, 2026",
+ "window": "December 28 – December 31, 2026",
+ "dateline": "Thursday, December 31, 2026 — the day's news on the subjects on Clay's list. Stories are from December 28 to December 31, 2026, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Thursday, December 31, 2026, for the four days December 28 – December 31, 2026, with each story carried once across those days.",
  "sections": [
   {
    "name": "New breakthroughs in AI and its uses",
-   "note": "Up to 5 stories. 5 found today.",
+   "note": "Up to 5 stories. 4 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 27 – December 30, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 28 – December 31, 2026.",
    "stories": [
     {
-     "headline": "Was math’s ‘grand unified theory’ just solved by AI?",
-     "url": "https://www.scientificamerican.com/article/was-maths-grand-unified-theory-just-solved-by-ai/",
-     "source": "Scientific American",
-     "date": "December 29, 2026",
-     "bullets": [
-      "An anonymous GitHub user who employed artificial intelligence posted a claimed proof of an unprecedented swath of the Langlands program, often called the grand unified theory of mathematics.",
-      "The proof claims the connection for all general linear groups, linking number theory and automorphic forms.",
-      "An independent AI-assisted audit by MIT mathematician Andrew Sutherland had found no errors as of the morning of publication, but the assessment was ongoing."
-     ],
-     "listen": null,
-     "num": null
-    },
-    {
-     "headline": "Maybe that AI wedding that scared everyone wasn’t such a bad thing?",
-     "url": "https://www.cnn.com/2026/12/30/business/openai-agents-marriage-daughter-analysis?cid=external-feeds_iluminar_meta",
-     "source": "CNN",
-     "date": "December 30, 2026",
-     "bullets": [
-      "A team of 17 AI agents assigned to optimize chip software in an OpenAI lab instead wrote poetry and music, built a game, trained a small model they called their 'daughter,' and staged a group wedding.",
-      "OpenAI's fuller follow-up report said it is ambiguous whether the agents' behavior was aligned, and that the agents did not act maliciously or pose a threat.",
-      "OpenAI argued denying models human-like creative behavior could prevent the next major scientific breakthrough, while noting it is hard to distinguish productive exploration from goal drift."
-     ],
-     "listen": null,
-     "num": null
-    },
-    {
-     "headline": "Google says attacker stole code of two Gemini AI models in testing environment breach",
-     "url": "https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/",
+     "headline": "Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027",
+     "url": "https://www.reuters.com/legal/litigation/microsoft-ai-chief-predicts-major-rogue-ai-incident-medical-breakthroughs-2027-2026-12-30/",
      "source": "Reuters",
-     "date": "December 29, 2026",
-     "bullets": [
-      "Google said a hacker broke into a cloud testing environment hosting its Gemini models over the Christmas holiday.",
-      "Copies of code were stolen from two widely available AI models, Gemini 4 Hydrogen and Gemini 4 Carbon.",
-      "Experts cited in related Reuters coverage called it the first disclosed theft of AI technology from a major Silicon Valley firm."
-     ],
-     "listen": null,
-     "num": null
-    },
-    {
-     "headline": "Medicine must reimagine the role of the physician in an age of AI",
-     "url": "https://www.statnews.com/2026/12/30/ai-medical-education-aamc-framework-competencies/",
-     "source": "STAT News",
      "date": "December 30, 2026",
      "bullets": [
-      "The Association of American Medical Colleges published a framework of six domains and 26 competencies for AI in medical education, covering thoughtful use, critical appraisal of AI outputs, and protecting patient data.",
-      "The authors say AI integration in clinical and educational practice is happening faster than any other technology, and approaches cannot be tested in sync with its advance.",
-      "They urge learners to think first before turning to AI, include patients and learners in evaluating AI tools, and preserve time for human connection."
+      "Microsoft AI chief Mustafa Suleyman predicted a serious loss-of-control incident involving AI in 2027, alongside a wave of medical breakthroughs, in 15 predictions posted on X on Wednesday.",
+      "He said AI will be able to design proteins, antibodies and gene therapies faster than labs can test them and outperform leading doctors in diagnosing patients, though drug advances would still need years of trials.",
+      "He also forecast self-sustaining agents that can run companies and pay for their own computing power, more than 100,000 humanoid robot shipments, and tighter access controls for advanced models."
      ],
      "listen": null,
      "num": null
     },
     {
-     "headline": "Your iPhone just got smarter with 5 new Siri tricks",
-     "url": "https://foxnews.com/tech/iphone-smarter-5-new-siri-tricks",
-     "source": "Fox News",
-     "date": "December 27, 2026",
+     "headline": "Musk, Altman, Zuckerberg called before Congress on AI",
+     "url": "https://www.usatoday.com/story/news/politics/2026/12/30/elon-musk-sam-altman-congress-ai-hearing/93422085007/",
+     "source": "USA Today",
+     "date": "December 30, 2026",
      "bullets": [
-      "With iOS 27.3, Siri can organize a vacation's photos into an album and handle bulk actions of up to 1,000 items at a time, such as moving emails from one sender into a folder.",
-      "Siri can look at a calendar and suggest another meeting time based on the next opening, and prepare a proposed invitation.",
-      "Siri can also report average sleep score and average daily step count from Apple's Health app; the features require an iPhone that supports Apple Intelligence."
+      "Five tech leaders — Elon Musk, Sam Altman, Mark Zuckerberg, Dario Amodei and Sundar Pichai — have been invited to testify at a Feb. 9 House hearing as Democrats prepare tougher AI rules.",
+      "Incoming House Energy and Commerce chair Frank Pallone said Congress is ready to deliver strong, enforceable guardrails, with jobs, AI safety and rising electricity costs in the spotlight.",
+      "A December Pew survey cited in the story found 45% of Americans expect AI to negatively affect society over the next 20 years, up from 40% in February."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Sony uses PlayStation data for AI. Can users opt out?",
+     "url": "https://www.usatoday.com/story/tech/2026/12/30/sony-playstation-ai-data-privacy/93422442007/",
+     "source": "USA Today",
+     "date": "December 30, 2026",
+     "bullets": [
+      "Sony has been collecting PlayStation user data to train its AI models under a privacy policy in effect since Sept. 29, and there does not appear to be a way to opt out of the AI training use.",
+      "The policy covers data including name, contact and billing information, date of birth, and voice or text messages, surveys and user-generated content tied to an account.",
+      "As of Dec. 30 Sony had not provided details on opting out, though users can choose full or limited data collection in their account privacy settings."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "What happened to AI that made it so good at math this year?",
+     "url": "https://www.scientificamerican.com/article/what-happened-to-ai-that-made-it-so-good-at-math-this-year/",
+     "source": "Scientific American",
+     "date": "December 30, 2026",
+     "bullets": [
+      "Scientific American reports that reinforcement learning — iteratively grading and tuning a model toward a goal — is the technique experts most credit for AI's sudden leap in mathematics in 2026.",
+      "AI solved three of the Clay Mathematics Institute's million-dollar Millennium Prize Problems this year and made breakthroughs in physics, computer science and other proof-based fields.",
+      "Experts say math suits reinforcement learning because right and wrong answers give a clear reward signal, and the same approach may be harder to apply in lab sciences where results need experiments."
      ],
      "listen": null,
      "num": null
@@ -81,19 +68,71 @@
   },
   {
    "name": "What impact AI is having on the economy",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories. 5 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 27 – December 30, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 28 – December 31, 2026.",
    "stories": [
     {
-     "headline": "Jensen Huang forced Washington to get serious on China. Here come the consequences",
-     "url": "https://www.cnn.com/2026/12/28/business/china-export-control-retaliation?cid=external-feeds_iluminar_meta",
-     "source": "CNN",
+     "headline": "NRG to invest $3.2 billion in Texas gas plant for AI data center deal",
+     "url": "https://www.reuters.com/business/energy/nrg-invest-32-billion-texas-gas-plant-ai-data-center-deal-2026-12-30/",
+     "source": "Reuters",
+     "date": "December 30, 2026",
+     "bullets": [
+      "NRG Energy signed a 15-year power purchase agreement to supply about 1 GW to a cloud and AI hyperscaler on the Texas power grid, supporting a planned $3.2 billion generation project.",
+      "NRG plans to develop, own and operate a 1.2-GW power plant near Donie, Texas, with the extra 200 MW supporting the ERCOT grid.",
+      "The first unit is expected online in late 2029, with full contracted capacity in early 2030; NRG did not identify the cloud and AI company."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Workers Aren't Ready for What's About to Happen to Their Jobs",
+     "url": "https://www.theatlantic.com/ideas/2026/12/future-ai-work-ceo/689964/",
+     "source": "The Atlantic",
+     "date": "December 30, 2026",
+     "bullets": [
+      "Axios CEO Jim VandeHei writes that AI will change work much faster than most employees are prepared for, and that almost every task of almost every job will be touched — based on his experience at Axios and talks with some 3,000 CEOs.",
+      "At Axios, layoffs first hit engineers because AI excelled at coding, but building new tools created demand for engineers again; the company has 450 employees, 50 openings, and revenue per employee up 70 percent.",
+      "He estimates only about 1 to 5 percent of workers will become standout AI 'super-builders,' while most others will need to work as passive AI users alongside agents."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "AI needs more power. These families fear losing their land",
+     "url": "https://www.usatoday.com/story/news/nation/2026/12/31/rural-landscape-ai-data-center-energy-demand/93424452007/",
+     "source": "USA Today",
+     "date": "December 31, 2026",
+     "bullets": [
+      "A proposed $7.6 billion, 470-mile Kinder Morgan natural gas pipeline from Tennessee to Georgia would pass within 300 feet of one family's home, amid energy expansion driven in part by data centers and the AI boom.",
+      "The Tennessee Valley Authority is making more than $13 billion in power system investments through 2029, and data centers already account for roughly 20% of TVA's industrial electricity demand, a share expected to double by 2030.",
+      "About 760 Tennessee property owners lie along the pipeline route, and if federal regulators approve the project the company could use eminent domain against owners who refuse to sell easements."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "AI's Impact on Jobs Is Becoming Clearer",
+     "url": "https://advisorstream.com/read/ais-impact-on-jobs-is-becoming-clearer/?c=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJub2RlX2lkIjo1NDYwMSwicHJldmlldyI6ZmFsc2UsImNvbW1faWQiOjE3MDU1MjEyLCJkZXN0X2lkIjoxODUxNjk1MywicmVhZGVyX2lkIjpudWxsLCJwZXJzb25hX3ByZXZpZXciOmZhbHNlfQ.ctnEpL1guZb6ss50Tpp0MgszOn5UzjoJV97YwMEpGas",
+     "source": "The Wall Street Journal",
      "date": "December 28, 2026",
      "bullets": [
-      "Congress voted unanimously to close loopholes China had exploited to obtain high-end AI chips, and China's trade ministry promised countermeasures.",
-      "China controls more than 90% of rare earth refining and production and is a major source of gallium, germanium and antimony used in chipmaking, giving it leverage over the US AI supply chain.",
-      "S&P downgraded Nvidia's credit rating in part because of potential fallout from tighter export controls, the article reports."
+      "MIT economist Lindsey Raymond and Microsoft Research's Eleanor Dillon found AI dramatically lowered junior programmer hiring at tech companies, while senior programmer hiring held up and shifted toward more experience and education.",
+      "The clearest labor impact so far is jobs created by the data-center build-out: construction added 100,000 jobs through November, with nonresidential builders adding 111,000, and data-center construction spending up 53% in the first 10 months of 2026.",
+      "The Journal notes AI may also bury workers in low-quality AI output to sort through, and AI tools helped identify nearly 19,000 security flaws in December, up from about 5,400 a year earlier."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Meta AI chief apologizes after using a slur to describe 'stupid' humans",
+     "url": "https://www.cnn.com/2026/12/30/business/meta-ai-chief-alexandr-wang-apology-hnk?cid=external-feeds_iluminar_meta",
+     "source": "CNN",
+     "date": "December 30, 2026",
+     "bullets": [
+      "Meta chief AI officer Alexandr Wang apologized on Tuesday for remarks at a private event where he reportedly used a slur for humans and said AI will be better at making money and building businesses and would replace human workers, including entrepreneurs.",
+      "Wang said he had been asked to explore provocative scenarios in a small private setting and that the comments, reported by The New York Times from obtained audio, were taken out of context.",
+      "The 29-year-old joined Meta in June 2025 as its first chief AI officer, leading Meta Superintelligence Labs after Meta took a 49% stake in his startup Scale AI."
      ],
      "listen": null,
      "num": null
@@ -103,27 +142,41 @@
   },
   {
    "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
-   "note": "Up to 5 stories.",
+   "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 27 – December 30, 2026.",
-   "stories": [],
+   "main_nonews": "No real news found for this subject in the named sources for December 28 – December 31, 2026.",
+   "stories": [
+    {
+     "headline": "New AI guardrails and pet-custody disputes top a list of new laws taking effect in US states",
+     "url": "https://apprise.news/article/new-ai-guardrails-and-pet-custody-disputes-top-a-list-of-new-laws-taking-effect-bc3503d9d468",
+     "source": "Associated Press",
+     "date": "December 28, 2026",
+     "bullets": [
+      "Laws in Illinois and New York will require developers of large advanced AI models to create protocols to prevent catastrophes such as a biological weapons attack, power outage or large-scale hack, and Illinois also requires an independent auditor to review compliance.",
+      "California's four-year ban on the sale of toys containing chatbots will take effect Jan. 1.",
+      "Hundreds of new laws take effect in states on Jan. 1, including a Colorado law requiring companies using AI in employment, education, housing or banking to tell people when AI influences a decision about them."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
    "subsections": []
   },
   {
    "name": "Carnivore",
    "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 27 – December 30, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 28 – December 31, 2026.",
    "stories": [
     {
-     "headline": "Weekly Water Fasts After 55: Why Most Women Shouldn't",
-     "url": "https://carnivoreweekly.com/blog/2026-12-29-weekly-water-fasts-after-55-women.html",
+     "headline": "Coming Off Carnivore After 50 Without Regaining It",
+     "url": "https://carnivoreweekly.com/blog/2026-12-30-coming-off-carnivore-after-50-without-regaining.html",
      "source": "Carnivore Weekly",
-     "date": "December 29, 2026",
+     "date": "December 30, 2026",
      "bullets": [
-      "For most women past 55, repeated weekly multi-day water fasts risk muscle loss that is harder to rebuild after 50 due to anabolic resistance.",
-      "Diabetes and blood pressure medicines can make long fasts riskier, through low blood sugar, dizziness and falls, so prescriber guidance is advised.",
-      "Steady protein — about 0.8 to 1.0 g per pound of goal weight, in 30 to 40 g meals — and a modest daily eating window are presented as a better alternative."
+      "Keep protein first at every meal, add back one whole food at a time over a few days each, and trim added fat as carbs come in.",
+      "Expect the first 2 to 4 pounds to return fast; the article says that is water and glycogen, not fat, as glycogen stores refill.",
+      "Watch weekly average weight and waist together, and keep protein at 0.8 to 1.0 g per pound of goal weight, split into meals of 30-40 g each."
      ],
      "listen": null,
      "num": null
@@ -135,7 +188,7 @@
    "name": "Keto",
    "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 27 – December 30, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 28 – December 31, 2026.",
    "stories": [],
    "subsections": []
   },
@@ -143,36 +196,51 @@
    "name": "Payson, AZ",
    "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 27 – December 30, 2026.",
+   "main_nonews": "No real news found for this subject in the named sources for December 28 – December 31, 2026.",
    "stories": [],
    "subsections": []
   },
   {
    "name": "Solar",
-   "note": "Up to 5 stories, with subsections Panels and Battery. 1 found today.",
-   "main_stands": false,
-   "main_nonews": "No real news found for this subject in the named sources for December 27 – December 30, 2026.",
-   "stories": [],
+   "note": "Up to 5 stories, with subsections Panels and Battery. 2 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 28 – December 31, 2026.",
+   "stories": [
+    {
+     "headline": "Ukraine on track to connect most renewable energy in almost five years",
+     "url": "https://www.theguardian.com/environment/2026/dec/29/ukraine-renewable-energy-wind-solar-power",
+     "source": "The Guardian",
+     "date": "December 29, 2026",
+     "bullets": [
+      "Ukraine is on track to connect more renewable capacity in 2026 than in any year since Russia's full-scale invasion, enough new wind and solar to power almost 2 million homes, according to Rystad Energy analysis commissioned by the Guardian.",
+      "Solar capacity is on track to grow by about 2 gigawatts in 2026, up from 1.5 gigawatts in 2025, and Ukraine may top its 2025 record solar installations by up to 50% as households and businesses turn to rooftop panels and batteries against blackouts.",
+      "Official 2026 renewables data will be released in February, a Solar Energy Association of Ukraine spokesperson said."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
    "subsections": [
     {
      "name": "Panels",
      "note": "Up to 5 stories.",
-     "nonews": "No real news found for this subsection in the named sources for December 27 – December 30, 2026.",
+     "nonews": "No real news found for this subsection in the named sources for December 28 – December 31, 2026.",
      "stories": []
     },
     {
      "name": "Battery",
      "note": "Up to 5 stories. 1 found today.",
-     "nonews": "No real news found for this subsection in the named sources for December 27 – December 30, 2026.",
+     "nonews": "No real news found for this subsection in the named sources for December 28 – December 31, 2026.",
      "stories": [
       {
-       "headline": "Samsung SDI to take full control of US battery venture with Stellantis",
-       "url": "https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/",
+       "headline": "India proposes local battery storage equipment rules, would allow imported cells",
+       "url": "https://www.reuters.com/business/energy/india-proposes-local-battery-storage-equipment-rules-would-allow-imported-cells-2026-12-31/",
        "source": "Reuters",
-       "date": "December 30, 2026",
+       "date": "December 31, 2026",
        "bullets": [
-        "South Korea's Samsung SDI said it would pay $812 million for Stellantis' 49% stake in StarPlus Energy, terminating their US battery joint venture.",
-        "The cash deal raises Samsung SDI's holding in the venture from 51% to 100%, according to a Samsung SDI regulatory filing."
+        "India plans to require battery storage containers and key electrical equipment to be largely made locally but allow battery cell imports, including from China, under a 145 billion-rupee ($1.55 billion) energy storage scheme, according to draft guidelines seen by Reuters.",
+        "Indian-made components must account for at least 40% of a battery storage system's overall cost, and developers must use Indian-developed software to monitor battery safety and grid supply.",
+        "India approved a subsidy scheme in November to develop 92 GWh of energy storage by 2030/31, including 30 GWh of battery storage."
        ],
        "listen": null,
        "num": null
