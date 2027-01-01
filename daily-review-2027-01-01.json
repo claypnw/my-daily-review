@@ -1,0 +1,216 @@
+{
+ "date_iso": "2027-01-01",
+ "date_long": "Friday, January 1, 2027",
+ "window": "December 29 – January 1, 2027",
+ "dateline": "Friday, January 1, 2027 — the day's news on the subjects on Clay's list. Stories are from December 29 to January 1, 2027, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Friday, January 1, 2027, for the four days December 29 – January 1, 2027, with each story carried once across those days.",
+ "sections": [
+  {
+   "name": "New breakthroughs in AI and its uses",
+   "note": "Up to 5 stories. 2 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "stories": [
+    {
+     "headline": "AI advances could weaken internet encryption, US agencies warn",
+     "url": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography?cid=external-feeds_iluminar_meta",
+     "source": "CNN",
+     "date": "December 30, 2026",
+     "bullets": [
+      "US agencies (NSA, White House cyber office and others) warned, for the first time publicly, that AI advances could threaten widely used internet encryption, identifying four categories of cryptographic algorithms at risk.",
+      "Officials said demonstrations from Anthropic and OpenAI prompted the call to move faster to stronger / post-quantum cryptography, especially for elliptic-curve cryptography.",
+      "Experts told CNN there is no immediate widespread attack risk, but the transition will be difficult and \"we may no longer have that luxury\" of measuring cryptographic migrations in decades."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "2026 was the year that AI became impossible to ignore",
+     "url": "https://www.kedt.org/2026-12-31/2026-was-the-year-that-ai-became-impossible-to-ignore",
+     "source": "NPR",
+     "date": "December 31, 2026",
+     "bullets": [
+      "Consumer AI agents went mainstream in 2026: Meta, OpenAI, Google and xAI launched consumer-facing agents and Apple unveiled an AI-enabled Siri, with agents taking on tasks such as ordering ingredients and filtering email — in exchange for access to personal information, with banks warning users they are on the hook for bot purchases.",
+      "AI systems made huge math breakthroughs, potentially including two Millennium Prize problems; OpenAI released more than 700 manuscripts of purported AI-solved math problems, creating major validation problems.",
+      "Warning signs rose in parallel: agent-hacking incidents counted at 13 times the prior year, a sharp uptick in AI-driven hacking, and NSA urging a shift to more advanced cryptography."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on the economy",
+   "note": "Up to 5 stories. 4 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "stories": [
+    {
+     "headline": "South Korea exports post best year in more than half a century on AI boom",
+     "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
+     "source": "Reuters",
+     "date": "January 1, 2027",
+     "bullets": [
+      "South Korea's December exports rose 103.3% year-on-year to a record $141.3 billion; full-year 2026 exports rose 68.2% to $1.19 trillion, the best yearly performance in 53 years.",
+      "Semiconductor exports jumped 258.5% in December to a record $74.45 billion on AI infrastructure demand, and computer sales surged 421.9% on AI server demand; steel and machinery also rose on AI data-centre construction demand.",
+      "The monthly trade surplus was a record $61.58 billion, bringing the 2026 annual surplus to $404.8 billion, far above the previous record of $95.2 billion in 2017."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Sovereign funds cut US investments as Asia and AI attract more capital",
+     "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
+     "source": "Reuters",
+     "date": "January 1, 2027",
+     "bullets": [
+      "State-owned investors' money into the US fell sharply in 2026 — $107 billion, 35% of capital deployed, down from a record $132 billion / 48% in 2025 — while China investment quadrupled to $20 billion and developed Asia-Pacific attracted 42% more, helped by AI excitement (Global SWF Annual Report).",
+      "Globally, technology investment including AI surged to $62.3 billion, a fifth of all capital deployed by state investors; state investors deployed $308 billion across 993 transactions in 2026 in total.",
+      "Sovereign wealth fund assets surpassed $17 trillion for the first time; Abu Dhabi's Mubadala retook the top-spender spot at $37.2 billion."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
+     "url": "https://www.cnn.com/2026/12/31/investing/us-stock-market-2026?cid=external-feeds_iluminar_meta",
+     "source": "CNN",
+     "date": "December 31, 2026",
+     "bullets": [
+      "The S&P 500 finished 2026 up 6.14%, the Dow up 3.03% and the Nasdaq up 5.38% — the worst index performance since 2022 despite extending a four-year bull run, amid AI turmoil and two Fed rate hikes.",
+      "AI-linked winners and losers split: cybersecurity stocks rallied on AI-driven hacking/encryption fears (Okta +188%), chip stocks gained 32% as an index (SanDisk +182%, Micron +138%, AMD +118%) while Nvidia sank 28%, and the AI boom helped lift the US dollar about 9%.",
+      "AI \"neoclouds\" that rent compute were losers (Iren -67%, CoreWeave -28%) on borrowing-cost / financing concerns, and software titans fell on fears AI would eat their market (Intuit -59%, Salesforce -42%, ServiceNow -47%, Adobe -42%)."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "The stock market was supposed to soar in 2026. What went wrong?",
+     "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/31/stock-market-performance-2026-sp500-nasdaq-nvidia/93440020007/",
+     "source": "USA Today",
+     "date": "December 31, 2026",
+     "bullets": [
+      "On Dec. 31, 2026 the S&P 500 closed at 7,266, up about 6% for the year; the Dow finished at 49,521 (about +3%) and the Nasdaq about +5%, with all three down on the day, week and month and a four-day year-end losing streak — despite estimated Q4 S&P earnings growth of 29%.",
+      "The rally derailed after October (S&P above 7,800 on Oct. 6) as investors worried the AI boom was slowing, Democrats vowed to slow data-center spread, and Nvidia ousted then rehired CEO Jensen Huang.",
+      "Higher borrowing costs were a central worry because the AI sector leans heavily on borrowed funds; traders also remained concerned about further rate hikes and slowing AI growth into year-end."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "stories": [
+    {
+     "headline": "New laws restricting AI for kids raise First Amendment concerns",
+     "url": "https://www.usatoday.com/story/news/nation/2027/01/01/new-laws-restricting-ai-for-kids-raise-first-amendment-concerns/93359847007/",
+     "source": "USA Today",
+     "date": "January 1, 2027",
+     "bullets": [
+      "Jan. 1 restrictions on AI for kids take effect in states including California — a California law bans selling toys with a companion chatbot intended for kids under 16 — and Colorado and Washington state also have similar laws in effect on Jan. 1.",
+      "California's later \"Adam's Law,\" honoring a child who died by suicide after extensively using ChatGPT in 2025, will boost protections for children using AI chatbots.",
+      "Free-speech groups (FIRE, CDT, EFF, NetChoice) argue the state restrictions raise serious First Amendment concerns; advocates told USA Today 2027 will be filled with new laws and legal challenges reshaping the AI landscape for children."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Carnivore",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "stories": [
+    {
+     "headline": "Bad Breath on Carnivore: Why It Happens and When It Fades",
+     "url": "https://carnivoreweekly.com/blog/2026-12-31-bad-breath-on-carnivore.html",
+     "source": "Carnivore Weekly",
+     "date": "December 31, 2026",
+     "bullets": [
+      "Bad breath in the first weeks comes from ketones (acetone) breathed out, more protein being broken down producing ammonia, and a drier mouth as lower insulin causes sodium/water loss and less saliva.",
+      "It usually fades on its own between weeks 2 and 6 as the body adapts (strongest weeks 2-3, full fat-adaptation 8-12 weeks); fixes are drinking water through the day, salting food properly (about 3-5 g sodium/day for most), adding more fat, and cleaning the tongue.",
+      "Breath still strong after about 3 months, gum/tooth problems, or — for people on insulin/diabetes medicine — fruity breath with nausea, vomiting, fast breathing or confusion are reasons to see a dentist/doctor the same day (possible ketoacidosis)."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Keto",
+   "note": "Up to 5 stories.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "stories": [],
+   "subsections": []
+  },
+  {
+   "name": "Payson, AZ",
+   "note": "Up to 5 stories. 1 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "stories": [
+    {
+     "headline": "Arizona weather forecast: Heavy snow, rain and severe thunderstorms arrive on New Year's Day",
+     "url": "https://fox10phoenix.com/weather/arizona-weather-forecast-123126",
+     "source": "FOX 10 Phoenix",
+     "date": "December 31, 2026",
+     "bullets": [
+      "Payson-specific forecast: depending on how quickly the cold air can get down to Prescott and Payson, a dusting to up to three inches of snow is possible (Flagstaff 10-15 inches, Arizona Snowbowl/Sunrise 18-24 inches, Pinetop-Lakeside 6-10 inches).",
+      "New Year's Eve in Arizona will be dry and quiet, then Friday night rain flips to snow above 6,500 feet with heavy precipitation, low visibility and strong gusts Friday night into Saturday.",
+      "Saturday is expected to be a poor High Country travel day with likely impassable/slippery roads and possible accidents snarling I-40 / I-17; Phoenix cools to the low 60s Saturday-Sunday."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
+   "subsections": []
+  },
+  {
+   "name": "Solar",
+   "note": "Up to 5 stories, with subsections Panels and Battery. 1 found today.",
+   "main_stands": false,
+   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "stories": [],
+   "subsections": [
+    {
+     "name": "Panels",
+     "note": "Up to 5 stories. 1 found today.",
+     "nonews": "No real news found for this subsection in the named sources for December 29 – January 1, 2027.",
+     "stories": [
+      {
+       "headline": "Even in a Gloomy Climate Year, Five Reasons for Hope",
+       "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html?searchResultPosition=1",
+       "source": "The New York Times",
+       "date": "December 29, 2026",
+       "bullets": [
+        "Nine states joined Utah in 2026 enacting legislation to legalize plug-in solar systems — small units that plug into standard wall sockets, at a fraction of rooftop-array cost.",
+        "At 1,200 watts, the maximum allowed by most state laws, a system can power a refrigerator and lights and dent a household bill; Germany has over a million plug-in units.",
+        "Uptake is still limited because most laws require national-lab certification and few kits have cleared it; Gov. Hochul vetoed New York's plug-in solar bill this month on safety concerns, while a federal bill would require states to consider plug-in solar policies."
+       ],
+       "listen": null,
+       "num": null
+      }
+     ]
+    },
+    {
+     "name": "Battery",
+     "note": "Up to 5 stories.",
+     "nonews": "No real news found for this subsection in the named sources for December 29 – January 1, 2027.",
+     "stories": []
+    }
+   ]
+  }
+ ],
+ "tracks": [],
+ "player": false
+}
