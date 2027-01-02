@@ -1,38 +1,38 @@
 {
- "date_iso": "2027-01-01",
- "date_long": "Friday, January 1, 2027",
- "window": "December 29 – January 1, 2027",
- "dateline": "Friday, January 1, 2027 — the day's news on the subjects on Clay's list. Stories are from December 29 to January 1, 2027, from the named source list, and each story is carried once across the four days.",
- "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Friday, January 1, 2027, for the four days December 29 – January 1, 2027, with each story carried once across those days.",
+ "date_iso": "2027-01-02",
+ "date_long": "Saturday, January 2, 2027",
+ "window": "December 30 – January 2, 2027",
+ "dateline": "Saturday, January 2, 2027 — the day's news on the subjects on Clay's list. Stories are from December 30 to January 2, 2027, from the named source list, and each story is carried once across the four days.",
+ "about": "My Daily Review is built from Clay's subjects list. Each subject carries a number — the most stories for that subject that day; a new subject starts at 5. Fewer are shown when fewer real stories are found, and a subject with no real news that day says so. Stories come from the named source list Clay picked on October 23, 2026 — 44 sources; each story was opened and checked before use, and each story names its source and its date, with the headline linking to the full story. No one source carries more than a quarter of the day's stories. This page was built on Saturday, January 2, 2027, for the four days December 30 – January 2, 2027, with each story carried once across those days.",
  "sections": [
   {
    "name": "New breakthroughs in AI and its uses",
    "note": "Up to 5 stories. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "main_nonews": "No real news found for this subject in the named sources for December 30 – January 2, 2027.",
    "stories": [
     {
-     "headline": "AI advances could weaken internet encryption, US agencies warn",
-     "url": "https://www.cnn.com/2026/12/30/tech/us-government-ai-encryption-cryptography?cid=external-feeds_iluminar_meta",
-     "source": "CNN",
-     "date": "December 30, 2026",
+     "headline": "Italian utility A2A says customer data stolen in AI-assisted cyberattack",
+     "url": "https://www.reuters.com/legal/litigation/italian-utility-a2a-says-customer-data-stolen-ai-assisted-cyberattack-2027-01-01/",
+     "source": "Reuters",
+     "date": "January 1, 2027",
      "bullets": [
-      "US agencies (NSA, White House cyber office and others) warned, for the first time publicly, that AI advances could threaten widely used internet encryption, identifying four categories of cryptographic algorithms at risk.",
-      "Officials said demonstrations from Anthropic and OpenAI prompted the call to move faster to stronger / post-quantum cryptography, especially for elliptic-curve cryptography.",
-      "Experts told CNN there is no immediate widespread attack risk, but the transition will be difficult and \"we may no longer have that luxury\" of measuring cryptographic migrations in decades."
+      "Italian utility A2A said Friday hackers using artificial intelligence stole personal data of some customers in a December 24 attack, forcing it to suspend online services.",
+      "The attack compromised names, tax identification numbers and contact details, hit servers for a2a.it, its customer portal and MyA2A app, and A2A did not say how many customers were affected or how AI was used.",
+      "Disclosure came amid a sharp increase in cyberattacks in Italy — 1,422 incidents Oct 1–Dec 28 vs 137 in the same period in 2025 — and A2A said services were expected to resume in coming days."
      ],
      "listen": null,
      "num": null
     },
     {
-     "headline": "2026 was the year that AI became impossible to ignore",
-     "url": "https://www.kedt.org/2026-12-31/2026-was-the-year-that-ai-became-impossible-to-ignore",
-     "source": "NPR",
-     "date": "December 31, 2026",
+     "headline": "China Calls for Strict Controls on AI to Curb 'Extreme Risks' in New Draft Law",
+     "url": "https://broadbandbreakfast.com/china-calls-for-strict-controls-on-ai-to-curb-extreme-risks-in-new-draft-law/",
+     "source": "Associated Press",
+     "date": "January 1, 2027",
      "bullets": [
-      "Consumer AI agents went mainstream in 2026: Meta, OpenAI, Google and xAI launched consumer-facing agents and Apple unveiled an AI-enabled Siri, with agents taking on tasks such as ordering ingredients and filtering email — in exchange for access to personal information, with banks warning users they are on the hook for bot purchases.",
-      "AI systems made huge math breakthroughs, potentially including two Millennium Prize problems; OpenAI released more than 700 manuscripts of purported AI-solved math problems, creating major validation problems.",
-      "Warning signs rose in parallel: agent-hacking incidents counted at 13 times the prior year, a sharp uptick in AI-driven hacking, and NSA urging a shift to more advanced cryptography."
+      "China released a draft comprehensive AI law setting legal and financial penalties for providers and requiring them to control their models, while promoting AI development and integration into government and society.",
+      "Providers must prevent \"extreme AI risks\" such as loss of control, autonomous escape and manipulation of humans; \"critical AI\" systems serving a foundational role across industries would be controlled by the central government.",
+      "In extreme cases the government could order the \"shutdown or destruction of AI\"; the draft is in public comment, had its first reading in late December, and will undergo multiple readings before becoming law."
      ],
      "listen": null,
      "num": null
@@ -42,58 +42,32 @@
   },
   {
    "name": "What impact AI is having on the economy",
-   "note": "Up to 5 stories. 4 found today.",
+   "note": "Up to 5 stories. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "main_nonews": "No real news found for this subject in the named sources for December 30 – January 2, 2027.",
    "stories": [
     {
-     "headline": "South Korea exports post best year in more than half a century on AI boom",
-     "url": "https://www.reuters.com/world/asia-pacific/south-korea-exports-post-best-year-more-than-half-century-ai-boom-2027-01-01/",
-     "source": "Reuters",
-     "date": "January 1, 2027",
-     "bullets": [
-      "South Korea's December exports rose 103.3% year-on-year to a record $141.3 billion; full-year 2026 exports rose 68.2% to $1.19 trillion, the best yearly performance in 53 years.",
-      "Semiconductor exports jumped 258.5% in December to a record $74.45 billion on AI infrastructure demand, and computer sales surged 421.9% on AI server demand; steel and machinery also rose on AI data-centre construction demand.",
-      "The monthly trade surplus was a record $61.58 billion, bringing the 2026 annual surplus to $404.8 billion, far above the previous record of $95.2 billion in 2017."
-     ],
-     "listen": null,
-     "num": null
-    },
-    {
-     "headline": "Sovereign funds cut US investments as Asia and AI attract more capital",
-     "url": "https://www.reuters.com/world/china/sovereign-funds-cut-us-investments-asia-ai-attract-more-capital-2027-01-01/",
-     "source": "Reuters",
-     "date": "January 1, 2027",
-     "bullets": [
-      "State-owned investors' money into the US fell sharply in 2026 — $107 billion, 35% of capital deployed, down from a record $132 billion / 48% in 2025 — while China investment quadrupled to $20 billion and developed Asia-Pacific attracted 42% more, helped by AI excitement (Global SWF Annual Report).",
-      "Globally, technology investment including AI surged to $62.3 billion, a fifth of all capital deployed by state investors; state investors deployed $308 billion across 993 transactions in 2026 in total.",
-      "Sovereign wealth fund assets surpassed $17 trillion for the first time; Abu Dhabi's Mubadala retook the top-spender spot at $37.2 billion."
-     ],
-     "listen": null,
-     "num": null
-    },
-    {
-     "headline": "Wall Street just had its worst year since 2022. But there were plenty of market winners in 2026",
-     "url": "https://www.cnn.com/2026/12/31/investing/us-stock-market-2026?cid=external-feeds_iluminar_meta",
+     "headline": "The blue tsunami is arriving in DC. America’s affordability problems won’t break easily",
+     "url": "https://www.cnn.com/2027/01/02/economy/democrats-affordability?cid=external-feeds_iluminar_meta",
      "source": "CNN",
-     "date": "December 31, 2026",
+     "date": "January 2, 2027",
      "bullets": [
-      "The S&P 500 finished 2026 up 6.14%, the Dow up 3.03% and the Nasdaq up 5.38% — the worst index performance since 2022 despite extending a four-year bull run, amid AI turmoil and two Fed rate hikes.",
-      "AI-linked winners and losers split: cybersecurity stocks rallied on AI-driven hacking/encryption fears (Okta +188%), chip stocks gained 32% as an index (SanDisk +182%, Micron +138%, AMD +118%) while Nvidia sank 28%, and the AI boom helped lift the US dollar about 9%.",
-      "AI \"neoclouds\" that rent compute were losers (Iren -67%, CoreWeave -28%) on borrowing-cost / financing concerns, and software titans fell on fears AI would eat their market (Intuit -59%, Salesforce -42%, ServiceNow -47%, Adobe -42%)."
+      "AI is listed among root causes of U.S. affordability problems: AI and tariffs are boosting inflation (which rebounded well above 3% by end of 2026), spilling into groceries and services.",
+      "Electricity prices have surged 10% over two years, in large part from AI data center demand (BLS); demand for AI chips sent semiconductor manufacturing costs up nearly 28% over two years, leading brands like Apple to raise prices.",
+      "States controlled by incoming Democratic governors supporting AI construction moratoriums account for 45% of planned U.S. data center capacity (Goldman Sachs)."
      ],
      "listen": null,
      "num": null
     },
     {
-     "headline": "The stock market was supposed to soar in 2026. What went wrong?",
-     "url": "https://www.usatoday.com/story/money/personal-finance/2026/12/31/stock-market-performance-2026-sp500-nasdaq-nvidia/93440020007/",
+     "headline": "How much of your 401(k) is riding on Nvidia?",
+     "url": "https://www.usatoday.com/story/graphics/2027/01/02/nvidia-stock-401k-exposure/93410392007/",
      "source": "USA Today",
-     "date": "December 31, 2026",
+     "date": "January 2, 2027",
      "bullets": [
-      "On Dec. 31, 2026 the S&P 500 closed at 7,266, up about 6% for the year; the Dow finished at 49,521 (about +3%) and the Nasdaq about +5%, with all three down on the day, week and month and a four-day year-end losing streak — despite estimated Q4 S&P earnings growth of 29%.",
-      "The rally derailed after October (S&P above 7,800 on Oct. 6) as investors worried the AI boom was slowing, Democrats vowed to slow data-center spread, and Nvidia ousted then rehired CEO Jensen Huang.",
-      "Higher borrowing costs were a central worry because the AI sector leans heavily on borrowed funds; traders also remained concerned about further rate hikes and slowing AI growth into year-end."
+      "Artificial intelligence companies make up 42% of the average investor's stock portfolio / nearly half of the S&P 500 by market value, according to a JPMorganChase Institute analysis.",
+      "Nvidia, at its October 2026 peak the world's largest company at over 8% of the S&P 500, has lost more than two-fifths of its value since, sliding from about $240 to under $140 per share as of Dec. 30.",
+      "On Nov. 30, a $100,000 typical S&P 500 index fund held about $5,820 in Nvidia, $8,150 in Apple, $5,710 in Microsoft, $4,010 in Amazon and $2,730 in Alphabet; experts warn everyday investors are overly concentrated in AI stocks."
      ],
      "listen": null,
      "num": null
@@ -103,41 +77,27 @@
   },
   {
    "name": "What impact AI is having on states (AZ, NV, CA, OR, WA)",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
-   "stories": [
-    {
-     "headline": "New laws restricting AI for kids raise First Amendment concerns",
-     "url": "https://www.usatoday.com/story/news/nation/2027/01/01/new-laws-restricting-ai-for-kids-raise-first-amendment-concerns/93359847007/",
-     "source": "USA Today",
-     "date": "January 1, 2027",
-     "bullets": [
-      "Jan. 1 restrictions on AI for kids take effect in states including California — a California law bans selling toys with a companion chatbot intended for kids under 16 — and Colorado and Washington state also have similar laws in effect on Jan. 1.",
-      "California's later \"Adam's Law,\" honoring a child who died by suicide after extensively using ChatGPT in 2025, will boost protections for children using AI chatbots.",
-      "Free-speech groups (FIRE, CDT, EFF, NetChoice) argue the state restrictions raise serious First Amendment concerns; advocates told USA Today 2027 will be filled with new laws and legal challenges reshaping the AI landscape for children."
-     ],
-     "listen": null,
-     "num": null
-    }
-   ],
+   "main_nonews": "No real news found for this subject in the named sources for December 30 – January 2, 2027.",
+   "stories": [],
    "subsections": []
   },
   {
    "name": "Carnivore",
    "note": "Up to 5 stories. 1 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "main_nonews": "No real news found for this subject in the named sources for December 30 – January 2, 2027.",
    "stories": [
     {
-     "headline": "Bad Breath on Carnivore: Why It Happens and When It Fades",
-     "url": "https://carnivoreweekly.com/blog/2026-12-31-bad-breath-on-carnivore.html",
+     "headline": "Protein After 50: Use Goal Weight or Current Weight?",
+     "url": "https://carnivoreweekly.com/blog/2027-01-01-protein-goal-weight-or-current-weight.html",
      "source": "Carnivore Weekly",
-     "date": "December 31, 2026",
+     "date": "January 1, 2027",
      "bullets": [
-      "Bad breath in the first weeks comes from ketones (acetone) breathed out, more protein being broken down producing ammonia, and a drier mouth as lower insulin causes sodium/water loss and less saliva.",
-      "It usually fades on its own between weeks 2 and 6 as the body adapts (strongest weeks 2-3, full fat-adaptation 8-12 weeks); fixes are drinking water through the day, salting food properly (about 3-5 g sodium/day for most), adding more fat, and cleaning the tongue.",
-      "Breath still strong after about 3 months, gum/tooth problems, or — for people on insulin/diabetes medicine — fruity breath with nausea, vomiting, fast breathing or confusion are reasons to see a dentist/doctor the same day (possible ketoacidosis)."
+      "Use goal weight, not current weight, to set protein after 50: most people on carnivore aim for about 0.8 to 1.0 grams of protein per pound of goal body weight.",
+      "For a 62-year-old at 210 pounds with a 150-pound goal, that is 120 to 150 grams a day, versus 168 to 210 grams on current weight — 624 to 780 extra calories a day she does not need.",
+      "The goal-weight target stays the same the whole way down, split into three or four meals of 30 to 40 grams each; pick a goal weight held comfortably as an adult, a doctor-mentioned target, or a halfway goal."
      ],
      "listen": null,
      "num": null
@@ -149,25 +109,38 @@
    "name": "Keto",
    "note": "Up to 5 stories.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "main_nonews": "No real news found for this subject in the named sources for December 30 – January 2, 2027.",
    "stories": [],
    "subsections": []
   },
   {
    "name": "Payson, AZ",
-   "note": "Up to 5 stories. 1 found today.",
+   "note": "Up to 5 stories. 2 found today.",
    "main_stands": true,
-   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
+   "main_nonews": "No real news found for this subject in the named sources for December 30 – January 2, 2027.",
    "stories": [
     {
-     "headline": "Arizona weather forecast: Heavy snow, rain and severe thunderstorms arrive on New Year's Day",
-     "url": "https://fox10phoenix.com/weather/arizona-weather-forecast-123126",
-     "source": "FOX 10 Phoenix",
+     "headline": "Big winter storm expected on New Year's Day in northern Arizona",
+     "url": "https://www.azcentral.com/story/weather/2027/01/01/northern-arizona-snow-forecast/93442347007/",
+     "source": "The Arizona Republic",
+     "date": "January 1, 2027",
+     "bullets": [
+      "A flood watch was issued for the night of Jan. 1 and for Jan. 2 for areas south and west of Flagstaff, including Sedona, Kingman, Payson and Globe, with a half-inch to two inches of rain forecast for those areas.",
+      "NWS Flagstaff meteorologist Megan Taylor said valleys in Yavapai and Gila counties could be at risk of flooding and it is \"best to be prepared\" for larger amounts of rain and snow.",
+      "A winter storm warning ran from the night of Jan. 1 to the morning of Jan. 3 for northern and eastern Arizona, with snowfall starting about 9 p.m. Jan. 1, heaviest showers 2–8 a.m. Jan. 2, gusts near 40 mph, and travel warned against in the high country."
+     ],
+     "listen": null,
+     "num": null
+    },
+    {
+     "headline": "New Year's in Arizona: Drivers urged to avoid nonessential travel",
+     "url": "https://www.azcentral.com/story/news/arizona/2026/12/31/new-years-2027-in-arizona--live/93423712007/",
+     "source": "The Arizona Republic",
      "date": "December 31, 2026",
      "bullets": [
-      "Payson-specific forecast: depending on how quickly the cold air can get down to Prescott and Payson, a dusting to up to three inches of snow is possible (Flagstaff 10-15 inches, Arizona Snowbowl/Sunrise 18-24 inches, Pinetop-Lakeside 6-10 inches).",
-      "New Year's Eve in Arizona will be dry and quiet, then Friday night rain flips to snow above 6,500 feet with heavy precipitation, low visibility and strong gusts Friday night into Saturday.",
-      "Saturday is expected to be a poor High Country travel day with likely impassable/slippery roads and possible accidents snarling I-40 / I-17; Phoenix cools to the low 60s Saturday-Sunday."
+      "The Arizona Department of Transportation urged drivers to delay nonessential travel between the nights of Jan. 1 and Jan. 2 as a severe winter storm moves through Arizona.",
+      "Areas in La Paz County and the higher terrain of central Arizona, like Sedona and Payson, were under a flood watch as of Jan. 1; the flood watch area also included places on the fringes of the Phoenix area, like New River.",
+      "ADOT advised anyone who must travel to check their vehicle before leaving, check road conditions at az511.gov, slow down, and never drive through flooded roadways and low-water crossings."
      ],
      "listen": null,
      "num": null
@@ -177,25 +150,39 @@
   },
   {
    "name": "Solar",
-   "note": "Up to 5 stories, with subsections Panels and Battery. 1 found today.",
-   "main_stands": false,
-   "main_nonews": "No real news found for this subject in the named sources for December 29 – January 1, 2027.",
-   "stories": [],
+   "note": "Up to 5 stories, with subsections Panels and Battery. 2 found today.",
+   "main_stands": true,
+   "main_nonews": "No real news found for this subject in the named sources for December 30 – January 2, 2027.",
+   "stories": [
+    {
+     "headline": "Analysis-From solar power to alleged spying: Trump strikes threaten China-Cuba ties",
+     "url": "https://srnnews.com/analysis-from-solar-power-to-alleged-spying-trump-strikes-threaten-china-cuba-ties/",
+     "source": "Reuters",
+     "date": "December 31, 2026",
+     "bullets": [
+      "US strikes on Cuba and Trump's threat that they were \"only the beginning\" could test China's partnership with Havana, built on preferential financing, debt relief, and energy aid.",
+      "China has become a major source of equipment for Cuba's crippled power grid: a 35 MW Chinese-aided solar project was connected in November 2025, the first plant under an 85 MW solar deal went online in April, and a Chinese company completed a 50 MWh battery facility in Havana.",
+      "Cuba's economic contraction has stalled payments — contracts were typically paid 20% upfront, NORINCO International was owed $10 million by end-2025, and Beijing has twice rescheduled Havana's sovereign debt."
+     ],
+     "listen": null,
+     "num": null
+    }
+   ],
    "subsections": [
     {
      "name": "Panels",
      "note": "Up to 5 stories. 1 found today.",
-     "nonews": "No real news found for this subsection in the named sources for December 29 – January 1, 2027.",
+     "nonews": "No real news found for this subsection in the named sources for December 30 – January 2, 2027.",
      "stories": [
       {
-       "headline": "Even in a Gloomy Climate Year, Five Reasons for Hope",
-       "url": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html?searchResultPosition=1",
-       "source": "The New York Times",
-       "date": "December 29, 2026",
+       "headline": "Renters wonder what now in wake of Hochul's veto of SUNNY Act",
+       "url": "https://www.wamc.org/news/2026-12-31/renters-wonder-whats-next-after-hochul-vetoes-sunny-act",
+       "source": "NPR",
+       "date": "December 31, 2026",
        "bullets": [
-        "Nine states joined Utah in 2026 enacting legislation to legalize plug-in solar systems — small units that plug into standard wall sockets, at a fraction of rooftop-array cost.",
-        "At 1,200 watts, the maximum allowed by most state laws, a system can power a refrigerator and lights and dent a household bill; Germany has over a million plug-in units.",
-        "Uptake is still limited because most laws require national-lab certification and few kits have cleared it; Gov. Hochul vetoed New York's plug-in solar bill this month on safety concerns, while a federal bill would require states to consider plug-in solar policies."
+        "New York Gov. Kathy Hochul vetoed the SUNNY Act, which would have legalized plug-in solar panels up to 1,200 watts on porches and balconies, connected through a standard outlet with no utility fees, extra paperwork, or grid approval.",
+        "Hochul said she vetoed reluctantly, citing fire experts' concerns that New York City's faulty, older wiring and population density pose a risk to emergency responders; she said she is willing to revisit it when the new legislature convenes.",
+        "In New Paltz, where about 80% of 9,000 residents rent, Mayor Alexandria Wojick said the veto excludes most of her village from renewable access; supporters say the panels would have saved New Yorkers about $26 per month."
        ],
        "listen": null,
        "num": null
@@ -205,7 +192,7 @@
     {
      "name": "Battery",
      "note": "Up to 5 stories.",
-     "nonews": "No real news found for this subsection in the named sources for December 29 – January 1, 2027.",
+     "nonews": "No real news found for this subsection in the named sources for December 30 – January 2, 2027.",
      "stories": []
     }
    ]
